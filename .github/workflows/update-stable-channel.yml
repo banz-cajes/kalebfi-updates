@@ -1,0 +1,67 @@
+name: Update stable channel manifest
+
+on:
+  release:
+    types: [published]
+  workflow_dispatch:
+    inputs:
+      tag:
+        description: Immutable release tag to publish in the stable channel
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+jobs:
+  update-channel:
+    if: github.event_name == 'workflow_dispatch' || github.event.release.prerelease == false
+    runs-on: ubuntu-latest
+    steps:
+      - name: Resolve release
+        id: release
+        env:
+          EVENT_TAG: ${{ github.event.release.tag_name }}
+          INPUT_TAG: ${{ inputs.tag }}
+        run: |
+          TAG="${INPUT_TAG:-$EVENT_TAG}"
+          case "$TAG" in
+            v*) ;;
+            *) echo "Release tag must start with v: $TAG" >&2; exit 1 ;;
+          esac
+          VERSION="${TAG#v}"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+
+      - name: Fetch and validate signed manifest
+        env:
+          REPOSITORY: ${{ github.repository }}
+          TAG: ${{ steps.release.outputs.tag }}
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          mkdir -p channels
+          URL="https://github.com/${REPOSITORY}/releases/download/${TAG}/kalebfi-${VERSION}-orangepi-one-stable.kfi.json"
+          curl --fail --location --retry 5 --retry-delay 2 --output channels/orangepi-one-stable.json "$URL"
+          jq -e --arg version "$VERSION" --arg packageUrl "https://github.com/${REPOSITORY}/releases/download/${TAG}/kalebfi-${VERSION}-orangepi-one-stable.kfi" '
+            .product == "KALEBFI" and
+            .version == $version and
+            .channel == "stable" and
+            .board == "orangepi-one" and
+            .packageUrl == $packageUrl and
+            .signature.algorithm == "Ed25519" and
+            (.signature.value | type == "string")
+          ' channels/orangepi-one-stable.json > /dev/null
+
+      - name: Commit stable channel pointer
+        env:
+          VERSION: ${{ steps.release.outputs.version }}
+        run: |
+          git config user.name "kalebfi-release-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add channels/orangepi-one-stable.json
+          if git diff --cached --quiet; then
+            echo "Stable channel already points to v${VERSION}"
+            exit 0
+          fi
+          git commit -m "chore(channel): point stable to v${VERSION}"
+          git push
