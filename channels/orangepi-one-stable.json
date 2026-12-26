@@ -1,0 +1,1215 @@
+{
+  "formatVersion": 1,
+  "product": "KALEBFI",
+  "version": "1.0.20",
+  "channel": "stable",
+  "board": "orangepi-one",
+  "minUpdaterVersion": "1.0.0",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.20/kalebfi-1.0.20-orangepi-one-stable.kfi",
+  "payload": {
+    "sha256": "5a6dddb88eb1a1a0719a16672252bb5ec16612c29c8368b10352e0962214307f",
+    "size": 739314
+  },
+  "replaceTrees": [
+    "services/api/dist"
+  ],
+  "files": [
+    {
+      "path": "services/api/dist/boot/applySubvendoFirewall.js",
+      "size": 1013,
+      "sha256": "18dca6a611f66636060ec165a685677e8614f9695d5a103ff7a7122990bcad5a"
+    },
+    {
+      "path": "services/api/dist/boot/renderSubvendoDnsmasq.js",
+      "size": 1417,
+      "sha256": "095c4f4072c76b69d6c7e4f3dfb738219389fec5f827baa4558a2cfb058df41d"
+    },
+    {
+      "path": "services/api/dist/config.js",
+      "size": 742,
+      "sha256": "e0ec74409629a8316a35ba0ec6e99d34fd5f105e5699959b78cf3ccc2a534fc6"
+    },
+    {
+      "path": "services/api/dist/database.js",
+      "size": 67008,
+      "sha256": "65d490c7815d97876f13d14d67b724eea19fe94d94bdb22d17413b6b2165566b"
+    },
+    {
+      "path": "services/api/dist/hardware/drivers/espSubvendoDriver.js",
+      "size": 305,
+      "sha256": "61d6c118477fc4e1af4ea1fa9dcee46161d3d00cf9d52b32d92e0f91c901defd"
+    },
+    {
+      "path": "services/api/dist/hardware/drivers/gpioDirectDriver.js",
+      "size": 630,
+      "sha256": "75367da339aacbe185a03ab17b3de4b042fad5e7ea78320335acc235d096b35f"
+    },
+    {
+      "path": "services/api/dist/hardware/drivers/usbSerialDriver.js",
+      "size": 304,
+      "sha256": "fc8e548322cd57b3a926ba4ee28e95216124dd472c49645721f5598409051353"
+    },
+    {
+      "path": "services/api/dist/hardware/espCoinCreditService.js",
+      "size": 6568,
+      "sha256": "f962928157556fba94e3d58d00b95db743b9fddf08e83a135def2bb719b28940"
+    },
+    {
+      "path": "services/api/dist/hardware/espCollectionBinding.js",
+      "size": 13088,
+      "sha256": "dc3bde7d4d453e7b0493d21d01f110fab06b5bde1fffeff89785b6b7e22a1f7f"
+    },
+    {
+      "path": "services/api/dist/hardware/espControllerHardwareService.js",
+      "size": 9129,
+      "sha256": "4d079388061ae61bbb773b3c3fde443d27fda6758f1f450a4ec64154187af139"
+    },
+    {
+      "path": "services/api/dist/hardware/hardwareConfigService.js",
+      "size": 5991,
+      "sha256": "0461717dfdf2175492ebc4658225dd72d7dfde4107ebf0e9c77a199f46a40b97"
+    },
+    {
+      "path": "services/api/dist/hardware/hardwareEventService.js",
+      "size": 1291,
+      "sha256": "bb9d938fcd7d258773868c3415cde61ad9446fee560175612549480090b82454"
+    },
+    {
+      "path": "services/api/dist/hardware/hardwareManager.js",
+      "size": 3508,
+      "sha256": "cd7119ece797189ed8b37512b12cda9527d70b972c23f02869e0c43062b217f5"
+    },
+    {
+      "path": "services/api/dist/hardware/hardwarePreflight.js",
+      "size": 2046,
+      "sha256": "e1c1930615f371650dcf69d5e3105fd18da15a8c7d23d683469566d930b6bef0"
+    },
+    {
+      "path": "services/api/dist/hardware/hardwareSafety.js",
+      "size": 1116,
+      "sha256": "d5220b272f1c5b0765857da487744c88a96af831764f5d1107bc0b6351aef8a5"
+    },
+    {
+      "path": "services/api/dist/hardware/hardwareTypes.js",
+      "size": 407,
+      "sha256": "254aff5b04774a41460d3fae4d9d80e7c54bdf54720da94057cc12f2511560dd"
+    },
+    {
+      "path": "services/api/dist/hardware/profiles.js",
+      "size": 2416,
+      "sha256": "536224374349fe861c59530775f242d34eebce91e4643adb06a18c11b0a81826"
+    },
+    {
+      "path": "services/api/dist/hardware/subvendoAdminService.js",
+      "size": 11854,
+      "sha256": "b65983bed5c0b4951f6f1cf293c279c10764a8d46df9c3249f127676cd8915fb"
+    },
+    {
+      "path": "services/api/dist/hardware/subvendoProvisioningService.js",
+      "size": 15189,
+      "sha256": "d782f69854f8a5515c58b4c2c854edbe95faa4b68aefc31001c43a9a0023fada"
+    },
+    {
+      "path": "services/api/dist/hardware/subvendoService.js",
+      "size": 3165,
+      "sha256": "790cbcd2e698184d93800657250f96a3e02d44d0eb1e6b750af3639cf96ea3f5"
+    },
+    {
+      "path": "services/api/dist/middleware/adminAuth.js",
+      "size": 2597,
+      "sha256": "fe3d62fa28e6766d80d2429cced60257c74bde578ef985464c4994c524a3c379"
+    },
+    {
+      "path": "services/api/dist/middleware/httpErrorHandler.js",
+      "size": 3390,
+      "sha256": "b587525fd64d7e174b55392002a5e8fb40ffc274e6ab829e4b91ed0c6b34211a"
+    },
+    {
+      "path": "services/api/dist/middleware/licenseGate.js",
+      "size": 1317,
+      "sha256": "6761714a960334e543b29ad607c4dae346cb5cf60d0a253f91f854f9ba757b65"
+    },
+    {
+      "path": "services/api/dist/middleware/responseCompression.js",
+      "size": 6115,
+      "sha256": "6e01e8b63f2c36c852b7529e287760ca7cf413f3a3c9da734ee61aa375d6b158"
+    },
+    {
+      "path": "services/api/dist/routes/admin.js",
+      "size": 246369,
+      "sha256": "58bff51d7066f7b21996cde35a0f9fa6f1c320c75a7933d8a696dc764c730f87"
+    },
+    {
+      "path": "services/api/dist/routes/adminAntiTetherV2.js",
+      "size": 462,
+      "sha256": "9bb11773e83b4a3fbaa0804b1addb5ba939acb78b50a2335e358f39428f27435"
+    },
+    {
+      "path": "services/api/dist/routes/adminAuth.js",
+      "size": 9884,
+      "sha256": "60517246083d1f4b3e52c4033f1f5cc1b6518497b6e3ff2ee54b45c9648d45ff"
+    },
+    {
+      "path": "services/api/dist/routes/adminLicensing.js",
+      "size": 7442,
+      "sha256": "b5a9a44e4b6813788b1b66999f036b9939fb11fa1f0c950a590454e316517c99"
+    },
+    {
+      "path": "services/api/dist/routes/adminSecurity.js",
+      "size": 3575,
+      "sha256": "1999ac34f6eeb576288dd457769ea46dc9147cda047ef5c27a5d3704e30dd060"
+    },
+    {
+      "path": "services/api/dist/routes/adminSecurityEnforcement.js",
+      "size": 6037,
+      "sha256": "cf7ea288441e969622cf3993824411b6c0ca2c5ffcc1c04eef53548ef7adfe0f"
+    },
+    {
+      "path": "services/api/dist/routes/adminSoftwareUpdates.js",
+      "size": 3150,
+      "sha256": "01437011f37898c0558581ee42a27fd85219ff7e6d4a841483277103254e9d29"
+    },
+    {
+      "path": "services/api/dist/routes/adminSupportChat.js",
+      "size": 5804,
+      "sha256": "3c7b27bffe73b719c29a4ae388d53250c5d3d4116c610db53a0e04ba9c569a4b"
+    },
+    {
+      "path": "services/api/dist/routes/adminWalledGarden.js",
+      "size": 11276,
+      "sha256": "8ab9258bed6839f6b75a76768da09bbccd7764f8ff0ece9c558dddaf464b24df"
+    },
+    {
+      "path": "services/api/dist/routes/captiveDetection.js",
+      "size": 3669,
+      "sha256": "d7b22370e967511535b77f4dcc1220e4150327172a1305beaf244eedd5e60f41"
+    },
+    {
+      "path": "services/api/dist/routes/coin.js",
+      "size": 7187,
+      "sha256": "ed8f42649b7c503cb4f7a1ec49a65e6bb6820c983e334018d123d85da89945ef"
+    },
+    {
+      "path": "services/api/dist/routes/devices.js",
+      "size": 15919,
+      "sha256": "f368f3e83ea16d9172b39e4200271de4b192e7465a4a92ddf5d45695773fe2ca"
+    },
+    {
+      "path": "services/api/dist/routes/hardware.js",
+      "size": 5732,
+      "sha256": "5f1e99dfb413c0d5d518c1aee4db6285c383a12ea922fad7342e20e38340c9bc"
+    },
+    {
+      "path": "services/api/dist/routes/portal.js",
+      "size": 33768,
+      "sha256": "c8b31f5fbe3ac8ae000f1e51fa8d3581334974475363b2cc46738780743595b6"
+    },
+    {
+      "path": "services/api/dist/routes/portalVoucher.js",
+      "size": 2435,
+      "sha256": "d12777a2adc43703a63be7481baa4902698eb3952c38677d31acd147443e7983"
+    },
+    {
+      "path": "services/api/dist/routes/rates.js",
+      "size": 9045,
+      "sha256": "a5ed355993f5f16b17eab7149ac42c34f3020ea5648a215dccb4fee9f7b8d682"
+    },
+    {
+      "path": "services/api/dist/routes/sessions.js",
+      "size": 11154,
+      "sha256": "7161e9c03c103791cb628dfb91350aa7af47c56a95c63a525d059cfd2d856bbd"
+    },
+    {
+      "path": "services/api/dist/routes/subvendo.js",
+      "size": 5310,
+      "sha256": "d78cbee1c674351c07c3eef3acd21fa6facf6cd374e3bf102109ee8e0e0ae653"
+    },
+    {
+      "path": "services/api/dist/routes/supportChat.js",
+      "size": 4382,
+      "sha256": "cdb0f33165f06b5d8716c5bbd9f665e5bd7755f2610fbc7304541e781ceca850"
+    },
+    {
+      "path": "services/api/dist/scripts/dedupeMacOwners.js",
+      "size": 1950,
+      "sha256": "30d1a76f66c6eaa3049426a8c5e20121c82de23128a7ae13e05a83306647f249"
+    },
+    {
+      "path": "services/api/dist/scripts/deviceReconciliationApply.js",
+      "size": 1654,
+      "sha256": "b998f462d4964a6e644c39b5750530e2e5a1bc39d6f7617e2e91accc69c94e15"
+    },
+    {
+      "path": "services/api/dist/scripts/deviceReconciliationApplyPreview.js",
+      "size": 2699,
+      "sha256": "0b871c6c314d8d1c24ccea7d7deaf0f59d39f1d70c8ba4b612962fcf89e0dc8f"
+    },
+    {
+      "path": "services/api/dist/scripts/deviceReconciliationDryRun.js",
+      "size": 1882,
+      "sha256": "9202026ff29a22b42fcbb70ca26eab3e6895c8bc2bc934e6c1ae5737e1dd6d85"
+    },
+    {
+      "path": "services/api/dist/scripts/exportOpiActivationRequest.js",
+      "size": 1425,
+      "sha256": "6d20b4fcf316b8e433c5371b20b0d8f7243b633f9cbb6c7b688d888b9fd11b5f"
+    },
+    {
+      "path": "services/api/dist/scripts/inspectCpuUsage.js",
+      "size": 13362,
+      "sha256": "a7733572aa73d7ed3d32e760ff875c7f64da6630ed6ee50a6a5fcb24fe5581f2"
+    },
+    {
+      "path": "services/api/dist/scripts/inspectProductionVlan13.js",
+      "size": 12558,
+      "sha256": "d04238dad2fde8967f99a1751d26c9737e11ad2288b8c41de40870150167ad4a"
+    },
+    {
+      "path": "services/api/dist/scripts/migrateCanonicalClients.js",
+      "size": 978,
+      "sha256": "9365b7b01bcbef44a222fb155222c877bac30b457a8606bee0ea3332705369d8"
+    },
+    {
+      "path": "services/api/dist/scripts/migrateLegacyClientVlanToGeneric.js",
+      "size": 10781,
+      "sha256": "492b94ad78cbe469846ffd4a14482d219e559ab857a716c1e7e776b57bdb1df6"
+    },
+    {
+      "path": "services/api/dist/scripts/pppoePoolNatBoot.js",
+      "size": 1980,
+      "sha256": "8db07386aef270510bfb53f0db110eade84a81ad7a73f03f289eb3f48fd86edb"
+    },
+    {
+      "path": "services/api/dist/scripts/preflightVlanSubvendoMigration.js",
+      "size": 9251,
+      "sha256": "bb8fe77ef131c1de51ad2ff766d44ffc9d9e8839e0207983eeb54d2761b614b9"
+    },
+    {
+      "path": "services/api/dist/scripts/reclaimStaleMacOwnerConflicts.js",
+      "size": 4609,
+      "sha256": "2117b6372439bee266f009eb45f3b1c38264f2f1544f6c0814f63afff3ed051d"
+    },
+    {
+      "path": "services/api/dist/scripts/reconcileCanonicalClients.js",
+      "size": 12978,
+      "sha256": "8d7dd165e57ef4074c783fa2a3cb9403ffe3eafa0f86d851f710d3f2cb3043e8"
+    },
+    {
+      "path": "services/api/dist/scripts/resetAdminPassword.js",
+      "size": 1311,
+      "sha256": "c27af2cfeaa7162252c39932cddf8cbbc5c26317584aac81c400c12d3a931f18"
+    },
+    {
+      "path": "services/api/dist/scripts/resetClientState.js",
+      "size": 6602,
+      "sha256": "2d2ee8a9ab3d72bb07d9b2afce4aaff34486b9a81d2c456c81afa19a66a353fb"
+    },
+    {
+      "path": "services/api/dist/scripts/verifyProductionClientVlanResolver.js",
+      "size": 1090,
+      "sha256": "95184c56e37d7b12daa18a78dc1418d583831e48296bf641a681738a6a0acbff"
+    },
+    {
+      "path": "services/api/dist/scripts/verifyProductionSubvendoAutoMapping.js",
+      "size": 4219,
+      "sha256": "d4a83dbb60ac21b479d8cde176d58d51c98e8c50428291cf7a31e5c8fe720d72"
+    },
+    {
+      "path": "services/api/dist/server.js",
+      "size": 39994,
+      "sha256": "02035a1197d0d4b630ecd6784532d78017840c3dc59fb1c9b950fc31b24bfd70"
+    },
+    {
+      "path": "services/api/dist/services/accessPointDhcpReservationService.js",
+      "size": 2984,
+      "sha256": "2d733f035ea78222f5c0a1a61639c130932e6377b039c9c6f7dcf171b4055d9d"
+    },
+    {
+      "path": "services/api/dist/services/accessPointDiscoveryService.js",
+      "size": 27893,
+      "sha256": "61d7d1bb97e70b99cde55925bc186893aa53c0a76954cdf47412db67ff9065ab"
+    },
+    {
+      "path": "services/api/dist/services/accessPointHealthService.js",
+      "size": 10553,
+      "sha256": "ce6be94b33aacd5b2433c855957f23e2d06f4c598a556aee9ebbd06d7c90d5c5"
+    },
+    {
+      "path": "services/api/dist/services/accessPointService.js",
+      "size": 12284,
+      "sha256": "d54bfea832515ade9efdb7412dbc70a088794bcc225356de1dbd544857515203"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmActivationGate.js",
+      "size": 6907,
+      "sha256": "0ca66dc84699c085f3a7fbc8965f47bb7f543940c64125233db0b9e54d154932"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmBaselineVerifier.js",
+      "size": 643,
+      "sha256": "f58cf5cbbee2aecd5ee0e431fb70c7a9b9633801e0036abb316484fd56dde70d"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmControlledLiveTrial.js",
+      "size": 2895,
+      "sha256": "351b0458727f64f8372103e265239e8be9b9e58bbbfde07df25e05c40ed3dfc8"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmController.js",
+      "size": 9695,
+      "sha256": "7ce574946626d8d499d4883eb782c14f6e7cd1945b55b80f185d60c153eed58e"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmDisposableMainTrialTestProcess.js",
+      "size": 220,
+      "sha256": "5df731952fd609c24efd863602bde4efd89f2d94d4ce5c3f3e1f6bc2a5e1ba5e"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmExecutor.js",
+      "size": 29670,
+      "sha256": "3dec7046069acd936aac94c74dd231b0969c82e78e1779adfce80632f96695e3"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmExternalWatchdog.js",
+      "size": 4564,
+      "sha256": "0f9b1eb3450d5e8c270ce9cba741b10bfba22024d0bf034c82021614ca7e5584"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmExternalWatchdogCore.js",
+      "size": 2042,
+      "sha256": "35144525899f030c393ca1cca90cf1fcf0020cf735db48e8f283c617e2473bdf"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmExternalWatchdogProcess.js",
+      "size": 2626,
+      "sha256": "e1f8ae9f63fe8ad0c76b65d699c065745f10e86dde8634f5c23c3a9ae7eb8538"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmExternalWatchdogTestProcess.js",
+      "size": 1139,
+      "sha256": "e50fd41ad120a9843353da2c8fa26bff03f905dc8ae91a0c9ad55bec32f270e3"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmLinuxLiveCommandExecutor.js",
+      "size": 4197,
+      "sha256": "1443916bce53d253da778128d67d301808b020b92f484f4d9be7df25e5a71b77"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmModel.js",
+      "size": 2285,
+      "sha256": "585fc7f1e346d6b78be6ebe25eb9be07dcfb2d89406bb8f0645bdbda83d15e16"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmPhase2gOrchestrator.js",
+      "size": 2111,
+      "sha256": "57fbedf87c59e72f3051704a785e43f899ca49cad3418761d0dfb6bf4ec5b328"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmRuntimeSampler.js",
+      "size": 6425,
+      "sha256": "ab514879d7e23b406bfcf810aea631657537864eef9a848d3c5ef86f194c6b73"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmRuntimeVerification.js",
+      "size": 1483,
+      "sha256": "14e7e1ab28177cb847be2d0a21c7bbbb580cfd819c7351e263987a198725ec01"
+    },
+    {
+      "path": "services/api/dist/services/adaptiveSqmStateService.js",
+      "size": 5377,
+      "sha256": "571c318e29fd0d59c8aeffee289aa0f6ab5046b81ed70a601be2b3d11ce3bb36"
+    },
+    {
+      "path": "services/api/dist/services/adminAuthService.js",
+      "size": 14760,
+      "sha256": "00171a16fd4f62e7867aaf9414384b0f069ae2309566e41574bcd7c1841d1030"
+    },
+    {
+      "path": "services/api/dist/services/adminCacheWarmupService.js",
+      "size": 4216,
+      "sha256": "8e7f777b654cc8c9179a09a77c98a99453d5460b4716a389400b48979c511a56"
+    },
+    {
+      "path": "services/api/dist/services/adminLogsQueryService.js",
+      "size": 3272,
+      "sha256": "d8ba09eae8bf2b4970e4717de542ec0ed69fd340602ccf74fc9a6ccb74ddf4d3"
+    },
+    {
+      "path": "services/api/dist/services/adminPerformanceService.js",
+      "size": 1820,
+      "sha256": "ce1d215ca50f9939b059dd9f4d4db7115ad926bb1c843fd5f5519210201335a4"
+    },
+    {
+      "path": "services/api/dist/services/adminRuntimeSnapshotService.js",
+      "size": 6373,
+      "sha256": "8eb69743f16d80c1dfbda37e44c06b29bfcb3e7ccc17fdc0ca851ae8a38a35cb"
+    },
+    {
+      "path": "services/api/dist/services/adminUserAggregationService.js",
+      "size": 44026,
+      "sha256": "e48e3f21ae7294fc0b3cc42b83e6339035aeb6e0167c1d51b8d058ebc928ba51"
+    },
+    {
+      "path": "services/api/dist/services/antiTetherEnforcementService.js",
+      "size": 10568,
+      "sha256": "84fd2116e05e34a20026874c4621e582d9168cad0491c53056f217cc49fba2cc"
+    },
+    {
+      "path": "services/api/dist/services/antiTetherFirewallService.js",
+      "size": 6463,
+      "sha256": "33fb054ab4156bbefe6a783ac8550cf626dce7d7716f4f8b696350d94d0166b2"
+    },
+    {
+      "path": "services/api/dist/services/canonicalClientService.js",
+      "size": 41167,
+      "sha256": "36f807a862bd2902dbd24aff8434ebaaed76407c9101d74535d4cd1c224b7e58"
+    },
+    {
+      "path": "services/api/dist/services/captiveDetectionService.js",
+      "size": 15044,
+      "sha256": "18f3af0e81776908874bb518a38d3811f11a9eb00100e18aad9e4d5a9e0d551b"
+    },
+    {
+      "path": "services/api/dist/services/captiveGatewayRulesService.js",
+      "size": 68829,
+      "sha256": "6c122db1b8b3a28f9c60ecddc9e5b953764bce81fe3ce59f9e310121e9337a45"
+    },
+    {
+      "path": "services/api/dist/services/captivePortalConfig.js",
+      "size": 3540,
+      "sha256": "afbc693f51a570a8ad76df80e213289812a1d56893ff81560dc67083408eded1"
+    },
+    {
+      "path": "services/api/dist/services/captivePortalService.js",
+      "size": 1469,
+      "sha256": "971ba93c77646a0c2e58e91cb72a48ec548aea0c6b000113d39500a5a98742f5"
+    },
+    {
+      "path": "services/api/dist/services/clientIpDiscoveryService.js",
+      "size": 33171,
+      "sha256": "b8935b1727b626d55a0a4e295f686f6cc9a9f8a9fb6cdfd6acafb9ba5e7d3eb6"
+    },
+    {
+      "path": "services/api/dist/services/clientNetworkService.js",
+      "size": 14889,
+      "sha256": "24a62a34c72a80e81561868dd1c1df3dca68223df225f8f8b0a039cb5a62b1c1"
+    },
+    {
+      "path": "services/api/dist/services/clientNetworkSyncWorker.js",
+      "size": 2964,
+      "sha256": "18d2fa94f83f1fbefb58ecca4421cae9a2271b5648efa2691dfead2a31405275"
+    },
+    {
+      "path": "services/api/dist/services/clientTelemetryService.js",
+      "size": 80618,
+      "sha256": "267579a05e696ea300cf535a821988be972d16800af1458936e208ab611077b8"
+    },
+    {
+      "path": "services/api/dist/services/coalescedSingleFlight.js",
+      "size": 926,
+      "sha256": "1a46bbbdba50082907f3b333641f7fa04151ad6ba38c34bcf2af24ef4383f70d"
+    },
+    {
+      "path": "services/api/dist/services/coinCollectionService.js",
+      "size": 35844,
+      "sha256": "8b9d8650d161cb531d335fc26f39633564a4b6fe3e31f8ee51ab9e69905242fe"
+    },
+    {
+      "path": "services/api/dist/services/coinPulseMappingService.js",
+      "size": 6710,
+      "sha256": "fcb88137ef658a02b7fe5b5f289f5250bf536db48a4f6155aa7ba499a9bb245d"
+    },
+    {
+      "path": "services/api/dist/services/coinService.js",
+      "size": 16798,
+      "sha256": "e51affd2e0f6076aca1e2ab812aeee031d34503adb63de0860db252f77fe7d42"
+    },
+    {
+      "path": "services/api/dist/services/dataQuotaService.js",
+      "size": 8363,
+      "sha256": "3d813c173d7c02213f50065fd7b9ebec265f3c0d1b0dd4a0a55cb9c57fe712b1"
+    },
+    {
+      "path": "services/api/dist/services/deviceCanonicalReconciliationReportService.js",
+      "size": 8147,
+      "sha256": "b425f3a15fc6878d2141fb4ded41d3b9c92fb52f5c6fb7ef7888167c735766ed"
+    },
+    {
+      "path": "services/api/dist/services/deviceCanonicalReconciliationService.js",
+      "size": 6107,
+      "sha256": "717a7ef03673eb90279960426c64353713f7ca599fbd5f163fa416231a955035"
+    },
+    {
+      "path": "services/api/dist/services/deviceDisplayNameService.js",
+      "size": 971,
+      "sha256": "b4e5e3b1c46126b9dd7eace4cb281ee064c4835a1431573f87170226bc07f2f6"
+    },
+    {
+      "path": "services/api/dist/services/deviceIdentityGroupingService.js",
+      "size": 2523,
+      "sha256": "a1e687f961bb69559f8387f1964f31822af08291102b8779023b81d4f9422945"
+    },
+    {
+      "path": "services/api/dist/services/deviceLinkService.js",
+      "size": 16335,
+      "sha256": "def61088845205aa53c8ef7fff619ea724a748ed26afef6dcaddc996f9eb0723"
+    },
+    {
+      "path": "services/api/dist/services/deviceMacOwnershipService.js",
+      "size": 3418,
+      "sha256": "92f6aaa67584f36c19b63828103d0a7ddbb245e86abf0e25b946dacf33694196"
+    },
+    {
+      "path": "services/api/dist/services/deviceService.js",
+      "size": 59346,
+      "sha256": "3debb3b93c9affec85b97ea5c4ba5eef0707f6f1846bc7d8c668a434102b41bc"
+    },
+    {
+      "path": "services/api/dist/services/deviceTokenCookieService.js",
+      "size": 1577,
+      "sha256": "b4dbb8a6e3cac68567bdeaf2beff29d9b40ba77d78a7b9886e0a3215ef1811e4"
+    },
+    {
+      "path": "services/api/dist/services/dhcpScopeRuntimeService.js",
+      "size": 13528,
+      "sha256": "6e03d795f1729f0a46755e60a6f536c97b564fed2a7e56883b1bbfce9f2d4dd2"
+    },
+    {
+      "path": "services/api/dist/services/dhcpService.js",
+      "size": 23215,
+      "sha256": "f599eb934f093f002258f2108b5acaace265ca3acb611ae3cd29bb48cb67a5a3"
+    },
+    {
+      "path": "services/api/dist/services/dnsmasqGatewayService.js",
+      "size": 8554,
+      "sha256": "b2d92a6bb8d55ae11c40a434f61493de166088c59083399e51a21e02ef49c374"
+    },
+    {
+      "path": "services/api/dist/services/factoryNetworkProfileModel.js",
+      "size": 11032,
+      "sha256": "9991bddab7e3e38850fe47a98ba35b66469925797a63d69196776b5e84dc8e16"
+    },
+    {
+      "path": "services/api/dist/services/factoryNetworkProfileService.js",
+      "size": 4308,
+      "sha256": "a0349ff1301245f36f2ecb8add2cf706c5716598f3224cef018d0912c5af7cc2"
+    },
+    {
+      "path": "services/api/dist/services/gatewayStartupService.js",
+      "size": 10430,
+      "sha256": "69956ebdc445612bf87c275263bad377ff0c03343086961072b3c3b5fe0b49eb"
+    },
+    {
+      "path": "services/api/dist/services/genericVlanReconciliationCadence.js",
+      "size": 1113,
+      "sha256": "229751539af0504c23a49051e8cfa86e522eeb665aee683495f3dc2fad2105eb"
+    },
+    {
+      "path": "services/api/dist/services/gpio/gpioAdapter.js",
+      "size": 398,
+      "sha256": "314cd30ac3ba100df29ec33bdfcdf1598db2595cdca383cdfc0d9303008e1863"
+    },
+    {
+      "path": "services/api/dist/services/gpio/gpioFactory.js",
+      "size": 751,
+      "sha256": "deaca41e419f3c6aa45d4c9f17ff55e2eebbf944bd9f4d43bba4251faec072ba"
+    },
+    {
+      "path": "services/api/dist/services/gpio/gpioMapping.js",
+      "size": 4247,
+      "sha256": "abc1dcaa5cccb9666854137774e0476557004f3401ecf7614cee6cb965884faf"
+    },
+    {
+      "path": "services/api/dist/services/gpio/linuxGpioAdapter.js",
+      "size": 13923,
+      "sha256": "6077bc90be47fbf65320c5f36c9f61e8f22cd2b282057fe7aaf991796d26757d"
+    },
+    {
+      "path": "services/api/dist/services/gpio/linuxGpioAdapter.LIVE.js",
+      "size": 8145,
+      "sha256": "cca86ba6632290510f6ff0785069b69ae8d715ac22884e180938f61875f6204c"
+    },
+    {
+      "path": "services/api/dist/services/gpio/linuxGpioCapability.js",
+      "size": 4772,
+      "sha256": "bf8f2ece0d121bf76db0d720bdc7ad7e1cb66d2f24acdf9315afba0420a18bd7"
+    },
+    {
+      "path": "services/api/dist/services/gpio/linuxGpioDiscovery.js",
+      "size": 2563,
+      "sha256": "5d4a96588de51140ef3f80a639a9c738f01c07fc4a47a76f59628437647cb1eb"
+    },
+    {
+      "path": "services/api/dist/services/gpio/simulationGpioAdapter.js",
+      "size": 2267,
+      "sha256": "e88784c029f8bd17a5c767c17a5f34b7ec41f27068415e6cc8404e008f04bf54"
+    },
+    {
+      "path": "services/api/dist/services/gpioProfileService.js",
+      "size": 3329,
+      "sha256": "10d74931048ae157f32f9c6043b7e63733ec7967099b563dd4e358da3d3af3cc"
+    },
+    {
+      "path": "services/api/dist/services/hardwareBackend.js",
+      "size": 9091,
+      "sha256": "32179ae2fed7c7a0e09f1e00c7f2daa883be4d0bb1ea5249b2fc77acf7b05784"
+    },
+    {
+      "path": "services/api/dist/services/hardwareManager.js",
+      "size": 7174,
+      "sha256": "5ac1774a4ad08ec4c7bae65dcfb12933d5bb5016976324b77660898359a3d3a7"
+    },
+    {
+      "path": "services/api/dist/services/hardwareRuntimeService.js",
+      "size": 2393,
+      "sha256": "e9d959dab9172017c9595c9a67bf380b751250926957ba25513e8387c976baa9"
+    },
+    {
+      "path": "services/api/dist/services/hardwareService.js",
+      "size": 6083,
+      "sha256": "b7dfd5e439288e9615165e90e47ab483398edfcb9db0ffde854656afec0257b5"
+    },
+    {
+      "path": "services/api/dist/services/healthService.js",
+      "size": 8070,
+      "sha256": "551a163ab60be06fe6fd424e14c618aee5cfb47a7098470e31708f9e550d345d"
+    },
+    {
+      "path": "services/api/dist/services/licenseCenterClientService.js",
+      "size": 23939,
+      "sha256": "bfcd021707f28dc71eca9d5aa89698a447265f57738d9a3c4d5538b45f303024"
+    },
+    {
+      "path": "services/api/dist/services/licensingService.js",
+      "size": 45002,
+      "sha256": "b2f7758d0222369003e2064b36a7a7c7840b594baf168411c6001c73f7d1bb36"
+    },
+    {
+      "path": "services/api/dist/services/linuxAdaptiveSqmCommandRunner.js",
+      "size": 4935,
+      "sha256": "7a210c61a567bde995aaf190c53102758af74c5659fa0e074960f0ce142cd6c4"
+    },
+    {
+      "path": "services/api/dist/services/linuxAdaptiveSqmPlanner.js",
+      "size": 9850,
+      "sha256": "20b242b18a4cb156391a2ccf175612bb37507307c37e9fc94d1a9bf450b0f35f"
+    },
+    {
+      "path": "services/api/dist/services/linuxAdaptiveSqmPreflight.js",
+      "size": 14469,
+      "sha256": "70d877ed729858953eb443be8eedf701478a9c4c16c9986d44cc18fbf8104467"
+    },
+    {
+      "path": "services/api/dist/services/linuxAntiTetherService.js",
+      "size": 9145,
+      "sha256": "ebddd561cc82fae9cde07cb9f2ca8507f69da4c8144657ee6c15084f13bce2f5"
+    },
+    {
+      "path": "services/api/dist/services/linuxAntiTetherV2Service.js",
+      "size": 29258,
+      "sha256": "296956c262981e078b2c06e74d47d277664204ce077808cfc70af37b698767b5"
+    },
+    {
+      "path": "services/api/dist/services/linuxClientTrafficTelemetryService.js",
+      "size": 11338,
+      "sha256": "6ef8f34d52293b8a5db3f2167cd9944f4b5cdd85d47172849b47d62ce5c085aa"
+    },
+    {
+      "path": "services/api/dist/services/linuxDeploymentPreflightService.js",
+      "size": 4687,
+      "sha256": "c6969befdb9bcee5af7d4731bbb250105bca0cf39043ac460e7976586e0ca5ec"
+    },
+    {
+      "path": "services/api/dist/services/linuxGatewayPreflightService.js",
+      "size": 8191,
+      "sha256": "cd9f16186b6ae47fa5d78d275ff42dcd5c9bc868c883e925e3e0797b6d173304"
+    },
+    {
+      "path": "services/api/dist/services/linuxGenericVlanRuntimeService.js",
+      "size": 49006,
+      "sha256": "f4917139a9eaa079a0e819b76c885ef5e6a7aa8756fb6243f63e06b1b3a6846e"
+    },
+    {
+      "path": "services/api/dist/services/linuxLanProvisioningService.js",
+      "size": 3591,
+      "sha256": "c097254f07d62bff1b76e2ce3a7ed3eccb019c352f8c46fb4c5ba0f4c9fe0936"
+    },
+    {
+      "path": "services/api/dist/services/linuxMultiVlanRuntimePlanner.js",
+      "size": 19638,
+      "sha256": "14dc9936376833596eab4f5f94fc0d33c83ca577992f626c41a5cb6685865261"
+    },
+    {
+      "path": "services/api/dist/services/linuxNeighborTableService.js",
+      "size": 2173,
+      "sha256": "cc16e08859eb9aa5dd3037ad852e61e305e42611f61be11375bfc2a436ddb038"
+    },
+    {
+      "path": "services/api/dist/services/linuxNetworkGatewayService.js",
+      "size": 23773,
+      "sha256": "6b1fc71cd995a63be83ca53b8ddcb48f414bb4aa02f6e87758fb84c0fea03758"
+    },
+    {
+      "path": "services/api/dist/services/linuxNetworkProvisioningService.js",
+      "size": 19578,
+      "sha256": "7eaa301dfc20e34fb1ea98666f846ee53d4918fdfc8eb52f980088049cb66f54"
+    },
+    {
+      "path": "services/api/dist/services/linuxPhysicalClientLanBridgeService.js",
+      "size": 31257,
+      "sha256": "091fb0064a46dc819f01b4519a8caacc4a7f4b224330bf9e9f6d9094db89cdcb"
+    },
+    {
+      "path": "services/api/dist/services/linuxSessionBandwidthService.js",
+      "size": 78316,
+      "sha256": "fa49918423546e274eca8f7f4f796b9ae07903339fec8a5e3c68c363b386be1b"
+    },
+    {
+      "path": "services/api/dist/services/linuxSessionBandwidthService.opi-live.js",
+      "size": 67196,
+      "sha256": "977ab8be9443aa69f9122ecd2aa75a09dfd03fee81768369dc9e1cf4ed8abd9a"
+    },
+    {
+      "path": "services/api/dist/services/linuxWanFailoverService.js",
+      "size": 32690,
+      "sha256": "dc9532f6350cafb532949df79dfb1d3792be47b47bf55712d78e60d377df4c9c"
+    },
+    {
+      "path": "services/api/dist/services/macAddressService.js",
+      "size": 1309,
+      "sha256": "803bc09f27b7620f338a3535a71cd1e02e1348f36b311c6adc873d8eb0a22340"
+    },
+    {
+      "path": "services/api/dist/services/macDeduplicationService.js",
+      "size": 6430,
+      "sha256": "bd7998d86476d48aed5f16893bbec643b6d5c23bc4d49aa942c4995bc3bb13ee"
+    },
+    {
+      "path": "services/api/dist/services/mainTrialClientService.js",
+      "size": 11630,
+      "sha256": "eaf3e57dde3e52fcf0e2e503242fbc46bd0319690c8a4efd97a8e51f2b9a91d7"
+    },
+    {
+      "path": "services/api/dist/services/mainTrialStateService.js",
+      "size": 3206,
+      "sha256": "fde114594203e732be2b2f7e3b647a15305a3236acdafeeea09a1252d9e13331"
+    },
+    {
+      "path": "services/api/dist/services/manilaDateRange.js",
+      "size": 2038,
+      "sha256": "1db17f2b47003f19303686bdeb4fdca65959cd4d4422846068f99bc200bdb7de"
+    },
+    {
+      "path": "services/api/dist/services/networkArchitectureService.js",
+      "size": 80301,
+      "sha256": "0721ba83c9fe14d038cdbfa986f2d9e46aff9f70a636947ff15692231149a81c"
+    },
+    {
+      "path": "services/api/dist/services/networkAuthorizationPolicy.js",
+      "size": 2175,
+      "sha256": "0623d1fe9174814347c25687c429e40644a48ca8a9c570f212dce294a8eb7eaa"
+    },
+    {
+      "path": "services/api/dist/services/networkAuthorizationService.js",
+      "size": 1382,
+      "sha256": "269089da8372760927b69e00a2a00b8b37dc9437058523438f4ac9d9a35b5f7b"
+    },
+    {
+      "path": "services/api/dist/services/networkBackendService.js",
+      "size": 23046,
+      "sha256": "0895403f24a41ecf5bd89a69b979ffda6f3d806a4f9a2829d1a8b07e4d8f1394"
+    },
+    {
+      "path": "services/api/dist/services/networkConfigService.js",
+      "size": 42778,
+      "sha256": "5a3cb2c99fff6d133b5656997768916f5d828aa6ec444726d516006e42fbbdff"
+    },
+    {
+      "path": "services/api/dist/services/networkdDualWanService.js",
+      "size": 7386,
+      "sha256": "bbfcfdb81d451c826f51bb23872f605eeb7a971a3fa851b40414ac625636c624"
+    },
+    {
+      "path": "services/api/dist/services/networkdRuntimeService.js",
+      "size": 20421,
+      "sha256": "20f1f9a0fac89a6e603c9418c7bef51bb0f20528b99afd7e5e5ba571513435e1"
+    },
+    {
+      "path": "services/api/dist/services/networkHealthTargetService.js",
+      "size": 2201,
+      "sha256": "7bd92a17cd9e9876fa2429caf14a32fab256ab45f0631452d5d48c99c385a8e6"
+    },
+    {
+      "path": "services/api/dist/services/networkIdentityResolver.js",
+      "size": 3413,
+      "sha256": "584d408f945af5915a76d6a18911fe758c2188e96ea89a30cbeaed236d9d104b"
+    },
+    {
+      "path": "services/api/dist/services/networkInterfaceDiscoveryService.js",
+      "size": 9429,
+      "sha256": "29c23ca4d9259397b09300ff15b20de53bd69b6c38c57b69315c4c51e4359548"
+    },
+    {
+      "path": "services/api/dist/services/networkLatencyService.js",
+      "size": 2437,
+      "sha256": "2d496e3b1bb1375915574933c4118493a55fecc85152e2b7df44bf887c62eb14"
+    },
+    {
+      "path": "services/api/dist/services/networkModularConfigService.js",
+      "size": 37459,
+      "sha256": "ed2cb054a5a3c74ba36bef93eba52c254b5af9efdf21fd76817ff4edb0c30923"
+    },
+    {
+      "path": "services/api/dist/services/networkPortProfileConfigService.js",
+      "size": 14793,
+      "sha256": "4fed809d0291fe20badda9ce8b238be6e7d05fabc7a4b86f407473a64673891d"
+    },
+    {
+      "path": "services/api/dist/services/networkPortProfileModel.js",
+      "size": 15835,
+      "sha256": "63f7a2677ff44d869afc9fc7d0611de4863a3a97fc5222423c643b5d5558b0d7"
+    },
+    {
+      "path": "services/api/dist/services/networkPresenceService.js",
+      "size": 3742,
+      "sha256": "6b6d5a118aeed2a110aa32717636a6d528d71b7914b234c0b673452a6a6801cc"
+    },
+    {
+      "path": "services/api/dist/services/networkReconciliationService.js",
+      "size": 58055,
+      "sha256": "2c3ec338c3b4b591c80341d51f9418b4fb224713145548aa03e3ff90c7886f3e"
+    },
+    {
+      "path": "services/api/dist/services/networkTelemetryService.js",
+      "size": 18725,
+      "sha256": "6eebc581e87739cba4697b864f36903fe897c44de20433fe638f9ff385dd7f19"
+    },
+    {
+      "path": "services/api/dist/services/networkValidationService.js",
+      "size": 18363,
+      "sha256": "e6e7c4f651eb9110f6fdbb694e1e7782b572aadd28d26e4762a63810152365b8"
+    },
+    {
+      "path": "services/api/dist/services/perClientQueueService.js",
+      "size": 6861,
+      "sha256": "acb43e662388ec5284c8579066b7fbac0703b80fe8e3210c1286d6a6c095c275"
+    },
+    {
+      "path": "services/api/dist/services/physicalCoinController.js",
+      "size": 24825,
+      "sha256": "a2f73a3f4071eb39ad28b6e3580fc6a439d8cfa82e644f6bbb32c52adbc5f69f"
+    },
+    {
+      "path": "services/api/dist/services/portalSettingsService.js",
+      "size": 22917,
+      "sha256": "da5a9895f4f0b27dfce60591092566be760d95f8905fd0f726bbb7773d1ff09c"
+    },
+    {
+      "path": "services/api/dist/services/pppoeEnforcementService.js",
+      "size": 12173,
+      "sha256": "8677749d43f4460b876cf032fb6da08a7f4104810761441c6e9e558ab9c7e777"
+    },
+    {
+      "path": "services/api/dist/services/pppoeProvisioningService.js",
+      "size": 106453,
+      "sha256": "d6c24ba1e638ecb0a4a3bba6d358ebaf0218fba1419a2c0721f457b9b0e831ed"
+    },
+    {
+      "path": "services/api/dist/services/pppoeRuntimeService.js",
+      "size": 44232,
+      "sha256": "d2ab8fa4bba00f428d424eb4aaccb6cf3f68050429e6d8459f89c18d9dd60d18"
+    },
+    {
+      "path": "services/api/dist/services/pppoeSubscriberService.js",
+      "size": 24280,
+      "sha256": "489f83b7e0f501daa87a4bc955dba0d8b5ad1d7dbd07bb306ab1154f399e0869"
+    },
+    {
+      "path": "services/api/dist/services/pppoeSubscriptionPortalService.js",
+      "size": 4544,
+      "sha256": "5e3aaa814f34a607dd7c0874faa05bd69a8b3b6d4eeb038f29dde4921131bdf8"
+    },
+    {
+      "path": "services/api/dist/services/pppoeSubscriptionPortalSettingsService.js",
+      "size": 3117,
+      "sha256": "51e5b48ed722190f18b1559b276bc26c064b68016b556eecaca90d2f32f941b3"
+    },
+    {
+      "path": "services/api/dist/services/pppoeWanRuntimeService.js",
+      "size": 10833,
+      "sha256": "f59bb3cea493d0035b1b91ee5fb908db9be432c95d841e6eaf81381a086e609e"
+    },
+    {
+      "path": "services/api/dist/services/presenceService.js",
+      "size": 36303,
+      "sha256": "8f67c856f7b45286e6beeec6e12c9afa711e4850937e4565c3839cdafe72d321"
+    },
+    {
+      "path": "services/api/dist/services/rateService.js",
+      "size": 6224,
+      "sha256": "627743b41d93510a4fb4bf5566b03c89a493c136b4c11418f84d9e9b5adfc73e"
+    },
+    {
+      "path": "services/api/dist/services/readOnlyProbeLimiter.js",
+      "size": 845,
+      "sha256": "5e9f8dc0c53dc31ef79313c68cdc555424a1b246f337522c33c3c89bdb4db7ca"
+    },
+    {
+      "path": "services/api/dist/services/readOnlyTtlCache.js",
+      "size": 2304,
+      "sha256": "ae5ea6f7bd5b0a7ba69bc94df26a7e8e45905223a6f02ec1f0dd65f98549e3e3"
+    },
+    {
+      "path": "services/api/dist/services/rewardsService.js",
+      "size": 24167,
+      "sha256": "b97a909f737e6d6be12267755a06a36433d6df952557ac398102b08ac9768f33"
+    },
+    {
+      "path": "services/api/dist/services/roamingHandoffService.js",
+      "size": 9046,
+      "sha256": "0629e214dae74cdaffb4b099572ec56843cccac9d1de0b927dd412920bbb8896"
+    },
+    {
+      "path": "services/api/dist/services/salesLedgerService.js",
+      "size": 32696,
+      "sha256": "9687cef55b3f4baf14b8686d739988f51b8bd1d56022c7334b8cc770030c44a3"
+    },
+    {
+      "path": "services/api/dist/services/secureVoucherService.js",
+      "size": 20355,
+      "sha256": "262f5f5635d9d5010d7320bf43ab5d2dbdd0d4872e53ad581902f833a75ccc54"
+    },
+    {
+      "path": "services/api/dist/services/securityAccessControlService.js",
+      "size": 19119,
+      "sha256": "25abdb60a0c4f5472d0190eb1b62c291a9fce835ed3de585435857a6589738ef"
+    },
+    {
+      "path": "services/api/dist/services/securityAddressValidation.js",
+      "size": 1592,
+      "sha256": "bcd9669f6ca6e0d5dc5ae6f36563a0c7e135a08ead1b30ce10442246f5793553"
+    },
+    {
+      "path": "services/api/dist/services/securityEnforcementService.js",
+      "size": 95978,
+      "sha256": "6b5ae3e9fbc9365d5ae07ba80abace24d46f53a9f56f5e61b79838474f7a2c99"
+    },
+    {
+      "path": "services/api/dist/services/sessionBandwidthOverrideService.js",
+      "size": 2400,
+      "sha256": "43bd308693fa0b5f36f3153272898cf1ff18521aae39015549f049960cf48bf2"
+    },
+    {
+      "path": "services/api/dist/services/sessionNetworkBridgeService.js",
+      "size": 17421,
+      "sha256": "18b8a5c9810449937fba88e9a3b049d8a9f4348cad076d67a65c746f07040013"
+    },
+    {
+      "path": "services/api/dist/services/sessionProtectionService.js",
+      "size": 3039,
+      "sha256": "2909fde2aef05ee84d47b4c72906c04526e047426c58aaafb4c0e48ac4a954dc"
+    },
+    {
+      "path": "services/api/dist/services/sessionRuntimeAttachmentService.js",
+      "size": 8334,
+      "sha256": "f8321835a594f019db95f93a4aa73eda19cc06d7ec7fb1ced04a729480035fa5"
+    },
+    {
+      "path": "services/api/dist/services/sessionService.js",
+      "size": 74924,
+      "sha256": "4a5911757f96d2c0c0ee3a99f8d232e418428b1de149d1f720937c702028c577"
+    },
+    {
+      "path": "services/api/dist/services/setupService.js",
+      "size": 19744,
+      "sha256": "3f0c77a954d9fa66f5a8a6793520004c8f1a28b35ec0f679075c17d1c887ad69"
+    },
+    {
+      "path": "services/api/dist/services/softwareCoinService.js",
+      "size": 3808,
+      "sha256": "7e5c2f253eb539c4b9b0b6d9611eb2d620c3805d00025f2c3394254038a7a03e"
+    },
+    {
+      "path": "services/api/dist/services/softwareUpdateService.js",
+      "size": 30362,
+      "sha256": "bcc2f404b55c8c4246440c83b7763b3b6cf5f9be71536d2dacd93482bdbdff56"
+    },
+    {
+      "path": "services/api/dist/services/staleWhileRefreshCache.js",
+      "size": 3660,
+      "sha256": "6d0cd08a99f87ebdcc7ebd2374820e26b688908ccc42c483cba95e4e06af3ee3"
+    },
+    {
+      "path": "services/api/dist/services/subvendoBootConfigService.js",
+      "size": 7746,
+      "sha256": "f24a646d31dc9a78c2a1b6723c7eec696d74d0e7cdc7f95b1b92e11791d9f334"
+    },
+    {
+      "path": "services/api/dist/services/subvendoLicenseService.js",
+      "size": 17516,
+      "sha256": "c4f0037efe568b9f5c652e8db4ca6b77de36e5102b8a75c6252210206a39a1f1"
+    },
+    {
+      "path": "services/api/dist/services/subvendoNetworkPlanningService.js",
+      "size": 4705,
+      "sha256": "e6ef145a34f38e18d0da0872368bd0e24ac9e663e53a80ce020fe0d93a86932a"
+    },
+    {
+      "path": "services/api/dist/services/subvendoRuntimeCutoverPlan.js",
+      "size": 5279,
+      "sha256": "58aceea71379057ed01d19a4e6f4605baa2863b895b82266c0ab0913b705dee0"
+    },
+    {
+      "path": "services/api/dist/services/subvendoTopologyPlan.js",
+      "size": 9422,
+      "sha256": "5fb4b35a1e600e3acd53636f3f48ddeca1595566c591f66b274e0db8d86d1c39"
+    },
+    {
+      "path": "services/api/dist/services/supportChatService.js",
+      "size": 8852,
+      "sha256": "1d30f82e7e963f9e9aaaf4979dc4edfa5280555226308cf52f605e56295d8860"
+    },
+    {
+      "path": "services/api/dist/services/systemMetricsService.js",
+      "size": 14608,
+      "sha256": "6648dd6646a148c7abe3bc042a88933c499fd62dcdc21d3d8cf2a63c6dec82ed"
+    },
+    {
+      "path": "services/api/dist/services/systemPowerService.js",
+      "size": 6067,
+      "sha256": "e3a431e60e1d597db26ab8b4ad7a8113480c1214dcd12b1a80a8602829b976ef"
+    },
+    {
+      "path": "services/api/dist/services/systemRebootService.js",
+      "size": 1880,
+      "sha256": "e22ab296fb3f6dba3e3f5f846e57be82646ba122090779cdb3bc552a4c05421c"
+    },
+    {
+      "path": "services/api/dist/services/systemScheduleService.js",
+      "size": 18676,
+      "sha256": "b29daff2f0c4f04d3428579215257dc6e0f4ebd5366339e2dcd3b4bdc79cc206"
+    },
+    {
+      "path": "services/api/dist/services/systemTimeService.js",
+      "size": 17859,
+      "sha256": "5227a35abf9a38349eac39016bea33872ae08ea54aa8d0786a012aa953b34e99"
+    },
+    {
+      "path": "services/api/dist/services/usbBackupService.js",
+      "size": 32763,
+      "sha256": "639dfcab3b4f1123588b4c409c9e15a490276dcf52955ae8db4862437ca3154f"
+    },
+    {
+      "path": "services/api/dist/services/vendoLogsService.js",
+      "size": 12691,
+      "sha256": "43e798bfad455348be1e52e16c31bfee05013d67cec6de08aad4f76ab7ae0cd5"
+    },
+    {
+      "path": "services/api/dist/services/voucherService.js",
+      "size": 32565,
+      "sha256": "d848525d3f7a54fc4bbeabea4482abc2f3e88948e47889263233f0072c193af4"
+    },
+    {
+      "path": "services/api/dist/services/walledGardenDnsmasqService.js",
+      "size": 12403,
+      "sha256": "69c4c23bf25cd77fe71b8493ee103303edc6c5acb2c6b3a11966847073fea991"
+    },
+    {
+      "path": "services/api/dist/services/walledGardenDomainResolver.js",
+      "size": 1765,
+      "sha256": "a93029065dc1da7e37cd6f0bf408fa0a31847d92b89930a44dafe665f37a1466"
+    },
+    {
+      "path": "services/api/dist/services/walledGardenNftSetVerification.js",
+      "size": 3338,
+      "sha256": "cc13e280e83591e7da69a8ec03a2b47b2d2cac583e4827325543dc48463926c6"
+    },
+    {
+      "path": "services/api/dist/services/walledGardenPolicyQueue.js",
+      "size": 745,
+      "sha256": "4e7ff7ccf3c5869dddda74de575b5bd8c8b8471ff832211179a5042d3f0b5f6b"
+    },
+    {
+      "path": "services/api/dist/services/wanEffectiveInterfaceMigrationService.js",
+      "size": 50597,
+      "sha256": "87c1cc20cbd29813408563fc2b69372f33e1096b45a083bd2f929cc082968667"
+    },
+    {
+      "path": "services/api/dist/services/wanNetworkdTransactionService.js",
+      "size": 57710,
+      "sha256": "3a271b563085923d2349813c54b80f76365439ae8c2201d4bf28a678e3f6f771"
+    },
+    {
+      "path": "services/api/dist/services/wanNetworkManagerTransactionService.js",
+      "size": 48429,
+      "sha256": "07a1b86f81ef79c79d3c6c4b971d47357363169de5c72372dd92b95b06b9cfed"
+    },
+    {
+      "path": "services/api/dist/services/wanPhase1bApplyService.js",
+      "size": 12578,
+      "sha256": "41d9a662eb5fa31b72bbf95bf6a423067c63a633ee31f5476f5ecadbd36efaaa"
+    },
+    {
+      "path": "services/api/dist/services/wanTransactionCoordinatorLinuxAdapter.js",
+      "size": 33211,
+      "sha256": "b1934221cd66e193f5ff38b18f7b08553a04f2096238336eb7538271b9723c76"
+    },
+    {
+      "path": "services/api/dist/services/wanTransactionCoordinatorService.js",
+      "size": 30809,
+      "sha256": "182939dc8eff26fb91c6402d68ae5a9d436920f8a98599966505a0a219073acb"
+    },
+    {
+      "path": "services/api/dist/services/workerDiagnostics.js",
+      "size": 1890,
+      "sha256": "ec0598ed2000d30c59f89a332babcc0038c876e9c4d76cdac5e0f7ebbe465fce"
+    },
+    {
+      "path": "services/api/dist/services/workerIntervalService.js",
+      "size": 1399,
+      "sha256": "b221a7507de2efa1a173c49d1f29dd20cb5b4a4bab91df2335ad7d04e4f29590"
+    },
+    {
+      "path": "services/api/dist/services/zeroTierMonitoringService.js",
+      "size": 9662,
+      "sha256": "c22ea9d7e18c201ee72bb96df92c4f3ae88882bdde3a156cc3b95763f31ea4cd"
+    },
+    {
+      "path": "services/api/dist/update-center/index.html",
+      "size": 3790,
+      "sha256": "2f3676103ebb68613d7784fa53c3d0641a81284d315e4f9a6237918d4d6163d4"
+    },
+    {
+      "path": "services/api/dist/update-center/software-update-center-20261203.css",
+      "size": 6823,
+      "sha256": "7bc5ef4fd617fdf079c9639bce9522fa500a516b61bb6be61a48757ea8fe8f59"
+    },
+    {
+      "path": "services/api/dist/update-center/software-update-center-20261203.js",
+      "size": 13009,
+      "sha256": "527a15dbe93437a084e6bbba5033a501decf8aa10e7cf822fbde47473944c3f5"
+    },
+    {
+      "path": "services/api/dist/update/applyUpdate.js",
+      "size": 15199,
+      "sha256": "1394ba4be7ec488dce7160d6cf1da8ad10ed9cfa979893a9a0727d25d631c0ec"
+    },
+    {
+      "path": "services/api/dist/version.json",
+      "size": 50,
+      "sha256": "c89fdf8957a5baea97a6fb07f361b70ceeced8beee3c38b62c160f1a4d2884a9"
+    }
+  ],
+  "databaseMigration": "none",
+  "releaseNotes": [
+    "Stable channel discovery for future signed releases",
+    "Legacy fixed manifest URLs now fall back to the stable channel and select the newest verified version",
+    "Manifest cache protection and stale-channel warning"
+  ],
+  "createdAt": "2026-12-26T04:17:00.045Z",
+  "signature": {
+    "algorithm": "Ed25519",
+    "keyId": "90bd62c948db0a22",
+    "value": "OJcrmrXctT2NUP4iSjLAm9pBBCjMPgzAHZSWFgidBo7V5M1juAMitqMdqwEOXUGQvZNFG7Fy+hhu/XrTRuZmDQ=="
+  }
+}
