@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.20",
+  "version": "1.0.21",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.20/kalebfi-1.0.20-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.21/kalebfi-1.0.21-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "5a6dddb88eb1a1a0719a16672252bb5ec16612c29c8368b10352e0962214307f",
-    "size": 739314
+    "sha256": "588010f5f5269174019fdf9a591d3cc944a9386953634c00860c95818319e770",
+    "size": 739362
   },
   "replaceTrees": [
     "services/api/dist"
@@ -1181,8 +1181,8 @@
     },
     {
       "path": "services/api/dist/update-center/software-update-center-20261203.css",
-      "size": 6823,
-      "sha256": "7bc5ef4fd617fdf079c9639bce9522fa500a516b61bb6be61a48757ea8fe8f59"
+      "size": 6942,
+      "sha256": "5be4589f700d95f32dde64ae6558e13e0f85f466bff3f569e6cba4bb3144d9b6"
     },
     {
       "path": "services/api/dist/update-center/software-update-center-20261203.js",
@@ -1197,19 +1197,18 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "c89fdf8957a5baea97a6fb07f361b70ceeced8beee3c38b62c160f1a4d2884a9"
+      "sha256": "159ea8dd38e18447652920d0b27d2ba4dfa710d0ef3ee4e4c6f4cdd7688c761a"
     }
   ],
   "databaseMigration": "none",
   "releaseNotes": [
-    "Stable channel discovery for future signed releases",
-    "Legacy fixed manifest URLs now fall back to the stable channel and select the newest verified version",
-    "Manifest cache protection and stale-channel warning"
+    "Fix empty verified-package card after an update",
+    "Honor the HTML hidden contract despite the install card flex layout"
   ],
-  "createdAt": "2026-12-26T04:17:00.045Z",
+  "createdAt": "2026-12-26T04:45:16.334Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "OJcrmrXctT2NUP4iSjLAm9pBBCjMPgzAHZSWFgidBo7V5M1juAMitqMdqwEOXUGQvZNFG7Fy+hhu/XrTRuZmDQ=="
+    "value": "BBMFbVjR/MAUxyQevOElFgxhkZNh8drVIByo6+EM43sc410E76iEUoCY8+iUVhNfr/8Es/ubZzJRffNZFVkrCw=="
   }
 }
