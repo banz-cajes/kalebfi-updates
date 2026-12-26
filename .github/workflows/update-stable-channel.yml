@@ -18,6 +18,9 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || github.event.release.prerelease == false
     runs-on: ubuntu-latest
     steps:
+      - name: Check out channel repository
+        uses: actions/checkout@v4
+
       - name: Resolve release
         id: release
         env:
