@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.21",
+  "version": "1.0.23",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.21/kalebfi-1.0.21-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.23/kalebfi-1.0.23-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "588010f5f5269174019fdf9a591d3cc944a9386953634c00860c95818319e770",
-    "size": 739362
+    "sha256": "9830dcd388249a686e9a439d05fb71cc567e8f8972e6610dbc804129149a5696",
+    "size": 758183
   },
   "replaceTrees": [
     "services/api/dist"
@@ -31,8 +31,8 @@
     },
     {
       "path": "services/api/dist/database.js",
-      "size": 67008,
-      "sha256": "65d490c7815d97876f13d14d67b724eea19fe94d94bdb22d17413b6b2165566b"
+      "size": 67416,
+      "sha256": "8cff933adf7474cbd387c4c0c2c1fd6e471cedc71ff878d6ac3eb6bd9f20f56e"
     },
     {
       "path": "services/api/dist/hardware/drivers/espSubvendoDriver.js",
@@ -136,8 +136,8 @@
     },
     {
       "path": "services/api/dist/routes/admin.js",
-      "size": 246369,
-      "sha256": "58bff51d7066f7b21996cde35a0f9fa6f1c320c75a7933d8a696dc764c730f87"
+      "size": 256162,
+      "sha256": "d67152c2746f264e716ab1925127fcfb84952037db85a5e23223429d36f87910"
     },
     {
       "path": "services/api/dist/routes/adminAntiTetherV2.js",
@@ -525,6 +525,11 @@
       "sha256": "e51affd2e0f6076aca1e2ab812aeee031d34503adb63de0860db252f77fe7d42"
     },
     {
+      "path": "services/api/dist/services/databaseMaintenanceService.js",
+      "size": 13727,
+      "sha256": "e8238ab7b46f71d90a7f768b168df783babe76c3389b5fc64bb635df517f2015"
+    },
+    {
       "path": "services/api/dist/services/dataQuotaService.js",
       "size": 8363,
       "sha256": "3d813c173d7c02213f50065fd7b9ebec265f3c0d1b0dd4a0a55cb9c57fe712b1"
@@ -801,8 +806,8 @@
     },
     {
       "path": "services/api/dist/services/networkArchitectureService.js",
-      "size": 80301,
-      "sha256": "0721ba83c9fe14d038cdbfa986f2d9e46aff9f70a636947ff15692231149a81c"
+      "size": 81812,
+      "sha256": "0481d74b03d5bd93b918fb58a03825da464d9e3861182d7cc29e27ff28ee1ded"
     },
     {
       "path": "services/api/dist/services/networkAuthorizationPolicy.js",
@@ -875,6 +880,11 @@
       "sha256": "6b6d5a118aeed2a110aa32717636a6d528d71b7914b234c0b673452a6a6801cc"
     },
     {
+      "path": "services/api/dist/services/networkProfileService.js",
+      "size": 35460,
+      "sha256": "ddf77c8be1c450044ae361afcdd0104254a9dfbcfd532562ea090f0486f733d6"
+    },
+    {
       "path": "services/api/dist/services/networkReconciliationService.js",
       "size": 58055,
       "sha256": "2c3ec338c3b4b591c80341d51f9418b4fb224713145548aa03e3ff90c7886f3e"
@@ -898,6 +908,11 @@
       "path": "services/api/dist/services/physicalCoinController.js",
       "size": 24825,
       "sha256": "a2f73a3f4071eb39ad28b6e3580fc6a439d8cfa82e644f6bbb32c52adbc5f69f"
+    },
+    {
+      "path": "services/api/dist/services/portableDataBackupService.js",
+      "size": 26667,
+      "sha256": "29202b795d736a636440aa030e1d2d5fe6190615053376b6d5246e042b119189"
     },
     {
       "path": "services/api/dist/services/portalSettingsService.js",
@@ -1197,18 +1212,18 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "159ea8dd38e18447652920d0b27d2ba4dfa710d0ef3ee4e4c6f4cdd7688c761a"
+      "sha256": "94c0dcc9115c7b81dcdd23240b03684a6acd3aab088dcb831c2b2ff4e8762d66"
     }
   ],
   "databaseMigration": "none",
   "releaseNotes": [
-    "Fix empty verified-package card after an update",
-    "Honor the HTML hidden contract despite the install card flex layout"
+    "Fix false duplicate validation when generated vlan-10 mirrors active ISP1 VLAN10.",
+    "Keep true VLAN ownership conflicts blocked."
   ],
-  "createdAt": "2026-12-26T04:45:16.334Z",
+  "createdAt": "2026-12-26T06:40:05.024Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "BBMFbVjR/MAUxyQevOElFgxhkZNh8drVIByo6+EM43sc410E76iEUoCY8+iUVhNfr/8Es/ubZzJRffNZFVkrCw=="
+    "value": "sqesfpbxSJLEt4v+MjevGecwLSZm4THQ59476sgZNkaLpsas+2DLdou1XVXhRwOGNO+ItBt1VOnTSPBjtlD8Bw=="
   }
 }
