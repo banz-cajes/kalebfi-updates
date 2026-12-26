@@ -20,6 +20,8 @@ jobs:
     steps:
       - name: Check out channel repository
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Resolve release
         id: release
