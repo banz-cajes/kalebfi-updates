@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.24",
+  "version": "1.0.25",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.24/kalebfi-1.0.24-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.25/kalebfi-1.0.25-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "afe135ed379902996432f9f359664123dd0cd014e55efc5814aa83838bda8e99",
-    "size": 761274
+    "sha256": "15623a7cf4db7723450d18e0baf3e08d29a9aa88c07e1d74b4807fb4302b01ce",
+    "size": 726473
   },
   "replaceTrees": [
     "services/api/dist"
@@ -31,8 +31,8 @@
     },
     {
       "path": "services/api/dist/database.js",
-      "size": 68381,
-      "sha256": "8df33d8ce20c5a3b8a646dcad69c5b242c8e0903fba9a0d86975e61d8fafaff3"
+      "size": 60757,
+      "sha256": "49cbca332da03b07f10c4542933eef6177c5cf11b31b821371bf205817cdda83"
     },
     {
       "path": "services/api/dist/hardware/drivers/espSubvendoDriver.js",
@@ -51,8 +51,8 @@
     },
     {
       "path": "services/api/dist/hardware/espCoinCreditService.js",
-      "size": 6568,
-      "sha256": "f962928157556fba94e3d58d00b95db743b9fddf08e83a135def2bb719b28940"
+      "size": 3708,
+      "sha256": "eeb82a170af9325b60531de049ab3298c04cabe7f4794e186a1fb39e80097a41"
     },
     {
       "path": "services/api/dist/hardware/espCollectionBinding.js",
@@ -66,8 +66,8 @@
     },
     {
       "path": "services/api/dist/hardware/hardwareConfigService.js",
-      "size": 5991,
-      "sha256": "0461717dfdf2175492ebc4658225dd72d7dfde4107ebf0e9c77a199f46a40b97"
+      "size": 6426,
+      "sha256": "3327239f9c358723014478b5188bfbef1b406bd1dbadb216adcc263002f3baec"
     },
     {
       "path": "services/api/dist/hardware/hardwareEventService.js",
@@ -116,13 +116,8 @@
     },
     {
       "path": "services/api/dist/middleware/adminAuth.js",
-      "size": 2597,
-      "sha256": "fe3d62fa28e6766d80d2429cced60257c74bde578ef985464c4994c524a3c379"
-    },
-    {
-      "path": "services/api/dist/middleware/httpErrorHandler.js",
-      "size": 3390,
-      "sha256": "b587525fd64d7e174b55392002a5e8fb40ffc274e6ab829e4b91ed0c6b34211a"
+      "size": 1848,
+      "sha256": "78eae9d426e14271e7b5e09a59b59e22433b64d5a521677f5c09a59d25c195f3"
     },
     {
       "path": "services/api/dist/middleware/licenseGate.js",
@@ -136,8 +131,28 @@
     },
     {
       "path": "services/api/dist/routes/admin.js",
-      "size": 257508,
-      "sha256": "3871b4a2ec0888c8d736f5da76cabceb171a574f73fef5765213722cf1c84cbd"
+      "size": 244007,
+      "sha256": "34aa758ba1bf62c45c4292e7254dcfc578aa7db440aeab3b03f61ae58c2c50ec"
+    },
+    {
+      "path": "services/api/dist/routes/admin.step8f.backup.js",
+      "size": 7892,
+      "sha256": "146d74d390c570d4ca633e271d8048cf557299aacbd07f281eef6a6a98a6eeec"
+    },
+    {
+      "path": "services/api/dist/routes/admin.step8kdd.backup.js",
+      "size": 62051,
+      "sha256": "9ec87de2981cc284dc39697621fa78d57d545fa547bc3326b122d7df6a2a5966"
+    },
+    {
+      "path": "services/api/dist/routes/admin.step8kfc.backup.js",
+      "size": 63109,
+      "sha256": "029d419a88dc07d601e7579e75e04a4fcfef98e3174e1f14b80949f55188348c"
+    },
+    {
+      "path": "services/api/dist/routes/admin.step9-b8c1-b2-v2-20260825-041612.backup.js",
+      "size": 71820,
+      "sha256": "b99e9ec0fd052c281575d54786a3eff63533369bc030523c563412ad6e77128d"
     },
     {
       "path": "services/api/dist/routes/adminAntiTetherV2.js",
@@ -191,8 +206,8 @@
     },
     {
       "path": "services/api/dist/routes/devices.js",
-      "size": 15919,
-      "sha256": "f368f3e83ea16d9172b39e4200271de4b192e7465a4a92ddf5d45695773fe2ca"
+      "size": 14611,
+      "sha256": "06a3d433f623f2cd24643b6afc7828a36dcbf3fbc2b2c3dd31e12c9e9cca5f79"
     },
     {
       "path": "services/api/dist/routes/hardware.js",
@@ -201,8 +216,8 @@
     },
     {
       "path": "services/api/dist/routes/portal.js",
-      "size": 33768,
-      "sha256": "c8b31f5fbe3ac8ae000f1e51fa8d3581334974475363b2cc46738780743595b6"
+      "size": 30255,
+      "sha256": "27aff4e41fac67dd41b604b8ddb4d057f20052235c08c9efb7a78aed80dd4013"
     },
     {
       "path": "services/api/dist/routes/portalVoucher.js",
@@ -216,13 +231,13 @@
     },
     {
       "path": "services/api/dist/routes/sessions.js",
-      "size": 11154,
-      "sha256": "7161e9c03c103791cb628dfb91350aa7af47c56a95c63a525d059cfd2d856bbd"
+      "size": 10907,
+      "sha256": "88488d9172671ba595d964dbbd4095cae249b390c8287f1abe56e1339c1848d0"
     },
     {
       "path": "services/api/dist/routes/subvendo.js",
-      "size": 5310,
-      "sha256": "d78cbee1c674351c07c3eef3acd21fa6facf6cd374e3bf102109ee8e0e0ae653"
+      "size": 5311,
+      "sha256": "2fdc26d563b33d46a6549abd7632b32b9d45003bade6dfdab485fd2a0d9710f4"
     },
     {
       "path": "services/api/dist/routes/supportChat.js",
@@ -230,94 +245,9 @@
       "sha256": "cdb0f33165f06b5d8716c5bbd9f665e5bd7755f2610fbc7304541e781ceca850"
     },
     {
-      "path": "services/api/dist/scripts/dedupeMacOwners.js",
-      "size": 1950,
-      "sha256": "30d1a76f66c6eaa3049426a8c5e20121c82de23128a7ae13e05a83306647f249"
-    },
-    {
-      "path": "services/api/dist/scripts/deviceReconciliationApply.js",
-      "size": 1654,
-      "sha256": "b998f462d4964a6e644c39b5750530e2e5a1bc39d6f7617e2e91accc69c94e15"
-    },
-    {
-      "path": "services/api/dist/scripts/deviceReconciliationApplyPreview.js",
-      "size": 2699,
-      "sha256": "0b871c6c314d8d1c24ccea7d7deaf0f59d39f1d70c8ba4b612962fcf89e0dc8f"
-    },
-    {
-      "path": "services/api/dist/scripts/deviceReconciliationDryRun.js",
-      "size": 1882,
-      "sha256": "9202026ff29a22b42fcbb70ca26eab3e6895c8bc2bc934e6c1ae5737e1dd6d85"
-    },
-    {
-      "path": "services/api/dist/scripts/exportOpiActivationRequest.js",
-      "size": 1425,
-      "sha256": "6d20b4fcf316b8e433c5371b20b0d8f7243b633f9cbb6c7b688d888b9fd11b5f"
-    },
-    {
-      "path": "services/api/dist/scripts/inspectCpuUsage.js",
-      "size": 13362,
-      "sha256": "a7733572aa73d7ed3d32e760ff875c7f64da6630ed6ee50a6a5fcb24fe5581f2"
-    },
-    {
-      "path": "services/api/dist/scripts/inspectProductionVlan13.js",
-      "size": 12558,
-      "sha256": "d04238dad2fde8967f99a1751d26c9737e11ad2288b8c41de40870150167ad4a"
-    },
-    {
-      "path": "services/api/dist/scripts/migrateCanonicalClients.js",
-      "size": 978,
-      "sha256": "9365b7b01bcbef44a222fb155222c877bac30b457a8606bee0ea3332705369d8"
-    },
-    {
-      "path": "services/api/dist/scripts/migrateLegacyClientVlanToGeneric.js",
-      "size": 10781,
-      "sha256": "492b94ad78cbe469846ffd4a14482d219e559ab857a716c1e7e776b57bdb1df6"
-    },
-    {
-      "path": "services/api/dist/scripts/pppoePoolNatBoot.js",
-      "size": 1980,
-      "sha256": "8db07386aef270510bfb53f0db110eade84a81ad7a73f03f289eb3f48fd86edb"
-    },
-    {
-      "path": "services/api/dist/scripts/preflightVlanSubvendoMigration.js",
-      "size": 9251,
-      "sha256": "bb8fe77ef131c1de51ad2ff766d44ffc9d9e8839e0207983eeb54d2761b614b9"
-    },
-    {
-      "path": "services/api/dist/scripts/reclaimStaleMacOwnerConflicts.js",
-      "size": 4609,
-      "sha256": "2117b6372439bee266f009eb45f3b1c38264f2f1544f6c0814f63afff3ed051d"
-    },
-    {
-      "path": "services/api/dist/scripts/reconcileCanonicalClients.js",
-      "size": 12978,
-      "sha256": "8d7dd165e57ef4074c783fa2a3cb9403ffe3eafa0f86d851f710d3f2cb3043e8"
-    },
-    {
-      "path": "services/api/dist/scripts/resetAdminPassword.js",
-      "size": 1311,
-      "sha256": "c27af2cfeaa7162252c39932cddf8cbbc5c26317584aac81c400c12d3a931f18"
-    },
-    {
-      "path": "services/api/dist/scripts/resetClientState.js",
-      "size": 6602,
-      "sha256": "2d2ee8a9ab3d72bb07d9b2afce4aaff34486b9a81d2c456c81afa19a66a353fb"
-    },
-    {
-      "path": "services/api/dist/scripts/verifyProductionClientVlanResolver.js",
-      "size": 1090,
-      "sha256": "95184c56e37d7b12daa18a78dc1418d583831e48296bf641a681738a6a0acbff"
-    },
-    {
-      "path": "services/api/dist/scripts/verifyProductionSubvendoAutoMapping.js",
-      "size": 4219,
-      "sha256": "d4a83dbb60ac21b479d8cde176d58d51c98e8c50428291cf7a31e5c8fe720d72"
-    },
-    {
       "path": "services/api/dist/server.js",
-      "size": 39994,
-      "sha256": "02035a1197d0d4b630ecd6784532d78017840c3dc59fb1c9b950fc31b24bfd70"
+      "size": 35981,
+      "sha256": "3672284cd1455297dba08adccb77c6760ac2aab29ed63916d5be93dbead1fc24"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -326,8 +256,8 @@
     },
     {
       "path": "services/api/dist/services/accessPointDiscoveryService.js",
-      "size": 27893,
-      "sha256": "61d7d1bb97e70b99cde55925bc186893aa53c0a76954cdf47412db67ff9065ab"
+      "size": 27869,
+      "sha256": "62b8b80af6e5b025fce2d2e5821ab89a9266e744e5ed6929aac8b47a61f409b2"
     },
     {
       "path": "services/api/dist/services/accessPointHealthService.js",
@@ -336,8 +266,8 @@
     },
     {
       "path": "services/api/dist/services/accessPointService.js",
-      "size": 12284,
-      "sha256": "d54bfea832515ade9efdb7412dbc70a088794bcc225356de1dbd544857515203"
+      "size": 12295,
+      "sha256": "b76cbdc13c8c75af062e4a319f3808ea3b1608b233455e3f0507d9c921214e79"
     },
     {
       "path": "services/api/dist/services/adaptiveSqmActivationGate.js",
@@ -421,8 +351,8 @@
     },
     {
       "path": "services/api/dist/services/adminAuthService.js",
-      "size": 14760,
-      "sha256": "00171a16fd4f62e7867aaf9414384b0f069ae2309566e41574bcd7c1841d1030"
+      "size": 13118,
+      "sha256": "f37b53d2ed470c81d4d0e58a0941fe4251953b8b01f5b022e4bc7a1bee6b02a8"
     },
     {
       "path": "services/api/dist/services/adminCacheWarmupService.js",
@@ -441,8 +371,8 @@
     },
     {
       "path": "services/api/dist/services/adminRuntimeSnapshotService.js",
-      "size": 6373,
-      "sha256": "8eb69743f16d80c1dfbda37e44c06b29bfcb3e7ccc17fdc0ca851ae8a38a35cb"
+      "size": 6372,
+      "sha256": "8dd6ccd07de7ef51a4cf6733864bbad1b7728ab5b0fc3d78caa7e1e28afdc0fd"
     },
     {
       "path": "services/api/dist/services/adminUserAggregationService.js",
@@ -456,23 +386,23 @@
     },
     {
       "path": "services/api/dist/services/antiTetherFirewallService.js",
-      "size": 6463,
-      "sha256": "33fb054ab4156bbefe6a783ac8550cf626dce7d7716f4f8b696350d94d0166b2"
+      "size": 6636,
+      "sha256": "52b18c53cc60357f5451274c7aadf17deaa18763408cd1c26df00515412a81c0"
     },
     {
       "path": "services/api/dist/services/canonicalClientService.js",
-      "size": 41167,
-      "sha256": "36f807a862bd2902dbd24aff8434ebaaed76407c9101d74535d4cd1c224b7e58"
+      "size": 37350,
+      "sha256": "4cc348b606d1a043b9bdbd4410c58f805aa0914e64a491a3e5add6248e070a20"
     },
     {
       "path": "services/api/dist/services/captiveDetectionService.js",
-      "size": 15044,
-      "sha256": "18f3af0e81776908874bb518a38d3811f11a9eb00100e18aad9e4d5a9e0d551b"
+      "size": 15000,
+      "sha256": "11cae4637291391f2219c80496028714613ebd9e37262a4d6255cc7d8c301ed6"
     },
     {
       "path": "services/api/dist/services/captiveGatewayRulesService.js",
-      "size": 68829,
-      "sha256": "6c122db1b8b3a28f9c60ecddc9e5b953764bce81fe3ce59f9e310121e9337a45"
+      "size": 68991,
+      "sha256": "f37d1c67d77309f4baade7d91324f9d0b7f08a305808c81490a44c677d8a0e4e"
     },
     {
       "path": "services/api/dist/services/captivePortalConfig.js",
@@ -501,8 +431,8 @@
     },
     {
       "path": "services/api/dist/services/clientTelemetryService.js",
-      "size": 81829,
-      "sha256": "98c145dc34c309f90d0e4028fe1a8894e03a28fbe71d18f19e8c63a5c5841a24"
+      "size": 78282,
+      "sha256": "4cc69b7846be0f664e89fc394fa54845f12375826eeba2df7a877c1e3c99bd95"
     },
     {
       "path": "services/api/dist/services/coalescedSingleFlight.js",
@@ -511,8 +441,8 @@
     },
     {
       "path": "services/api/dist/services/coinCollectionService.js",
-      "size": 35844,
-      "sha256": "8b9d8650d161cb531d335fc26f39633564a4b6fe3e31f8ee51ab9e69905242fe"
+      "size": 34931,
+      "sha256": "d07ce53478814a6251624eea3c6e9aa7bca072f3cb28265194ba3e14fc3c1a59"
     },
     {
       "path": "services/api/dist/services/coinPulseMappingService.js",
@@ -521,13 +451,18 @@
     },
     {
       "path": "services/api/dist/services/coinService.js",
-      "size": 16798,
-      "sha256": "e51affd2e0f6076aca1e2ab812aeee031d34503adb63de0860db252f77fe7d42"
+      "size": 16086,
+      "sha256": "ec94eb1541071ba93f65681695202bcce9d29ee9d71f9e852fb286b31f6e2837"
+    },
+    {
+      "path": "services/api/dist/services/coinService.step8kfe-v2.backup.js",
+      "size": 4448,
+      "sha256": "c2019f9874f0471c328d9fe9e5a4148409bed1ef0ba02d62104bd96a89e2af3f"
     },
     {
       "path": "services/api/dist/services/databaseMaintenanceService.js",
-      "size": 14374,
-      "sha256": "a11f9f0f5872bd363d844886956cd99c7e868d07be1e0fcf986cd39d9814c2ec"
+      "size": 16771,
+      "sha256": "324b2fe71ed33cc0da4ba96b1009744cfb0f403f4bb3588f643362105e051d2d"
     },
     {
       "path": "services/api/dist/services/dataQuotaService.js",
@@ -586,8 +521,8 @@
     },
     {
       "path": "services/api/dist/services/dnsmasqGatewayService.js",
-      "size": 8554,
-      "sha256": "b2d92a6bb8d55ae11c40a434f61493de166088c59083399e51a21e02ef49c374"
+      "size": 8556,
+      "sha256": "5131041cddfd8e0ba75b5452e45bfdde86c42aff9262bed5dc4966ee29928afe"
     },
     {
       "path": "services/api/dist/services/factoryNetworkProfileModel.js",
@@ -670,14 +605,14 @@
       "sha256": "e9d959dab9172017c9595c9a67bf380b751250926957ba25513e8387c976baa9"
     },
     {
+      "path": "services/api/dist/services/hardwareRuntimeService.step8kfe-v2.backup.js",
+      "size": 2412,
+      "sha256": "090b21faa9055f0e5452d15484312e62b847f56de58f2a9c6e70730b2004d786"
+    },
+    {
       "path": "services/api/dist/services/hardwareService.js",
       "size": 6083,
       "sha256": "b7dfd5e439288e9615165e90e47ab483398edfcb9db0ffde854656afec0257b5"
-    },
-    {
-      "path": "services/api/dist/services/healthService.js",
-      "size": 8070,
-      "sha256": "551a163ab60be06fe6fd424e14c618aee5cfb47a7098470e31708f9e550d345d"
     },
     {
       "path": "services/api/dist/services/licenseCenterClientService.js",
@@ -686,8 +621,8 @@
     },
     {
       "path": "services/api/dist/services/licensingService.js",
-      "size": 45002,
-      "sha256": "b2f7758d0222369003e2064b36a7a7c7840b594baf168411c6001c73f7d1bb36"
+      "size": 45000,
+      "sha256": "cba7073aaf9971ec89fbd361ae5d897671f4e864ff4cb1318aa1209a891acf6b"
     },
     {
       "path": "services/api/dist/services/linuxAdaptiveSqmCommandRunner.js",
@@ -706,8 +641,8 @@
     },
     {
       "path": "services/api/dist/services/linuxAntiTetherService.js",
-      "size": 9145,
-      "sha256": "ebddd561cc82fae9cde07cb9f2ca8507f69da4c8144657ee6c15084f13bce2f5"
+      "size": 9149,
+      "sha256": "33984da6b0b0a92d0ac7cafe4e3fddcb5f6b9a41fc606f11412c02a8d84dd27e"
     },
     {
       "path": "services/api/dist/services/linuxAntiTetherV2Service.js",
@@ -716,8 +651,8 @@
     },
     {
       "path": "services/api/dist/services/linuxClientTrafficTelemetryService.js",
-      "size": 11338,
-      "sha256": "6ef8f34d52293b8a5db3f2167cd9944f4b5cdd85d47172849b47d62ce5c085aa"
+      "size": 11069,
+      "sha256": "b387dba2d6ce174a58eeddc6ae64fbc4ca494b6ba7ba63eb3b911fd1b4c4c55d"
     },
     {
       "path": "services/api/dist/services/linuxDeploymentPreflightService.js",
@@ -726,13 +661,13 @@
     },
     {
       "path": "services/api/dist/services/linuxGatewayPreflightService.js",
-      "size": 8191,
-      "sha256": "cd9f16186b6ae47fa5d78d275ff42dcd5c9bc868c883e925e3e0797b6d173304"
+      "size": 7774,
+      "sha256": "02d78c187def9f8b67a8cf4583f00ff3123c0bf82777256745a2d89e9999d8da"
     },
     {
       "path": "services/api/dist/services/linuxGenericVlanRuntimeService.js",
-      "size": 49006,
-      "sha256": "f4917139a9eaa079a0e819b76c885ef5e6a7aa8756fb6243f63e06b1b3a6846e"
+      "size": 48563,
+      "sha256": "5580cf759de6645c698637282c9dfbae0840b02639dbbd5b3deea4f1e965bdb8"
     },
     {
       "path": "services/api/dist/services/linuxLanProvisioningService.js",
@@ -766,13 +701,8 @@
     },
     {
       "path": "services/api/dist/services/linuxSessionBandwidthService.js",
-      "size": 78316,
-      "sha256": "fa49918423546e274eca8f7f4f796b9ae07903339fec8a5e3c68c363b386be1b"
-    },
-    {
-      "path": "services/api/dist/services/linuxSessionBandwidthService.opi-live.js",
-      "size": 67196,
-      "sha256": "977ab8be9443aa69f9122ecd2aa75a09dfd03fee81768369dc9e1cf4ed8abd9a"
+      "size": 78317,
+      "sha256": "18f882fde71542cb3f402912e16fcdba583960f7ee46e448b9371c290e61f733"
     },
     {
       "path": "services/api/dist/services/linuxWanFailoverService.js",
@@ -806,8 +736,8 @@
     },
     {
       "path": "services/api/dist/services/networkArchitectureService.js",
-      "size": 81812,
-      "sha256": "0481d74b03d5bd93b918fb58a03825da464d9e3861182d7cc29e27ff28ee1ded"
+      "size": 78867,
+      "sha256": "811cdb7faa8ab05cf1d8d7ce6d6bbe679741e36b13b2cf1798bf838347880e78"
     },
     {
       "path": "services/api/dist/services/networkAuthorizationPolicy.js",
@@ -826,8 +756,8 @@
     },
     {
       "path": "services/api/dist/services/networkConfigService.js",
-      "size": 42778,
-      "sha256": "5a3cb2c99fff6d133b5656997768916f5d828aa6ec444726d516006e42fbbdff"
+      "size": 41028,
+      "sha256": "8164dfddef78b48079295bc2242714bd1136169600d0b1819b9fd89d3ded5d3f"
     },
     {
       "path": "services/api/dist/services/networkdDualWanService.js",
@@ -866,8 +796,8 @@
     },
     {
       "path": "services/api/dist/services/networkPortProfileConfigService.js",
-      "size": 14793,
-      "sha256": "4fed809d0291fe20badda9ce8b238be6e7d05fabc7a4b86f407473a64673891d"
+      "size": 14387,
+      "sha256": "e63c278cb7249d67f2b2385ba1cf9979be91f3d82802df9924ae76392fc3e28a"
     },
     {
       "path": "services/api/dist/services/networkPortProfileModel.js",
@@ -880,19 +810,14 @@
       "sha256": "6b6d5a118aeed2a110aa32717636a6d528d71b7914b234c0b673452a6a6801cc"
     },
     {
-      "path": "services/api/dist/services/networkProfileService.js",
-      "size": 35460,
-      "sha256": "ddf77c8be1c450044ae361afcdd0104254a9dfbcfd532562ea090f0486f733d6"
-    },
-    {
       "path": "services/api/dist/services/networkReconciliationService.js",
-      "size": 58055,
-      "sha256": "2c3ec338c3b4b591c80341d51f9418b4fb224713145548aa03e3ff90c7886f3e"
+      "size": 57190,
+      "sha256": "bf76783b83f20eb55cd6ffbe00d4d289c72da7f9c4e20c61278289fb6812b14b"
     },
     {
       "path": "services/api/dist/services/networkTelemetryService.js",
-      "size": 19842,
-      "sha256": "437a4ef04d1aeb88982633986aacdb0e95da28c01a5e4996d04c7af978c6744e"
+      "size": 18841,
+      "sha256": "a5ef07bf59280e3bf8a59c498a9f70b7a647ed320242220b51150e7868e5560c"
     },
     {
       "path": "services/api/dist/services/networkValidationService.js",
@@ -906,13 +831,8 @@
     },
     {
       "path": "services/api/dist/services/physicalCoinController.js",
-      "size": 24825,
-      "sha256": "a2f73a3f4071eb39ad28b6e3580fc6a439d8cfa82e644f6bbb32c52adbc5f69f"
-    },
-    {
-      "path": "services/api/dist/services/portableDataBackupService.js",
-      "size": 26667,
-      "sha256": "29202b795d736a636440aa030e1d2d5fe6190615053376b6d5246e042b119189"
+      "size": 24567,
+      "sha256": "5be0ae3636b52ba7d31ac1ed0ffebffe5f5aed2ec72b870cf567fd8b027808de"
     },
     {
       "path": "services/api/dist/services/portalSettingsService.js",
@@ -956,13 +876,13 @@
     },
     {
       "path": "services/api/dist/services/presenceService.js",
-      "size": 36303,
-      "sha256": "8f67c856f7b45286e6beeec6e12c9afa711e4850937e4565c3839cdafe72d321"
+      "size": 34990,
+      "sha256": "b1c716944de5ed0b78e7256b50f5694d26e3e28bf36095a025cab8c60aa8306f"
     },
     {
       "path": "services/api/dist/services/rateService.js",
-      "size": 6224,
-      "sha256": "627743b41d93510a4fb4bf5566b03c89a493c136b4c11418f84d9e9b5adfc73e"
+      "size": 4912,
+      "sha256": "5cd65b51fb5be75c67284bb4a746f3e0e1dff9d31c45d59df8796440241fa8c1"
     },
     {
       "path": "services/api/dist/services/readOnlyProbeLimiter.js",
@@ -973,11 +893,6 @@
       "path": "services/api/dist/services/readOnlyTtlCache.js",
       "size": 2304,
       "sha256": "ae5ea6f7bd5b0a7ba69bc94df26a7e8e45905223a6f02ec1f0dd65f98549e3e3"
-    },
-    {
-      "path": "services/api/dist/services/rewardsService.js",
-      "size": 24167,
-      "sha256": "b97a909f737e6d6be12267755a06a36433d6df952557ac398102b08ac9768f33"
     },
     {
       "path": "services/api/dist/services/roamingHandoffService.js",
@@ -1031,8 +946,8 @@
     },
     {
       "path": "services/api/dist/services/sessionService.js",
-      "size": 74966,
-      "sha256": "991c810896103f0363cfddcd58ac051f8969adfbf06ed369be29041fbabcf59b"
+      "size": 73439,
+      "sha256": "6982abf5f294d537afc1690e9bbae8e77672a7a35b74b47f7233e9142c4a5eef"
     },
     {
       "path": "services/api/dist/services/setupService.js",
@@ -1046,8 +961,8 @@
     },
     {
       "path": "services/api/dist/services/softwareUpdateService.js",
-      "size": 30362,
-      "sha256": "bcc2f404b55c8c4246440c83b7763b3b6cf5f9be71536d2dacd93482bdbdff56"
+      "size": 28985,
+      "sha256": "bbad36d741518552a0e07b1cc5db0e9b62da47ee3356dcc565d8e09800b80399"
     },
     {
       "path": "services/api/dist/services/staleWhileRefreshCache.js",
@@ -1071,13 +986,13 @@
     },
     {
       "path": "services/api/dist/services/subvendoRuntimeCutoverPlan.js",
-      "size": 5279,
-      "sha256": "58aceea71379057ed01d19a4e6f4605baa2863b895b82266c0ab0913b705dee0"
+      "size": 5125,
+      "sha256": "6e02e5b6e9ba4a8d1bf514516284db515c010f108f0f0a2678b7dcb8a5f1b6b0"
     },
     {
       "path": "services/api/dist/services/subvendoTopologyPlan.js",
-      "size": 9422,
-      "sha256": "5fb4b35a1e600e3acd53636f3f48ddeca1595566c591f66b274e0db8d86d1c39"
+      "size": 10138,
+      "sha256": "8a148e8ac7f7b1284845a30116d44f826fd851a02236e5c0ecf11250407c4bfe"
     },
     {
       "path": "services/api/dist/services/supportChatService.js",
@@ -1086,8 +1001,8 @@
     },
     {
       "path": "services/api/dist/services/systemMetricsService.js",
-      "size": 14608,
-      "sha256": "6648dd6646a148c7abe3bc042a88933c499fd62dcdc21d3d8cf2a63c6dec82ed"
+      "size": 11988,
+      "sha256": "5011014be16966e8748675e4aac39998a3301f667f991a2cb5d54d64b1a4c8ab"
     },
     {
       "path": "services/api/dist/services/systemPowerService.js",
@@ -1108,11 +1023,6 @@
       "path": "services/api/dist/services/systemTimeService.js",
       "size": 17859,
       "sha256": "5227a35abf9a38349eac39016bea33872ae08ea54aa8d0786a012aa953b34e99"
-    },
-    {
-      "path": "services/api/dist/services/trafficUsageService.js",
-      "size": 7287,
-      "sha256": "0f704be2026e94f196a6ca2d77c4a0617c93c89a1a358be0731dbde7532a09d4"
     },
     {
       "path": "services/api/dist/services/usbBackupService.js",
@@ -1161,8 +1071,8 @@
     },
     {
       "path": "services/api/dist/services/wanNetworkManagerTransactionService.js",
-      "size": 48429,
-      "sha256": "07a1b86f81ef79c79d3c6c4b971d47357363169de5c72372dd92b95b06b9cfed"
+      "size": 48058,
+      "sha256": "6ccc203dbd207be87a3e5a7f640f5de0fe9577db12140cc6a17fee4899426d8a"
     },
     {
       "path": "services/api/dist/services/wanPhase1bApplyService.js",
@@ -1217,26 +1127,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "92796ed1221f4d936cbc2ab2742eee95eda2b4dc4fc38674c9b44525e2bbbb2d"
+      "sha256": "9584b2fda3a55d3a4ff887a3f22bfb2c0ee6230e595bee913c91a4f8c8b6af77"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.24.json",
-    "manifestSha256": "9209f022557889cb710e20fd7d4f0be5568fed46605fb5b84f4e04496e588724",
-    "manifestSize": 68924,
-    "sourceTreeSha256": "a2638ae18ff1497f550c3f2f46f3a7ea4ada3b7721b375532d910319b972087e",
-    "sourceCommit": "b32e37fe9b257310e2c560f011b7ee3a3de742db",
-    "sourceTag": null
+    "manifestFile": "SOURCE-MANIFEST-v1.0.25.json",
+    "manifestSha256": "ff6948480f33ffa430095335966f4d779692255b5440ad29a99e5908b096d951",
+    "manifestSize": 75326,
+    "sourceTreeSha256": "ce1a5e12bae795320146bcae2cf55e8c46038f5034c36b97f6faaf892ade40e0",
+    "sourceCommit": null,
+    "sourceTag": "opi-live-source-20261226-db-maintenance-v1"
   },
   "releaseNotes": [
-    "Manual-paused coin credit now preserves pause state and updates remaining time.",
-    "Database maintenance, traffic accounting, and client/network telemetry updates."
+    "Daily conservative database maintenance worker",
+    "Operational log retention and protected business-ledger policy",
+    "No Admin bundle, network/VLAN, image, or database migration changes"
   ],
-  "createdAt": "2026-12-26T10:37:05.528Z",
+  "createdAt": "2026-12-26T13:04:12.369Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "KvYWWjYstzGpQLUIxd9Ki1TA96cNAr7gUyWi4NV0I5tII5Q+shn4ooIA2DpVOts5bKll8zRR1vwYK47U7CJBBA=="
+    "value": "ga/gxkAWgwGQti/n9ZEzChfmgY73ylD1zeQ2YRO+ZgtZQjNK0Fl1tMKA1atkhnS/NeXdy8qBmXzqkGVLY3UTCg=="
   }
 }
