@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.23",
+  "version": "1.0.24",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.23/kalebfi-1.0.23-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.24/kalebfi-1.0.24-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "9830dcd388249a686e9a439d05fb71cc567e8f8972e6610dbc804129149a5696",
-    "size": 758183
+    "sha256": "afe135ed379902996432f9f359664123dd0cd014e55efc5814aa83838bda8e99",
+    "size": 761274
   },
   "replaceTrees": [
     "services/api/dist"
@@ -31,8 +31,8 @@
     },
     {
       "path": "services/api/dist/database.js",
-      "size": 67416,
-      "sha256": "8cff933adf7474cbd387c4c0c2c1fd6e471cedc71ff878d6ac3eb6bd9f20f56e"
+      "size": 68381,
+      "sha256": "8df33d8ce20c5a3b8a646dcad69c5b242c8e0903fba9a0d86975e61d8fafaff3"
     },
     {
       "path": "services/api/dist/hardware/drivers/espSubvendoDriver.js",
@@ -136,8 +136,8 @@
     },
     {
       "path": "services/api/dist/routes/admin.js",
-      "size": 256162,
-      "sha256": "d67152c2746f264e716ab1925127fcfb84952037db85a5e23223429d36f87910"
+      "size": 257508,
+      "sha256": "3871b4a2ec0888c8d736f5da76cabceb171a574f73fef5765213722cf1c84cbd"
     },
     {
       "path": "services/api/dist/routes/adminAntiTetherV2.js",
@@ -501,8 +501,8 @@
     },
     {
       "path": "services/api/dist/services/clientTelemetryService.js",
-      "size": 80618,
-      "sha256": "267579a05e696ea300cf535a821988be972d16800af1458936e208ab611077b8"
+      "size": 81829,
+      "sha256": "98c145dc34c309f90d0e4028fe1a8894e03a28fbe71d18f19e8c63a5c5841a24"
     },
     {
       "path": "services/api/dist/services/coalescedSingleFlight.js",
@@ -526,8 +526,8 @@
     },
     {
       "path": "services/api/dist/services/databaseMaintenanceService.js",
-      "size": 13727,
-      "sha256": "e8238ab7b46f71d90a7f768b168df783babe76c3389b5fc64bb635df517f2015"
+      "size": 14374,
+      "sha256": "a11f9f0f5872bd363d844886956cd99c7e868d07be1e0fcf986cd39d9814c2ec"
     },
     {
       "path": "services/api/dist/services/dataQuotaService.js",
@@ -891,8 +891,8 @@
     },
     {
       "path": "services/api/dist/services/networkTelemetryService.js",
-      "size": 18725,
-      "sha256": "6eebc581e87739cba4697b864f36903fe897c44de20433fe638f9ff385dd7f19"
+      "size": 19842,
+      "sha256": "437a4ef04d1aeb88982633986aacdb0e95da28c01a5e4996d04c7af978c6744e"
     },
     {
       "path": "services/api/dist/services/networkValidationService.js",
@@ -1031,8 +1031,8 @@
     },
     {
       "path": "services/api/dist/services/sessionService.js",
-      "size": 74924,
-      "sha256": "4a5911757f96d2c0c0ee3a99f8d232e418428b1de149d1f720937c702028c577"
+      "size": 74966,
+      "sha256": "991c810896103f0363cfddcd58ac051f8969adfbf06ed369be29041fbabcf59b"
     },
     {
       "path": "services/api/dist/services/setupService.js",
@@ -1108,6 +1108,11 @@
       "path": "services/api/dist/services/systemTimeService.js",
       "size": 17859,
       "sha256": "5227a35abf9a38349eac39016bea33872ae08ea54aa8d0786a012aa953b34e99"
+    },
+    {
+      "path": "services/api/dist/services/trafficUsageService.js",
+      "size": 7287,
+      "sha256": "0f704be2026e94f196a6ca2d77c4a0617c93c89a1a358be0731dbde7532a09d4"
     },
     {
       "path": "services/api/dist/services/usbBackupService.js",
@@ -1212,18 +1217,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "94c0dcc9115c7b81dcdd23240b03684a6acd3aab088dcb831c2b2ff4e8762d66"
+      "sha256": "92796ed1221f4d936cbc2ab2742eee95eda2b4dc4fc38674c9b44525e2bbbb2d"
     }
   ],
   "databaseMigration": "none",
+  "sourceProvenance": {
+    "manifestFile": "SOURCE-MANIFEST-v1.0.24.json",
+    "manifestSha256": "9209f022557889cb710e20fd7d4f0be5568fed46605fb5b84f4e04496e588724",
+    "manifestSize": 68924,
+    "sourceTreeSha256": "a2638ae18ff1497f550c3f2f46f3a7ea4ada3b7721b375532d910319b972087e",
+    "sourceCommit": "b32e37fe9b257310e2c560f011b7ee3a3de742db",
+    "sourceTag": null
+  },
   "releaseNotes": [
-    "Fix false duplicate validation when generated vlan-10 mirrors active ISP1 VLAN10.",
-    "Keep true VLAN ownership conflicts blocked."
+    "Manual-paused coin credit now preserves pause state and updates remaining time.",
+    "Database maintenance, traffic accounting, and client/network telemetry updates."
   ],
-  "createdAt": "2026-12-26T06:40:05.024Z",
+  "createdAt": "2026-12-26T10:37:05.528Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "sqesfpbxSJLEt4v+MjevGecwLSZm4THQ59476sgZNkaLpsas+2DLdou1XVXhRwOGNO+ItBt1VOnTSPBjtlD8Bw=="
+    "value": "KvYWWjYstzGpQLUIxd9Ki1TA96cNAr7gUyWi4NV0I5tII5Q+shn4ooIA2DpVOts5bKll8zRR1vwYK47U7CJBBA=="
   }
 }
