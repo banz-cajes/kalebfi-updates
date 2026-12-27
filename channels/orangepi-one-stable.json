@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.36",
+  "version": "1.0.40",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.36/kalebfi-1.0.36-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.40/kalebfi-1.0.40-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "98a994609ee0e5498af418526f26ed916faeef10a4b6ed6e6b82bd95c632abd2",
-    "size": 764387
+    "sha256": "8aff4a03ca822ef70293c32391f39455f0df0ded6b115910195b470e7e232aa6",
+    "size": 765697
   },
   "replaceTrees": [
     "services/api/dist"
@@ -776,8 +776,8 @@
     },
     {
       "path": "services/api/dist/services/linuxWanFailoverService.js",
-      "size": 32659,
-      "sha256": "821678b8ff01494f63d6574906065ca87cb4fe43c39fcdd69886cdad1b7888f1"
+      "size": 39670,
+      "sha256": "4502209edfe34b021f93398766284fb51b76c328171fe54a4a65e065181da4f3"
     },
     {
       "path": "services/api/dist/services/macAddressService.js",
@@ -1222,26 +1222,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "e2b13034e95a178a3c20ee602803db6fe3e2bcab0dbbc4fbd24c194f6462f39c"
+      "sha256": "7c257140c4f70c8af70b795c4bcd9e15bf6f4872969182724c43509b1672d5ad"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.36.json",
-    "manifestSha256": "c364705247269ae12a991b3a4a18bb21b520e36f268b2181bc6a8413c6806b18",
-    "manifestSize": 43015,
-    "sourceTreeSha256": "32c65a818b51bf03b68f83eb04705235b33d67af6320bcbb447905a0215c4c96",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.40.json",
+    "manifestSha256": "e59c3b910f7e7962fb2df1802285a65d48afdff9d402e8c8f6482e0ac493fc16",
+    "manifestSize": 42976,
+    "sourceTreeSha256": "d9e63acb1b9a81f1d5a2b9f7b22686bc048d0788c699270c954d5c07a667ce55",
     "sourceCommit": null,
-    "sourceTag": "api-configured-dns-subsecond-dual-wan-runtime-wait-tcp-fallback-20261227-v1"
+    "sourceTag": "api-wan-source-policy-20261227-v4"
   },
   "releaseNotes": [
-    "Signed manifest package URL correction for the built-in stable channel",
-    "Frozen v1.0.35 production-tested WAN/DNS runtime retained"
+    "Create source-specific WAN FIB tables even when they are initially absent",
+    "Keep ISP2 health probes independent from ISP1 default routing"
   ],
-  "createdAt": "2026-12-27T02:37:19.539Z",
+  "createdAt": "2026-12-27T04:43:18.699Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "B++civw30nM2sb1vHs0XoESpD3mFZhW+EOlJwj6CwsKCt1Kd/q8PvIR2oC0aTJdaVCJ+ByEgoBDRreJnaKKeDg=="
+    "value": "lioASlA6jOVPCyn2TvLEbcVQRvDtnJQKaMfWK0s6AGLho4BSL2MsH0U1K8MaS5d0uP+zPblhcY8m4pTWBaoQDw=="
   }
 }
