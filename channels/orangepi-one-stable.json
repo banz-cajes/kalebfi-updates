@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.24",
+  "version": "1.0.36",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.24/kalebfi-1.0.24-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.36/kalebfi-1.0.36-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "afe135ed379902996432f9f359664123dd0cd014e55efc5814aa83838bda8e99",
-    "size": 761274
+    "sha256": "98a994609ee0e5498af418526f26ed916faeef10a4b6ed6e6b82bd95c632abd2",
+    "size": 764387
   },
   "replaceTrees": [
     "services/api/dist"
@@ -31,8 +31,8 @@
     },
     {
       "path": "services/api/dist/database.js",
-      "size": 68381,
-      "sha256": "8df33d8ce20c5a3b8a646dcad69c5b242c8e0903fba9a0d86975e61d8fafaff3"
+      "size": 68464,
+      "sha256": "1864ad6836ca14c1395963c5e74f199198aa5a74775e30e2ed19a11423df1930"
     },
     {
       "path": "services/api/dist/hardware/drivers/espSubvendoDriver.js",
@@ -136,8 +136,8 @@
     },
     {
       "path": "services/api/dist/routes/admin.js",
-      "size": 257508,
-      "sha256": "3871b4a2ec0888c8d736f5da76cabceb171a574f73fef5765213722cf1c84cbd"
+      "size": 257380,
+      "sha256": "6d9ce0baee438d2af16b37f10a51724148994542f055237b2e5fb36a8e48fe93"
     },
     {
       "path": "services/api/dist/routes/adminAntiTetherV2.js",
@@ -316,8 +316,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 39994,
-      "sha256": "02035a1197d0d4b630ecd6784532d78017840c3dc59fb1c9b950fc31b24bfd70"
+      "size": 40290,
+      "sha256": "a1b4549affa8e36b083c2520a75156b57e157c034a2bce6740a5658917d300ad"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -526,8 +526,8 @@
     },
     {
       "path": "services/api/dist/services/databaseMaintenanceService.js",
-      "size": 14374,
-      "sha256": "a11f9f0f5872bd363d844886956cd99c7e868d07be1e0fcf986cd39d9814c2ec"
+      "size": 16771,
+      "sha256": "324b2fe71ed33cc0da4ba96b1009744cfb0f403f4bb3588f643362105e051d2d"
     },
     {
       "path": "services/api/dist/services/dataQuotaService.js",
@@ -776,8 +776,8 @@
     },
     {
       "path": "services/api/dist/services/linuxWanFailoverService.js",
-      "size": 32690,
-      "sha256": "dc9532f6350cafb532949df79dfb1d3792be47b47bf55712d78e60d377df4c9c"
+      "size": 32659,
+      "sha256": "821678b8ff01494f63d6574906065ca87cb4fe43c39fcdd69886cdad1b7888f1"
     },
     {
       "path": "services/api/dist/services/macAddressService.js",
@@ -826,23 +826,23 @@
     },
     {
       "path": "services/api/dist/services/networkConfigService.js",
-      "size": 42778,
-      "sha256": "5a3cb2c99fff6d133b5656997768916f5d828aa6ec444726d516006e42fbbdff"
+      "size": 43032,
+      "sha256": "8a2ccc77a257228197e02d0555a5c8ea9639030a38c64b00fae76cb8a3a3feb1"
     },
     {
       "path": "services/api/dist/services/networkdDualWanService.js",
-      "size": 7386,
-      "sha256": "bbfcfdb81d451c826f51bb23872f605eeb7a971a3fa851b40414ac625636c624"
+      "size": 7687,
+      "sha256": "dcf068af72c2a70176abb7a484483c65124903c0b52b5156b0c7c7003d052cae"
     },
     {
       "path": "services/api/dist/services/networkdRuntimeService.js",
-      "size": 20421,
-      "sha256": "20f1f9a0fac89a6e603c9418c7bef51bb0f20528b99afd7e5e5ba571513435e1"
+      "size": 22025,
+      "sha256": "3c8a8d55951182d2e3017a93f3a7b03e529bba8311c22c7569279cff570f014c"
     },
     {
       "path": "services/api/dist/services/networkHealthTargetService.js",
-      "size": 2201,
-      "sha256": "7bd92a17cd9e9876fa2429caf14a32fab256ab45f0631452d5d48c99c385a8e6"
+      "size": 3303,
+      "sha256": "eeac0c2a5cd546560a044fe0a2160fc21eb53c5ba9d5d47ce5dc7a7f92d9d14c"
     },
     {
       "path": "services/api/dist/services/networkIdentityResolver.js",
@@ -891,8 +891,8 @@
     },
     {
       "path": "services/api/dist/services/networkTelemetryService.js",
-      "size": 19842,
-      "sha256": "437a4ef04d1aeb88982633986aacdb0e95da28c01a5e4996d04c7af978c6744e"
+      "size": 18703,
+      "sha256": "2ed0e3e10e8dbc99f7e0abd7772650292ab0d3faaf117f908cd4b0b800888445"
     },
     {
       "path": "services/api/dist/services/networkValidationService.js",
@@ -1116,8 +1116,8 @@
     },
     {
       "path": "services/api/dist/services/usbBackupService.js",
-      "size": 32763,
-      "sha256": "639dfcab3b4f1123588b4c409c9e15a490276dcf52955ae8db4862437ca3154f"
+      "size": 32798,
+      "sha256": "c6fe13507cceb645c4c57cff58d4e46b1107a276a1f6991e476c3c42d2082be8"
     },
     {
       "path": "services/api/dist/services/vendoLogsService.js",
@@ -1153,6 +1153,11 @@
       "path": "services/api/dist/services/wanEffectiveInterfaceMigrationService.js",
       "size": 50597,
       "sha256": "87c1cc20cbd29813408563fc2b69372f33e1096b45a083bd2f929cc082968667"
+    },
+    {
+      "path": "services/api/dist/services/wanHealthProbeService.js",
+      "size": 7827,
+      "sha256": "605e5e16cd5d35759f58a4103d91eee855f6240d12b0a61763db6f4f510ec036"
     },
     {
       "path": "services/api/dist/services/wanNetworkdTransactionService.js",
@@ -1217,26 +1222,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "92796ed1221f4d936cbc2ab2742eee95eda2b4dc4fc38674c9b44525e2bbbb2d"
+      "sha256": "e2b13034e95a178a3c20ee602803db6fe3e2bcab0dbbc4fbd24c194f6462f39c"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.24.json",
-    "manifestSha256": "9209f022557889cb710e20fd7d4f0be5568fed46605fb5b84f4e04496e588724",
-    "manifestSize": 68924,
-    "sourceTreeSha256": "a2638ae18ff1497f550c3f2f46f3a7ea4ada3b7721b375532d910319b972087e",
-    "sourceCommit": "b32e37fe9b257310e2c560f011b7ee3a3de742db",
-    "sourceTag": null
+    "manifestFile": "SOURCE-MANIFEST-v1.0.36.json",
+    "manifestSha256": "c364705247269ae12a991b3a4a18bb21b520e36f268b2181bc6a8413c6806b18",
+    "manifestSize": 43015,
+    "sourceTreeSha256": "32c65a818b51bf03b68f83eb04705235b33d67af6320bcbb447905a0215c4c96",
+    "sourceCommit": null,
+    "sourceTag": "api-configured-dns-subsecond-dual-wan-runtime-wait-tcp-fallback-20261227-v1"
   },
   "releaseNotes": [
-    "Manual-paused coin credit now preserves pause state and updates remaining time.",
-    "Database maintenance, traffic accounting, and client/network telemetry updates."
+    "Signed manifest package URL correction for the built-in stable channel",
+    "Frozen v1.0.35 production-tested WAN/DNS runtime retained"
   ],
-  "createdAt": "2026-12-26T10:37:05.528Z",
+  "createdAt": "2026-12-27T02:37:19.539Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "KvYWWjYstzGpQLUIxd9Ki1TA96cNAr7gUyWi4NV0I5tII5Q+shn4ooIA2DpVOts5bKll8zRR1vwYK47U7CJBBA=="
+    "value": "B++civw30nM2sb1vHs0XoESpD3mFZhW+EOlJwj6CwsKCt1Kd/q8PvIR2oC0aTJdaVCJ+ByEgoBDRreJnaKKeDg=="
   }
 }
