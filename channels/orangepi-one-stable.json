@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.49",
+  "version": "1.0.48",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.49/kalebfi-1.0.49-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.48/kalebfi-1.0.48-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "ef6831fa95224acc5363f0a989c52fb2cc28695993f98e0a0801bd19cba5fc04",
-    "size": 763827
+    "sha256": "b3b3e4c8497e10eb6cb0b977895fa24c09262f64bb4479145db60e077e62261e",
+    "size": 761053
   },
   "replaceTrees": [
     "services/api/dist"
@@ -316,8 +316,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 42674,
-      "sha256": "e0022d7924ac93875b062f12b559a5b975071943f5a2a3b86ce16c613ce0ce85"
+      "size": 42135,
+      "sha256": "202c8175e0ca6e1f1474cca49c2b8bf3d3754a38783d49e3c7da4fa602c744e4"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -906,8 +906,8 @@
     },
     {
       "path": "services/api/dist/services/portableDataBackupService.js",
-      "size": 27608,
-      "sha256": "030e0a801a645c8f8f95907a66bc5a49edf7d19e99d193a47a9fa2b56c566f28"
+      "size": 26667,
+      "sha256": "29202b795d736a636440aa030e1d2d5fe6190615053376b6d5246e042b119189"
     },
     {
       "path": "services/api/dist/services/portalSettingsService.js",
@@ -1196,18 +1196,18 @@
     },
     {
       "path": "services/api/dist/update-center/index.html",
-      "size": 6485,
-      "sha256": "a9cdac2073c3ad511d45e569bd8a53a91aa4e93df6809fe5e62bbce37082bbd1"
+      "size": 4225,
+      "sha256": "d053235b7a62e22ea3e5e682f785dc448364608eccbcdfc112ea7d783e30fe22"
     },
     {
       "path": "services/api/dist/update-center/software-update-center-20261203.css",
-      "size": 9024,
-      "sha256": "3702436a4916240019c714acedebbdad239585760bc7e681d90b1c80074fc3ab"
+      "size": 7579,
+      "sha256": "87b96aa8c5e6aa1e7ae486fc85b59f04ba8e9aeeda1fd1449cf02f4fed53668b"
     },
     {
       "path": "services/api/dist/update-center/software-update-center-20261203.js",
-      "size": 26122,
-      "sha256": "6fe790e2e682a3119abe402907969332cbccd2ea7db8e61e05edb89ad7d9b56c"
+      "size": 17260,
+      "sha256": "0afd245227dec15142737a4d375ce58659641b8be29b875000fef5b2e499eac0"
     },
     {
       "path": "services/api/dist/update/applyUpdate.js",
@@ -1217,27 +1217,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "a251f918a9c6b2b964d00ad3be5c83ac0eb5e84b46fc64ff9a2f10893b7aa354"
+      "sha256": "bb15fa53c12d9e1fa54c028235b459a8afe4a4f786271f127f8cfefba84e42be"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.49.json",
-    "manifestSha256": "e819d7e06eccc03989e2688f48c12ad7293b5e4bfbe21d733cbaaf7c596d4a3c",
-    "manifestSize": 125922,
-    "sourceTreeSha256": "7db511a97bccf0c46532fefdf27ec6c7cb10ad919182e97c0242833df119b1cf",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.48.json",
+    "manifestSha256": "3287f222d48e88d8022f48b1b98e626418480713895959d622900b9250d645cb",
+    "manifestSize": 125920,
+    "sourceTreeSha256": "0456e3e5e7a5042416e8b7307f538dd9a4b537c366cbd7aa772d48ad1748ba66",
     "sourceCommit": null,
-    "sourceTag": "portable-board-migration-v1.0.49-20261228"
+    "sourceTag": "production-safety-pack-v1.0.48-20261228"
   },
   "releaseNotes": [
-    "Provide portable business-data export/import for replacement boards",
-    "Preview record and conflict counts before importing",
-    "Exclude license identity and network/hardware runtime from migration"
+    "Create database and network configuration snapshots before updater start",
+    "Keep bounded update history and guarded manual rollback",
+    "Record WAN failover and failback events"
   ],
-  "createdAt": "2026-12-28T17:57:11.231Z",
+  "createdAt": "2026-12-28T15:51:12.149Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "bOggsn19+0uKmxaICaLas79X5gxOtgf2gaspp8IKNCm09FmuVLCHvMaRVyAms7yL3GgM3hfxtCkwV7d0CGw/DQ=="
+    "value": "K5U4ih0w1JrtEKFzEUezCx32aNFn73cAGgPYIZVLiNize2/J6qop0LqZh7hrRi99ShhvoLxMu3bnspGLIQ8GAg=="
   }
 }
