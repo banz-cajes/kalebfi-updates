@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.40",
+  "version": "1.0.41",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.40/kalebfi-1.0.40-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.41/kalebfi-1.0.41-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "8aff4a03ca822ef70293c32391f39455f0df0ded6b115910195b470e7e232aa6",
-    "size": 765697
+    "sha256": "6cababb3db2459dc7733964277c18a3693bff30f68350b52a6a63257b31aeb8a",
+    "size": 752948
   },
   "replaceTrees": [
     "services/api/dist"
@@ -151,8 +151,8 @@
     },
     {
       "path": "services/api/dist/routes/adminLicensing.js",
-      "size": 7442,
-      "sha256": "b5a9a44e4b6813788b1b66999f036b9939fb11fa1f0c950a590454e316517c99"
+      "size": 8128,
+      "sha256": "f0bdcbfd9e25c5d712c2aab807c2ea313e1b38687948540dd8307e67fffa3ef8"
     },
     {
       "path": "services/api/dist/routes/adminSecurity.js",
@@ -681,13 +681,13 @@
     },
     {
       "path": "services/api/dist/services/licenseCenterClientService.js",
-      "size": 23939,
-      "sha256": "bfcd021707f28dc71eca9d5aa89698a447265f57738d9a3c4d5538b45f303024"
+      "size": 24565,
+      "sha256": "e4a752e5e7adec6a40631b6205739e79133df584b10e01103126e97b8be5b70c"
     },
     {
       "path": "services/api/dist/services/licensingService.js",
-      "size": 45002,
-      "sha256": "b2f7758d0222369003e2064b36a7a7c7840b594baf168411c6001c73f7d1bb36"
+      "size": 46620,
+      "sha256": "be459ecfa1e841573a463909a2a0e83c41c2d70b356b1b7236ef293e1d83f678"
     },
     {
       "path": "services/api/dist/services/linuxAdaptiveSqmCommandRunner.js",
@@ -770,11 +770,6 @@
       "sha256": "fa49918423546e274eca8f7f4f796b9ae07903339fec8a5e3c68c363b386be1b"
     },
     {
-      "path": "services/api/dist/services/linuxSessionBandwidthService.opi-live.js",
-      "size": 67196,
-      "sha256": "977ab8be9443aa69f9122ecd2aa75a09dfd03fee81768369dc9e1cf4ed8abd9a"
-    },
-    {
       "path": "services/api/dist/services/linuxWanFailoverService.js",
       "size": 39670,
       "sha256": "4502209edfe34b021f93398766284fb51b76c328171fe54a4a65e065181da4f3"
@@ -791,8 +786,8 @@
     },
     {
       "path": "services/api/dist/services/mainTrialClientService.js",
-      "size": 11630,
-      "sha256": "eaf3e57dde3e52fcf0e2e503242fbc46bd0319690c8a4efd97a8e51f2b9a91d7"
+      "size": 11954,
+      "sha256": "f472b4269b7c7531b105f65f42a31bbf1374c481d4ab63632904b134896b7a55"
     },
     {
       "path": "services/api/dist/services/mainTrialStateService.js",
@@ -1222,26 +1217,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "7c257140c4f70c8af70b795c4bcd9e15bf6f4872969182724c43509b1672d5ad"
+      "sha256": "be6845712c59c4d1105d5c137ff62723930abf2b8c32eee8060601bba7e1c8e8"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.40.json",
-    "manifestSha256": "e59c3b910f7e7962fb2df1802285a65d48afdff9d402e8c8f6482e0ac493fc16",
-    "manifestSize": 42976,
-    "sourceTreeSha256": "d9e63acb1b9a81f1d5a2b9f7b22686bc048d0788c699270c954d5c07a667ce55",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.41.json",
+    "manifestSha256": "484e861e42b0de77dea5aacc53dfe6b11d1cdd8d05847f2c39b3daaffad834ce",
+    "manifestSize": 42987,
+    "sourceTreeSha256": "b7fe740dadb3a0bf252226a610350a14ed7c4f2189b87b722d47b1dcf6f138f0",
     "sourceCommit": null,
-    "sourceTag": "api-wan-source-policy-20261227-v4"
+    "sourceTag": "api-board-identity-license-guard-20261228-v1"
   },
   "releaseNotes": [
-    "Create source-specific WAN FIB tables even when they are initially absent",
-    "Keep ISP2 health probes independent from ISP1 default routing"
+    "Cross-board SD license guard",
+    "Time-consistent OPI license and trial authorization checks"
   ],
-  "createdAt": "2026-12-27T04:43:18.699Z",
+  "createdAt": "2026-12-28T10:00:41.737Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "lioASlA6jOVPCyn2TvLEbcVQRvDtnJQKaMfWK0s6AGLho4BSL2MsH0U1K8MaS5d0uP+zPblhcY8m4pTWBaoQDw=="
+    "value": "R0AxGFfakSsujb7BdiPY5lqWQHg1xsZoJw4t6Lr0g4TGLjjV7La+Upk5s8o5v7CZ77OxzPmpPJ8f7qowBHFsBA=="
   }
 }
