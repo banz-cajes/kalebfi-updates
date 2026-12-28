@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.44",
+  "version": "1.0.45",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.44/kalebfi-1.0.44-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.45/kalebfi-1.0.45-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "0816b16202624df5f4f260a1d41b60b0c21580cf9808a2fcb82ac88d48a760c4",
-    "size": 755275
+    "sha256": "b085cb11334c82a86a556b0454ffcd205fc00c7fee01b649ae77b2c94067a7e7",
+    "size": 755510
   },
   "replaceTrees": [
     "services/api/dist"
@@ -686,8 +686,8 @@
     },
     {
       "path": "services/api/dist/services/licensingService.js",
-      "size": 50440,
-      "sha256": "b9de52d2cb5a801b97528cc223de1ec6862c3a1deaabbe1c6a8e7f6995e4c7dc"
+      "size": 51202,
+      "sha256": "e3456a69887ad514efc1c037bd6c9a3ab8b65cc4f2c80eb64fc0bb55dc80b255"
     },
     {
       "path": "services/api/dist/services/linuxAdaptiveSqmCommandRunner.js",
@@ -1217,27 +1217,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "65f650d87d1f8d8d868624d1d2cc08f9b3eb0896abd3c57bab82ba522821b920"
+      "sha256": "ab52f3e34d0602d85a0f52e0c8ea4f32d96a1ad8c6a79efc51790b36215d6499"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.44.json",
-    "manifestSha256": "0930ccc140c7e7771641789aabe7b0eb0d43173f877193864968577e4b3014db",
-    "manifestSize": 127713,
-    "sourceTreeSha256": "58aa0af953008f860bf93667e0a1f5e155c6e927c73f8176dbdebd4dbd94b250",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.45.json",
+    "manifestSha256": "3dfb8a08ab72473261e089430feffb578ef88e3619f8956029c14ec8bc19adb5",
+    "manifestSize": 127721,
+    "sourceTreeSha256": "3ebad0248e1b27e92b4d5c97c24fc862b29efc4bf5a2f8b639e2065cfe66c65a",
     "sourceCommit": null,
-    "sourceTag": "api-used-code-retry-v1.0.44-20261228"
+    "sourceTag": "api-cross-board-used-rebind-v1.0.45-20261228"
   },
   "releaseNotes": [
-    "Controlled retry of USED lifetime code on the same stable OPI board",
-    "ACTIVE/UNBOUND same-board rebind without duplicate license",
-    "Explicit activation error mapping and stale enrollment cleanup"
+    "Complete cross-board reactivation of the same unbound USED lifetime license ID",
+    "Allow new-board enrollment only for a signed License Center lifetime rebind",
+    "Keep manual and still-bound cross-board reuse blocked"
   ],
-  "createdAt": "2026-12-28T11:47:21.169Z",
+  "createdAt": "2026-12-28T12:35:57.454Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "Y1gVRDI5mBMqsXPtIIaEBtmfKEjYlUlWfGwQ/71NDfi+E9qwUbj7AwQ/CQmtMWp+Akmd7KuhNUoPDigpQqSQCg=="
+    "value": "jhcZ4W2/0ZdWSgMySsffJHzMXY92ZQ0ovdu+EtOeFH9iRekIT1M8RlG8L0ed6KFTWLMN/7heKq5lZLQCEln0Dw=="
   }
 }
