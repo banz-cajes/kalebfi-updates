@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.43",
+  "version": "1.0.44",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.43/kalebfi-1.0.43-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.44/kalebfi-1.0.44-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "7239468ff4d0d2511a8b173baefd31cbf8ad1f342c7b4292b96092b9c920770b",
-    "size": 755083
+    "sha256": "0816b16202624df5f4f260a1d41b60b0c21580cf9808a2fcb82ac88d48a760c4",
+    "size": 755275
   },
   "replaceTrees": [
     "services/api/dist"
@@ -681,8 +681,8 @@
     },
     {
       "path": "services/api/dist/services/licenseCenterClientService.js",
-      "size": 25543,
-      "sha256": "0bc34b8b89d099efc0cb75465a660e3c404e24e6033da32d7088e0e819afd519"
+      "size": 26059,
+      "sha256": "f3d7e4a695e36b9bdbb49ad5ad6119b01d1d36c37bfe1a4ad2e3d575cdc670b9"
     },
     {
       "path": "services/api/dist/services/licensingService.js",
@@ -1217,26 +1217,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "c09d14f2f7a854438e4a76288a023e093fff952f44508f44118104104c00d526"
+      "sha256": "65f650d87d1f8d8d868624d1d2cc08f9b3eb0896abd3c57bab82ba522821b920"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.43.json",
-    "manifestSha256": "18190892509a3c8733009f6b8764f25c418fb25e5f85ce6fed26d6dffffd9065",
-    "manifestSize": 127714,
-    "sourceTreeSha256": "87b144efd545cba063617dd9a3f41017b7e940968e0cb03e08397ba0a5cc08df",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.44.json",
+    "manifestSha256": "0930ccc140c7e7771641789aabe7b0eb0d43173f877193864968577e4b3014db",
+    "manifestSize": 127713,
+    "sourceTreeSha256": "58aa0af953008f860bf93667e0a1f5e155c6e927c73f8176dbdebd4dbd94b250",
     "sourceCommit": null,
-    "sourceTag": "api-opi-board-enrollment-route-fix-20261228-v1"
+    "sourceTag": "api-used-code-retry-v1.0.44-20261228"
   },
   "releaseNotes": [
-    "Allow fresh unused lifetime-code enrollment on a copied SD",
-    "Keep active valid Lifetime replacement protection"
+    "Controlled retry of USED lifetime code on the same stable OPI board",
+    "ACTIVE/UNBOUND same-board rebind without duplicate license",
+    "Explicit activation error mapping and stale enrollment cleanup"
   ],
-  "createdAt": "2026-12-28T10:57:26.891Z",
+  "createdAt": "2026-12-28T11:47:21.169Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "i+ktPMZd2nDW+5IoXAq87fx4RDbIMiWo6j6T9SRZWeW+gixuFegpc1FuqVK0WnPekBv4OL83kY1qgNWatk/vCw=="
+    "value": "Y1gVRDI5mBMqsXPtIIaEBtmfKEjYlUlWfGwQ/71NDfi+E9qwUbj7AwQ/CQmtMWp+Akmd7KuhNUoPDigpQqSQCg=="
   }
 }
