@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.45",
+  "version": "1.0.46",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.45/kalebfi-1.0.45-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.46/kalebfi-1.0.46-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "b085cb11334c82a86a556b0454ffcd205fc00c7fee01b649ae77b2c94067a7e7",
-    "size": 755510
+    "sha256": "071e800c18bad643af3d593a6a9b3bd3b6ec0114123f1038eeb96637397992f9",
+    "size": 756059
   },
   "replaceTrees": [
     "services/api/dist"
@@ -316,8 +316,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 40290,
-      "sha256": "a1b4549affa8e36b083c2520a75156b57e157c034a2bce6740a5658917d300ad"
+      "size": 42135,
+      "sha256": "202c8175e0ca6e1f1474cca49c2b8bf3d3754a38783d49e3c7da4fa602c744e4"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -1217,27 +1217,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "ab52f3e34d0602d85a0f52e0c8ea4f32d96a1ad8c6a79efc51790b36215d6499"
+      "sha256": "9cf9a89a61ee066db4fdd13fcc6da116b6957dc720abc6739061ee96f5703759"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.45.json",
-    "manifestSha256": "3dfb8a08ab72473261e089430feffb578ef88e3619f8956029c14ec8bc19adb5",
-    "manifestSize": 127721,
-    "sourceTreeSha256": "3ebad0248e1b27e92b4d5c97c24fc862b29efc4bf5a2f8b639e2065cfe66c65a",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.46.json",
+    "manifestSha256": "512f935b2fdc2285cd08523fdcf2e8b48384bf81a67f7d45dd7d8a36c0650f11",
+    "manifestSize": 125918,
+    "sourceTreeSha256": "2af3a8cf9519ac291c0f4a556d2b38f13dd5cebd08e0ff19741def31ee39b648",
     "sourceCommit": null,
-    "sourceTag": "api-cross-board-used-rebind-v1.0.45-20261228"
+    "sourceTag": "runtime-version-sync-v1.0.46-20261228"
   },
   "releaseNotes": [
-    "Complete cross-board reactivation of the same unbound USED lifetime license ID",
-    "Allow new-board enrollment only for a signed License Center lifetime rebind",
-    "Keep manual and still-bound cross-board reuse blocked"
+    "Synchronize Admin profile/sidebar version labels with the installed /api/health version.",
+    "Keep the active custom Admin bundle and all existing Admin add-ons unchanged.",
+    "API-only updater package; no network, database, license, or customer-data changes."
   ],
-  "createdAt": "2026-12-28T12:35:57.454Z",
+  "createdAt": "2026-12-28T12:59:53.902Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "jhcZ4W2/0ZdWSgMySsffJHzMXY92ZQ0ovdu+EtOeFH9iRekIT1M8RlG8L0ed6KFTWLMN/7heKq5lZLQCEln0Dw=="
+    "value": "yq6wFqXXYHndO8I7L6fR71IPaLf+M9DFrjpgWEMZewn7t++d0vaTOqXfFhQs0A8Xoq+8eo8UMtyziejjU8p6Bg=="
   }
 }
