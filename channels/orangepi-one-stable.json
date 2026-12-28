@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.48",
+  "version": "1.0.50",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.48/kalebfi-1.0.48-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.50/kalebfi-1.0.50-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "b3b3e4c8497e10eb6cb0b977895fa24c09262f64bb4479145db60e077e62261e",
-    "size": 761053
+    "sha256": "6e9c9add649bd1a38efffbabab74b05cbbc1b0c57c9d3ad53ba33d178053f91c",
+    "size": 761293
   },
   "replaceTrees": [
     "services/api/dist"
@@ -331,8 +331,8 @@
     },
     {
       "path": "services/api/dist/services/accessPointHealthService.js",
-      "size": 10553,
-      "sha256": "ce6be94b33aacd5b2433c855957f23e2d06f4c598a556aee9ebbd06d7c90d5c5"
+      "size": 11301,
+      "sha256": "f34e41716193a76bdebb92b7e1bd64256dc89cdc96f706dd48d9cdcf6f6cc99a"
     },
     {
       "path": "services/api/dist/services/accessPointService.js",
@@ -1217,27 +1217,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "bb15fa53c12d9e1fa54c028235b459a8afe4a4f786271f127f8cfefba84e42be"
+      "sha256": "ce36b733db19fb3952caf7558ebda68451c62ef504d85746a362f2254285eb60"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.48.json",
-    "manifestSha256": "3287f222d48e88d8022f48b1b98e626418480713895959d622900b9250d645cb",
-    "manifestSize": 125920,
-    "sourceTreeSha256": "0456e3e5e7a5042416e8b7307f538dd9a4b537c366cbd7aa772d48ad1748ba66",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.50.json",
+    "manifestSha256": "0f060244a0c4cee40bc4ca965f1fa0e9de3ff90a2abddcc7598158e4c9fa9abf",
+    "manifestSize": 126066,
+    "sourceTreeSha256": "963d567cebc8ae5f3994a4a798bfc8549331787d9094e5864f4ce59fbaa69b67",
     "sourceCommit": null,
-    "sourceTag": "production-safety-pack-v1.0.48-20261228"
+    "sourceTag": "ap-static-health-v1.0.50-20261229"
   },
   "releaseNotes": [
-    "Create database and network configuration snapshots before updater start",
-    "Keep bounded update history and guarded manual rollback",
-    "Record WAN failover and failback events"
+    "Uses configured STATIC and DHCP-reserved AP addresses for health probes before neighbor discovery",
+    "No AP web-access policy, network, database, Admin bundle, or OPI production changes"
   ],
-  "createdAt": "2026-12-28T15:51:12.149Z",
+  "createdAt": "2026-12-28T20:31:57.892Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "K5U4ih0w1JrtEKFzEUezCx32aNFn73cAGgPYIZVLiNize2/J6qop0LqZh7hrRi99ShhvoLxMu3bnspGLIQ8GAg=="
+    "value": "ImwmiviIGNNFgli15yzTKoxXSVqHwJMtRmeWW1+86sTXNFglFQhoGN7k2mPUHNHzVtrGZDi57xoRIDP0isI1BQ=="
   }
 }
