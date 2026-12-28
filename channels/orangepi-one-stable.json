@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.41",
+  "version": "1.0.42",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.41/kalebfi-1.0.41-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.42/kalebfi-1.0.42-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "6cababb3db2459dc7733964277c18a3693bff30f68350b52a6a63257b31aeb8a",
-    "size": 752948
+    "sha256": "73f031af7040e398b959ce20cc93edb7c9f4e292e22f9d3d5052f4fece08d0d4",
+    "size": 754996
   },
   "replaceTrees": [
     "services/api/dist"
@@ -681,13 +681,13 @@
     },
     {
       "path": "services/api/dist/services/licenseCenterClientService.js",
-      "size": 24565,
-      "sha256": "e4a752e5e7adec6a40631b6205739e79133df584b10e01103126e97b8be5b70c"
+      "size": 25464,
+      "sha256": "88ad7015cbbcbf02ecd4befc218e37240205e304ee982c48d237830d3a5dd593"
     },
     {
       "path": "services/api/dist/services/licensingService.js",
-      "size": 46620,
-      "sha256": "be459ecfa1e841573a463909a2a0e83c41c2d70b356b1b7236ef293e1d83f678"
+      "size": 50440,
+      "sha256": "b9de52d2cb5a801b97528cc223de1ec6862c3a1deaabbe1c6a8e7f6995e4c7dc"
     },
     {
       "path": "services/api/dist/services/linuxAdaptiveSqmCommandRunner.js",
@@ -786,8 +786,8 @@
     },
     {
       "path": "services/api/dist/services/mainTrialClientService.js",
-      "size": 11954,
-      "sha256": "f472b4269b7c7531b105f65f42a31bbf1374c481d4ab63632904b134896b7a55"
+      "size": 18016,
+      "sha256": "42bbb2bef28945e5be152d6b1e50cf02a6122bb9113005ca4651611c265d38c3"
     },
     {
       "path": "services/api/dist/services/mainTrialStateService.js",
@@ -1217,26 +1217,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "be6845712c59c4d1105d5c137ff62723930abf2b8c32eee8060601bba7e1c8e8"
+      "sha256": "437a58161b80d87402490861cb073b1f1f988161a9d377e7d8e701229b03e0fc"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.41.json",
-    "manifestSha256": "484e861e42b0de77dea5aacc53dfe6b11d1cdd8d05847f2c39b3daaffad834ce",
-    "manifestSize": 42987,
-    "sourceTreeSha256": "b7fe740dadb3a0bf252226a610350a14ed7c4f2189b87b722d47b1dcf6f138f0",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.42.json",
+    "manifestSha256": "c26a75006577c975170ffde318f2df570666fee53b485df49c090077cd5d5f7c",
+    "manifestSize": 127698,
+    "sourceTreeSha256": "fcb022c92a2f9b84e844647c2bfab1965dd95e1ea81fa32964fa2b9adf2d33e2",
     "sourceCommit": null,
-    "sourceTag": "api-board-identity-license-guard-20261228-v1"
+    "sourceTag": "api-opi-board-enrollment-20261228-v1"
   },
   "releaseNotes": [
-    "Cross-board SD license guard",
-    "Time-consistent OPI license and trial authorization checks"
+    "Explicit new-board lifetime-code enrollment after a signed License Center response",
+    "Old board-bound license records remain protected; no Admin or network changes included"
   ],
-  "createdAt": "2026-12-28T10:00:41.737Z",
+  "createdAt": "2026-12-28T10:31:49.938Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "R0AxGFfakSsujb7BdiPY5lqWQHg1xsZoJw4t6Lr0g4TGLjjV7La+Upk5s8o5v7CZ77OxzPmpPJ8f7qowBHFsBA=="
+    "value": "QCFPXBUhbjC2B+9aime2U1zjExE+EOYGLRzk/SI6CbX0Ugw1AWc8JjZT0YKYHN/sdyurifCttKW2pVl76NuLAw=="
   }
 }
