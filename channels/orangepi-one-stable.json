@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.51",
+  "version": "1.0.52",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.51/kalebfi-1.0.51-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.52/kalebfi-1.0.52-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "f3c4d40fe35461373495cb0f123650bfaa1a9610857b6fe1185dcb3353c440e8",
-    "size": 765101
+    "sha256": "a3205f1abc2195ea7f0e71e54de501fb7e6d11a819a1606087b3d4cb0245be5b",
+    "size": 1323351
   },
   "replaceTrees": [
     "services/api/dist"
@@ -133,6 +133,31 @@
       "path": "services/api/dist/middleware/responseCompression.js",
       "size": 6115,
       "sha256": "6e01e8b63f2c36c852b7529e287760ca7cf413f3a3c9da734ee61aa375d6b158"
+    },
+    {
+      "path": "services/api/dist/portal/assets/index-C1PQOz_f.css",
+      "size": 72522,
+      "sha256": "13b356b07b4a9f1fda4a1b6f2405f7bca8a71e904d4e71c6a039ce0ddbc10ebc"
+    },
+    {
+      "path": "services/api/dist/portal/assets/index-DlpmFWVI.js",
+      "size": 283080,
+      "sha256": "75e82eb9a8925978c64604f9719a6d44341314946fbbbbe08faa5e5bc2d91315"
+    },
+    {
+      "path": "services/api/dist/portal/branding/kalebfi_smart_piso_wifi_logo.png",
+      "size": 474154,
+      "sha256": "bcc2bd9cd14ad0a99fb8e6d6ee2c5fb6c11561f794997c614f12118e12d5736a"
+    },
+    {
+      "path": "services/api/dist/portal/index.html",
+      "size": 475,
+      "sha256": "0f21714c37f7ad587cb40ee54c03e496990ee0ea58ba7eb5b22cf263d68061dc"
+    },
+    {
+      "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
+      "size": 1061,
+      "sha256": "ff8401c236b1e08d132a6e724caf274284a5d3990f4108dc1792573ca7d0907e"
     },
     {
       "path": "services/api/dist/routes/admin.js",
@@ -316,8 +341,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 42562,
-      "sha256": "1407855a68176b0d661f7b617981ffee5515ae5b2be60acda53d46f3495e76b7"
+      "size": 43087,
+      "sha256": "f4deaf32fe196e89795661190f3f1f2a6709c1a5ca98b951953e1733edd834e5"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -521,8 +546,8 @@
     },
     {
       "path": "services/api/dist/services/coinService.js",
-      "size": 16798,
-      "sha256": "e51affd2e0f6076aca1e2ab812aeee031d34503adb63de0860db252f77fe7d42"
+      "size": 17614,
+      "sha256": "623e656ee41a3740d2f79f862e64886d4c1987f0aaf0aa8aa020f1c1036ed12d"
     },
     {
       "path": "services/api/dist/services/databaseMaintenanceService.js",
@@ -1217,26 +1242,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "e2ed2be93deee83d7550d6991d008a3fc081eec356b0838052229dace920125a"
+      "sha256": "4ef8ee863b28317078bfc68bdf1fbf82b5fbe3b830275d154013ec05b898cf14"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.51.json",
-    "manifestSha256": "53097974060c2ebf063d6c913f12721d063a8a8073c579b4d7f4e75e199c14ca",
-    "manifestSize": 129329,
-    "sourceTreeSha256": "3c77af922da62818740913351d90c554e0d7bdf476fbfd5c67df438d412f7e66",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.52.json",
+    "manifestSha256": "03c76de3eef7bd04978ebc6cd5757de409dcc8c51b2bcc5f3cfda4a806b0a3ce",
+    "manifestSize": 134647,
+    "sourceTreeSha256": "1b7bebb9ce50fb9d7e57f17630f7d0c2d072ad0cac2767e53d36ddf30fdd9446",
     "sourceCommit": null,
-    "sourceTag": "portable-database-recovery-v1.0.51-20261229"
+    "sourceTag": "rewards-points-v1.0.52-20261230"
   },
   "releaseNotes": [
-    "Portable raw SQLite backup conversion to board-independent business-data package",
-    "No OPI deployment or full Admin bundle rebuild"
+    "Customer Portal Rewards points wallet and history",
+    "Configurable point-to-time redemption with idempotent payment earning",
+    "Bundled Portal build updated with the API"
   ],
-  "createdAt": "2026-12-30T02:50:01.581Z",
+  "createdAt": "2026-12-30T03:42:12.669Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "tAfi1MA+IylSM78sSl0AVR7YBQIehs5nVEGZUChS86u5JpB2DRhIacdT1S1h6G1mZ9wMDs/1c9h7bk3fbJ6WAA=="
+    "value": "83g5mS8qEkqxhA43zzM2ZDJgZu5LcW947tpp/O5z5mSoP2ypRtdWq6FBQogT+19+SOzC+Nps+ZYychUpZ6CWDg=="
   }
 }
