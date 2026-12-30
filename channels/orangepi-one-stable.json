@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.68",
+  "version": "1.0.69",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.68/kalebfi-1.0.68-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.69/kalebfi-1.0.69-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "6085d889ccaae976c2479411559d503aad94cfa73b860d69a076bd5faf826a9e",
-    "size": 1401114
+    "sha256": "fa295169c5f27452ef416e1fa87a1185a832c32e85d1766e1ea178e211874e9f",
+    "size": 1552059
   },
   "replaceTrees": [
     "services/api/dist"
@@ -31,8 +31,8 @@
     },
     {
       "path": "services/api/dist/database.js",
-      "size": 70651,
-      "sha256": "c36601a32628905d708237117818f2e12b7c73bae20f0465563cb4301b82771c"
+      "size": 70744,
+      "sha256": "a0615d5579026b2c65b6ce7512e176a700b57a74d60776b0d316dec366c5c3ae"
     },
     {
       "path": "services/api/dist/hardware/drivers/espSubvendoDriver.js",
@@ -140,6 +140,16 @@
       "sha256": "7326dd5958de13135fe259b7f5c0bcddc2835970eacb6b6a1fde3971325e76e2"
     },
     {
+      "path": "services/api/dist/portal/assets/index-CtTvUBsv.js",
+      "size": 437634,
+      "sha256": "26d38a486adb8891088e334ffc82a91248022e1727d303c4f29d5d5fac3615fc"
+    },
+    {
+      "path": "services/api/dist/portal/assets/index-Doep2DrG.css",
+      "size": 92072,
+      "sha256": "b69ce140d9323c1bb3d6feccf5e1723cb54f88791fc96701b7db80aff553419b"
+    },
+    {
       "path": "services/api/dist/portal/assets/index-Eqtjmu2-.js",
       "size": 437634,
       "sha256": "26d38a486adb8891088e334ffc82a91248022e1727d303c4f29d5d5fac3615fc"
@@ -152,7 +162,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "c1bd89de51c2a8fcbd48051fb805c6a0c503d21eba53a25a7b1c78b9c598951a"
+      "sha256": "021e5c856237ccc5cf85512acb8182cf95ba7ba90c61ee7c8ccc6906321f3492"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -161,8 +171,8 @@
     },
     {
       "path": "services/api/dist/routes/admin.js",
-      "size": 260309,
-      "sha256": "fcefad0bf9eb755c5c71a4216457c06932221fa5a5cc58971616353637bad316"
+      "size": 260745,
+      "sha256": "b73fa8edc4d5368290eda00bb13c12682ac0fcb188b829665cd18eaa37d43250"
     },
     {
       "path": "services/api/dist/routes/adminAntiTetherV2.js",
@@ -341,8 +351,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 45184,
-      "sha256": "6c76eade5545e21dca2cd26b8a38a95810459ca504a50af13c8ae7912d7b019a"
+      "size": 45303,
+      "sha256": "2099e3584ce9ef966648a663aae6cb363d6d8bcfdfbcf0d3467369b17d1c53cf"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -996,8 +1006,8 @@
     },
     {
       "path": "services/api/dist/services/rewardsService.js",
-      "size": 36384,
-      "sha256": "413f4fe878cd683c6e884d210d615005adb172ac98ef1a8771f137ae50c177cf"
+      "size": 37008,
+      "sha256": "b50971fa4cb04b0149b1a7b0cee2ef4a93ad4c16110219f9d5b5dd9ac7d0eeb5"
     },
     {
       "path": "services/api/dist/services/roamingHandoffService.js",
@@ -1226,13 +1236,23 @@
     },
     {
       "path": "services/api/dist/update-center/rewards-free-time-offers-admin-addon-20261230-v1.css",
-      "size": 4118,
-      "sha256": "96e79410109de03ba76505b4e387dcbc639787d4fa56d4786f4cdc4c0e06ac5d"
+      "size": 4838,
+      "sha256": "a600ff9bc75d89121986de4039ffd0802fe2367c2ecb5a8e7b4d8055cf029d96"
     },
     {
       "path": "services/api/dist/update-center/rewards-free-time-offers-admin-addon-20261230-v1.js",
-      "size": 11705,
-      "sha256": "35d9622d02c6c3b18641b52ce76639673a885f2bfc199debf16a95a65f27f353"
+      "size": 13205,
+      "sha256": "043643c00597184e18995d7a9496ccd4fe95b91d900586812d440ac7eceb9486"
+    },
+    {
+      "path": "services/api/dist/update-center/rewards-free-time-offers-admin-addon-20261230-v2.css",
+      "size": 4838,
+      "sha256": "a600ff9bc75d89121986de4039ffd0802fe2367c2ecb5a8e7b4d8055cf029d96"
+    },
+    {
+      "path": "services/api/dist/update-center/rewards-free-time-offers-admin-addon-20261230-v2.js",
+      "size": 13205,
+      "sha256": "043643c00597184e18995d7a9496ccd4fe95b91d900586812d440ac7eceb9486"
     },
     {
       "path": "services/api/dist/update-center/rewards-points-admin-addon-20261230-v3.css",
@@ -1272,26 +1292,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "015ea5bc51c26a6359872128246c1971fda6af4f2f1f564e90d36e82a74fcebe"
+      "sha256": "06d212386575a243c7ce78c2068d82df3c486e7e8d317bff2702c89f6a47fdfd"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.68-final.json",
-    "manifestSha256": "458daf3e46beea448a782d9955d073082e27c5924c94353940a2742425dc5e28",
-    "manifestSize": 95235,
-    "sourceTreeSha256": "4cece2daab33beafa83fe070bbcf007c76c738dbc9b768667013f4a9bfbdd8dc",
-    "sourceCommit": null,
-    "sourceTag": "portal-sileo-notifications-v1.0.68-20261231"
+    "manifestFile": "SOURCE-MANIFEST-v1.0.69-final.json",
+    "manifestSha256": "de0995ed9c133ce3789828f7821b66374554043c723ff74124942836a47367b5",
+    "manifestSize": 99770,
+    "sourceTreeSha256": "93eefaf8aaa1aeefc341bf7a055160ebbdf13a5f9b58d1d99227f918b8f82a39",
+    "sourceCommit": "897a9ce11b1b25b96025f1522ae8cae596216dc2",
+    "sourceTag": null
   },
   "releaseNotes": [
-    "Publish the Portal Sileo notification build under the next installable stable version.",
-    "Keep runtime API and update-center files aligned with the installed v1.0.67 release."
+    "Removes the extra outline from Portal Sileo toasts and aligns and styles the Rewards points input and Redeem Time button.",
+    "Adds Turn on, Turn off, and confirmed Remove actions for free-time offers; removal preserves claim history and credited time.",
+    "No Admin main-bundle rebuild, network changes, customer-record deletion, or production OPI installation."
   ],
-  "createdAt": "2026-12-30T22:21:51.348Z",
+  "createdAt": "2026-12-30T23:06:59.638Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "Y7266wxGF33OidW7q4mA4U2582rw/IVy6pUklBQTjvoUe27z4Xovisd+T2hLw4Jx0hlIZihFJOBj/RHFa68dBA=="
+    "value": "p++Fnl6XjEaTUlFLb9QPBTJY1X/Qmv1MMkbcUuYDlHlCP9aPnOcyhdrDu0/1IXdMG7E0dXlAGd+TteHH5jrjCw=="
   }
 }
