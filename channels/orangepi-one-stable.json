@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.65",
+  "version": "1.0.66",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.65/kalebfi-1.0.65-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.66/kalebfi-1.0.66-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "6b39d5f879604467b956fcaf5a0cc886582df9e84945c7dce66b6ece99a3f66b",
-    "size": 1726749
+    "sha256": "023490e69bdaa5cea7dcdc65a3282d66059d899e605d512abf2c60b02bdd8a56",
+    "size": 1829105
   },
   "replaceTrees": [
     "services/api/dist"
@@ -170,6 +170,16 @@
       "sha256": "bc6f62011efbdf739c3c633b4f6e45dd2669429d5c4988e1c88de78e8667c529"
     },
     {
+      "path": "services/api/dist/portal/assets/index-CZP8S8pJ.js",
+      "size": 291507,
+      "sha256": "b8cb06423ad8c9fd924e735c5bf36093646513fcf3a5c33edca7b6abb471f237"
+    },
+    {
+      "path": "services/api/dist/portal/assets/index-CzvFJk-Y.css",
+      "size": 84245,
+      "sha256": "480d25777b07d4369a5d0247a4f7f0a103f2948d6a7f32030b543b619599154c"
+    },
+    {
       "path": "services/api/dist/portal/assets/index-WHbixgt2.js",
       "size": 286730,
       "sha256": "5aabf49315dae026696f3e7011005ec17c6134f6e8cc8eedbfb199160f150259"
@@ -182,7 +192,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "75b3ec4a3a711bcdca9bad3b2e4a653ef485cd58f4d0cb391ec0667923e3fb06"
+      "sha256": "0d053fc0f2ec4b02502e7449c8d9bd37b2d7d9aa6a8d215c9df3d5d97de54605"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -1302,25 +1312,25 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "8c436382fe3107e9fc86cd8998332ca1c7b284f51347797e64b4b92d5662a3e7"
+      "sha256": "ff40a00566958f87eda83dec1c16a9ff91572225c025187c49f963953fbe1a4f"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.65-final.json",
-    "manifestSha256": "bef681570d2d6b2cd8fa6ea6ffef503608b2b6d6425b454b7b12c30f967f72a4",
-    "manifestSize": 136491,
-    "sourceTreeSha256": "3431211660afc077d26895c88a87cb932e558bc66764e76d8524e698b57c7e7b",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.66-final.json",
+    "manifestSha256": "22b311a5f96f6b5bfd3c5087adbde9254666343ec81d2cba84ccf29d56f0d4ef",
+    "manifestSize": 137186,
+    "sourceTreeSha256": "a0c9751010f2b4431ee6c0ce435b5b3fae8fcf4b107c5fc201cb1de7caef29b0",
     "sourceCommit": null,
-    "sourceTag": "rewards-free-time-claim-v1.0.65-20261230"
+    "sourceTag": "portal-free-time-visible-music-v1.0.66-20261230"
   },
   "releaseNotes": [
-    "Add claimable free Internet-time gifts."
+    "Show claimable free-time gifts on the Portal home screen and restore Insert Coin background music."
   ],
-  "createdAt": "2026-12-30T13:41:51.100Z",
+  "createdAt": "2026-12-30T15:18:11.859Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "Hyyjgd1LG39fJWqWGWCxo5OmPdNq60QVKcqH0XsC6f6WGA/ptGZuf7UZKoiZCpxG7nXgVhSALpv2aC84WpVPDw=="
+    "value": "12qtLAwCwDDcLd1vL50lmOPFHs0Xa7+HozPeOlxVf9IIFb1WjPMn8FC8Dpe2KCOM+UvTQ0uTIS7aGMwuyGfwBg=="
   }
 }
