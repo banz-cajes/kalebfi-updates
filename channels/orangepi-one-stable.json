@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.58",
+  "version": "1.0.59",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.58/kalebfi-1.0.58-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.59/kalebfi-1.0.59-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "baf9fda953451867db4d2cf879904d62607faafdc57662749a1041eb9c1503bf",
-    "size": 1334191
+    "sha256": "0bad84aba64e51c5d0df5810254d33d2eb382d7eb26a74f265a5263b1a14b398",
+    "size": 1333767
   },
   "replaceTrees": [
     "services/api/dist"
@@ -135,14 +135,14 @@
       "sha256": "6e01e8b63f2c36c852b7529e287760ca7cf413f3a3c9da734ee61aa375d6b158"
     },
     {
-      "path": "services/api/dist/portal/assets/index-brr9t7Py.css",
-      "size": 79545,
-      "sha256": "b5dcf4bee8a4001da249c8e179b5b512d52509792036b29799cd21ad1c6bbd73"
+      "path": "services/api/dist/portal/assets/index-Bcp90QOR.js",
+      "size": 285213,
+      "sha256": "1196d28df5d22eaf89b3def9a6ba86480b3243258535a123463712358084b113"
     },
     {
-      "path": "services/api/dist/portal/assets/index-cU_yQFDY.js",
-      "size": 285689,
-      "sha256": "2b1057b3d160ce023a5ebea8d26d40bfc4df1fad1d1db6aefbe5e089b5388c9e"
+      "path": "services/api/dist/portal/assets/index-nZtsvoiR.css",
+      "size": 78805,
+      "sha256": "69e909384b0575da7fd1cf96cdc98879f8e86a242749d7d9869b8c68cbfbffe9"
     },
     {
       "path": "services/api/dist/portal/branding/kalebfi_smart_piso_wifi_logo.png",
@@ -152,7 +152,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "cce5bd2014e1aeb76353b5c5f7342e109471cb3067df11444a7a087bc2419775"
+      "sha256": "422295c22b42a7c55d55e5f213ab5e5ee3db302ff09aa6a17a349c65d6f2e3be"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -1252,27 +1252,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "c00a5dac881e321c4950659ed4de7a72008f4ff8fdf2466d9186e9894063235c"
+      "sha256": "e742a22b541db2606e4519e641fa91229964a2b9b0ca228d94dfeaac454e93a5"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.58.json",
-    "manifestSha256": "d422095abba4922ef388aa8390d8264e138486b9aa9b0cdcc598a960c9ddb331",
-    "manifestSize": 135708,
-    "sourceTreeSha256": "4c883ffc69f4c2fac6cb908dad858b93a04c62dec08ec4dd0aaa2e07387b9468",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.59.json",
+    "manifestSha256": "0a1597fd75c0fea8d72645518c849c13a9f0ffa769c4622b40391c4d12551369",
+    "manifestSize": 132701,
+    "sourceTreeSha256": "5b09419ef29d2cc65f36674c9a51a2494780d2f66cb8322d99ddaa71a28cbe24",
     "sourceCommit": null,
-    "sourceTag": "rewards-roulette-ui-v1.0.58-20261230"
+    "sourceTag": "rewards-roulette-labels-v1.0.59-20261230"
   },
   "releaseNotes": [
-    "Rewards roulette labels and weighted colors",
-    "Color-coded Rewards buttons and Portal X close control",
-    "No full Admin bundle or network/database/license changes"
+    "Roulette labels are shown inside the wheel",
+    "Hide wheel weights and percentages from Portal",
+    "Five-second visual spin; no backend reward rule changes"
   ],
-  "createdAt": "2026-12-30T07:13:02.960Z",
+  "createdAt": "2026-12-30T07:28:30.166Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "leE7zEkUMQSrxcmGcdw0dfEcJFBAfb4pb5wEKZ7zjha8KNr7rgDcHJ1S/ZEHGBGTxSPG9klhYZiOx3ZMp48QBA=="
+    "value": "gVgFob6Ry0uOwS/sy9HW5EWxuy07YQF60bXeflBomlBzbuy07js9sHxBwG/6zMVDZ2BlzR8KWx0sKo37sSMaAw=="
   }
 }
