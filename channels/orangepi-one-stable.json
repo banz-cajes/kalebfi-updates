@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.64",
+  "version": "1.0.65",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.64/kalebfi-1.0.64-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.65/kalebfi-1.0.65-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "37e214040c13d2f6bf387f492e854407a1e37f1757f61e421172a5533cc82982",
-    "size": 1619079
+    "sha256": "6b39d5f879604467b956fcaf5a0cc886582df9e84945c7dce66b6ece99a3f66b",
+    "size": 1726749
   },
   "replaceTrees": [
     "services/api/dist"
@@ -31,8 +31,8 @@
     },
     {
       "path": "services/api/dist/database.js",
-      "size": 68464,
-      "sha256": "1864ad6836ca14c1395963c5e74f199198aa5a74775e30e2ed19a11423df1930"
+      "size": 70651,
+      "sha256": "c36601a32628905d708237117818f2e12b7c73bae20f0465563cb4301b82771c"
     },
     {
       "path": "services/api/dist/hardware/drivers/espSubvendoDriver.js",
@@ -150,9 +150,19 @@
       "sha256": "48e49f294849ecbdbcaa929190c8dba2d9440835cf6b50243abf646d8b8a5cfb"
     },
     {
+      "path": "services/api/dist/portal/assets/index-c0DMV2Oq.css",
+      "size": 81331,
+      "sha256": "62b2a9cfb385b68e4a72bad057fae57096776a1e55c07be17136abf968b72109"
+    },
+    {
       "path": "services/api/dist/portal/assets/index-C2z2r26i.js",
       "size": 286663,
       "sha256": "c6484af52331d6c9db192b12cdad97ffd231dd1bfabbe5a3d054aecef8a54891"
+    },
+    {
+      "path": "services/api/dist/portal/assets/index-CdpnqPAL.js",
+      "size": 289049,
+      "sha256": "6aa3b30238bf643bfa0596d661da7ff40fbb9bc0cf0c9467a24816de8bed05af"
     },
     {
       "path": "services/api/dist/portal/assets/index-Cj-4ufM8.css",
@@ -172,7 +182,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "cce431201180810fd835fc2f16bcfbe4ad9a91a6de343c7877c317ab4775bf33"
+      "sha256": "75b3ec4a3a711bcdca9bad3b2e4a653ef485cd58f4d0cb391ec0667923e3fb06"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -181,8 +191,8 @@
     },
     {
       "path": "services/api/dist/routes/admin.js",
-      "size": 258627,
-      "sha256": "2531f049b73cc0920093bdfefa3d962b343561268977d07cd9d72fc7e6eddc42"
+      "size": 260309,
+      "sha256": "fcefad0bf9eb755c5c71a4216457c06932221fa5a5cc58971616353637bad316"
     },
     {
       "path": "services/api/dist/routes/adminAntiTetherV2.js",
@@ -246,8 +256,8 @@
     },
     {
       "path": "services/api/dist/routes/portal.js",
-      "size": 33768,
-      "sha256": "c8b31f5fbe3ac8ae000f1e51fa8d3581334974475363b2cc46738780743595b6"
+      "size": 35414,
+      "sha256": "7597b36a34923af97432669eb6aa45a6d650a44fea489a94d88d6f60a64c5f92"
     },
     {
       "path": "services/api/dist/routes/portalVoucher.js",
@@ -361,8 +371,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 44372,
-      "sha256": "3eaebd2891e0a0905e3efb695a5465b974e5134ef64e4a038532680a730810c0"
+      "size": 45184,
+      "sha256": "6c76eade5545e21dca2cd26b8a38a95810459ca504a50af13c8ae7912d7b019a"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -1016,8 +1026,8 @@
     },
     {
       "path": "services/api/dist/services/rewardsService.js",
-      "size": 24757,
-      "sha256": "2d8fa3aa4a5efc86d9dd7496a15f7462310733a51917e24f02d13c9c14c75854"
+      "size": 36384,
+      "sha256": "413f4fe878cd683c6e884d210d615005adb172ac98ef1a8771f137ae50c177cf"
     },
     {
       "path": "services/api/dist/services/roamingHandoffService.js",
@@ -1245,6 +1255,16 @@
       "sha256": "c39b57fb5c3c7295a46b40a04f35f07bb1093b685b6dbc0bbb0a2d26e4fdd27f"
     },
     {
+      "path": "services/api/dist/update-center/rewards-free-time-offers-admin-addon-20261230-v1.css",
+      "size": 4118,
+      "sha256": "96e79410109de03ba76505b4e387dcbc639787d4fa56d4786f4cdc4c0e06ac5d"
+    },
+    {
+      "path": "services/api/dist/update-center/rewards-free-time-offers-admin-addon-20261230-v1.js",
+      "size": 11705,
+      "sha256": "35d9622d02c6c3b18641b52ce76639673a885f2bfc199debf16a95a65f27f353"
+    },
+    {
       "path": "services/api/dist/update-center/rewards-points-admin-addon-20261230-v3.css",
       "size": 10599,
       "sha256": "7932a5bd3abf618c7c73348554728ceab2ac72a171d22f7408435465d9113fc3"
@@ -1282,25 +1302,25 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "de9ef7d4cc4cd8cf95f1552830d037638da2a1a435bb168e4831b1e9bf7cc8b6"
+      "sha256": "8c436382fe3107e9fc86cd8998332ca1c7b284f51347797e64b4b92d5662a3e7"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.64-final.json",
-    "manifestSha256": "d4d4a94a6fd8f6ea7ad359653e5ffa58d9b7fd96f656b225f497fb06f9daae68",
-    "manifestSize": 134998,
-    "sourceTreeSha256": "0ddd6b47005bd3d88f9f482facff1d81930f29269f7de988dccd26570c3001cd",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.65-final.json",
+    "manifestSha256": "bef681570d2d6b2cd8fa6ea6ffef503608b2b6d6425b454b7b12c30f967f72a4",
+    "manifestSize": 136491,
+    "sourceTreeSha256": "3431211660afc077d26895c88a87cb932e558bc66764e76d8524e698b57c7e7b",
     "sourceCommit": null,
-    "sourceTag": "rewards-wheel-label-center-v1.0.64-20261230"
+    "sourceTag": "rewards-free-time-claim-v1.0.65-20261230"
   },
   "releaseNotes": [
-    "Center wheel labels at each slice's radial midpoint and keep left-side labels upright."
+    "Add claimable free Internet-time gifts."
   ],
-  "createdAt": "2026-12-30T13:00:36.240Z",
+  "createdAt": "2026-12-30T13:41:51.100Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "RaAc0mwf4F0yNJ/V479HIypW/hNlSWE6osi5hcI8ENBEsazwVGEE41hcxJHgamLwezfoW5LACstMpKM5gOcFBA=="
+    "value": "Hyyjgd1LG39fJWqWGWCxo5OmPdNq60QVKcqH0XsC6f6WGA/ptGZuf7UZKoiZCpxG7nXgVhSALpv2aC84WpVPDw=="
   }
 }
