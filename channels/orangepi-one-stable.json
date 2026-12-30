@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.55",
+  "version": "1.0.56",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.55/kalebfi-1.0.55-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.56/kalebfi-1.0.56-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "3964ffd7305eab09513506454982be000bbe823222a30c2cd690cdc3c58a6500",
-    "size": 1331526
+    "sha256": "0462da60a3556b3c74471cd94d41839807203efcdd6e60c2a71ced53e87fd317",
+    "size": 1331582
   },
   "replaceTrees": [
     "services/api/dist"
@@ -140,9 +140,9 @@
       "sha256": "5d5ea2f06582cec3cfe6c38989a72292b6277051633b147dd93f13d28f16fe84"
     },
     {
-      "path": "services/api/dist/portal/assets/index-Dehl6Kgs.js",
-      "size": 283670,
-      "sha256": "34fffcda45a5eacdd15b970843e984e74b0d82e7f3a88e47e5456a7e90164315"
+      "path": "services/api/dist/portal/assets/index-WNEZO5ur.js",
+      "size": 283762,
+      "sha256": "1c987b08c0be119330eef9198f9c81979f13d5d92a49620bb69d526bea39f7b7"
     },
     {
       "path": "services/api/dist/portal/branding/kalebfi_smart_piso_wifi_logo.png",
@@ -152,7 +152,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "4d84f6049939b6a598c28f18c4d410070a6c6f618457ffeb8aadfc4bddf7c7b0"
+      "sha256": "076b1935d56ed5b7c68ca0b4f01caf8f2d8c591dd3561f6c69d1a36ca0267306"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -1252,26 +1252,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "ab2a7f50f57788a437d659ef37d9cd7ad06bea9be011abbd1dc554b4ed4141f2"
+      "sha256": "b49440a9b349c50185eb8d283c10c744a12f59ff5eefb28c9fb61964bc03318f"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.55.json",
-    "manifestSha256": "e12861e73b57be960e7aa8fb9df10b1cae906d27ebedcaa8a357a10ca5265238",
-    "manifestSize": 134952,
-    "sourceTreeSha256": "5c9178d9490f7835961c13a3e18c1622fbce476cbb55c077b21d0a18caaecdb9",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.56.json",
+    "manifestSha256": "79d6e71224c13211db8fd0eaab9f6842807ba84886a870580fa9a2d6420dfcee",
+    "manifestSize": 134965,
+    "sourceTreeSha256": "964fb9055702362385d62b04320f149da34f85ffd40a6f7fbcccccafec5649e0",
     "sourceCommit": null,
-    "sourceTag": "rewards-admin-sidebar-v1.0.55-20261230"
+    "sourceTag": "portal-rewards-request-id-fallback-v1.0.56-20261230"
   },
   "releaseNotes": [
-    "Fix Rewards / Points sidebar visibility on the live custom Admin shell.",
-    "Additive API update; preserves the existing Admin bundle and customer data."
+    "Fix Rewards redemption and Spin on HTTP OPI portals without crypto.randomUUID().",
+    "Rebuilt customer Portal bundle; no database, network, license, or Admin bundle changes."
   ],
-  "createdAt": "2026-12-30T05:42:50.756Z",
+  "createdAt": "2026-12-30T05:58:13.211Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "76SfvSln6m0slZhHYIPVtW4RcOsPK3/p0Jb1wZ7udymejDfiPsKyFVe7adRbbxA8h/lzCWQ43G8oK2EpRg32Dw=="
+    "value": "TZ7IQQmxfw4V4zjXeYud35zdhehehlWISYLv8xwRDyOu8mX8DY3/hawishV+u0PN4YS613MvUauQeLcGPj7zDQ=="
   }
 }
