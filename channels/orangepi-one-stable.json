@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.56",
+  "version": "1.0.57",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.56/kalebfi-1.0.56-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.57/kalebfi-1.0.57-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "0462da60a3556b3c74471cd94d41839807203efcdd6e60c2a71ced53e87fd317",
-    "size": 1331582
+    "sha256": "038c59b0f68ac62c847c197ad4aa70a2113f29161f35bd307ca9d8313de43a7b",
+    "size": 1332511
   },
   "replaceTrees": [
     "services/api/dist"
@@ -135,14 +135,14 @@
       "sha256": "6e01e8b63f2c36c852b7529e287760ca7cf413f3a3c9da734ee61aa375d6b158"
     },
     {
-      "path": "services/api/dist/portal/assets/index-BVlrjuWk.css",
-      "size": 76111,
-      "sha256": "5d5ea2f06582cec3cfe6c38989a72292b6277051633b147dd93f13d28f16fe84"
+      "path": "services/api/dist/portal/assets/index-BGqmqlbS.js",
+      "size": 283956,
+      "sha256": "90ab980f924b6ad66940f0aafb7a3ceefc193eb6eac647b4615864f337beef43"
     },
     {
-      "path": "services/api/dist/portal/assets/index-WNEZO5ur.js",
-      "size": 283762,
-      "sha256": "1c987b08c0be119330eef9198f9c81979f13d5d92a49620bb69d526bea39f7b7"
+      "path": "services/api/dist/portal/assets/index-otsXHQcC.css",
+      "size": 76627,
+      "sha256": "7d08040baf79cd5734f2f49faf4c11e0d777cbfc8c66d5e9e86d12dc3cfe2453"
     },
     {
       "path": "services/api/dist/portal/branding/kalebfi_smart_piso_wifi_logo.png",
@@ -152,7 +152,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "076b1935d56ed5b7c68ca0b4f01caf8f2d8c591dd3561f6c69d1a36ca0267306"
+      "sha256": "9055d49a57a67d03c5777beaf51224beead0f6e461cdc4b935b5e0b0a05bfc13"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -341,8 +341,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 44275,
-      "sha256": "0d0839c973b68801b349d2533503379f3d205edf78b006847cf07e4fc887ac06"
+      "size": 44273,
+      "sha256": "1fccd57a74f1624563b2d97c2f8fcb29ad51dc774063cf673f63ba0dd3c1faca"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -1225,14 +1225,14 @@
       "sha256": "1c1b72bd25ebdfdd83fef1b6e538b2bd8c8174220fe4f9f5824f4eb68d650821"
     },
     {
-      "path": "services/api/dist/update-center/rewards-points-admin-addon-20261230-v1.css",
-      "size": 7414,
-      "sha256": "758136441a1aeee5e3e8919bd03fb469c13aa759816f3a01dc8ec97568ebf54e"
+      "path": "services/api/dist/update-center/rewards-points-admin-addon-20261230-v2.css",
+      "size": 9305,
+      "sha256": "979896f6e5d4fad2492da3779043103ca216b1935c232ad715b8876e0eb08bd0"
     },
     {
-      "path": "services/api/dist/update-center/rewards-points-admin-addon-20261230-v1.js",
-      "size": 23453,
-      "sha256": "b86a145e745e9a087e60abf0aa78c0618d36f446726fe0db4479a6bbda56e58d"
+      "path": "services/api/dist/update-center/rewards-points-admin-addon-20261230-v2.js",
+      "size": 24935,
+      "sha256": "a0de52fd113d9a71e01a6355d4ecb9eef4b0d119c4b7cbd90962fd676ac0d423"
     },
     {
       "path": "services/api/dist/update-center/software-update-center-20261203.css",
@@ -1252,26 +1252,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "b49440a9b349c50185eb8d283c10c744a12f59ff5eefb28c9fb61964bc03318f"
+      "sha256": "63ba3bb6580ca184fdba61910387be4d4124d797dc6ba2b7f60fac08552acfc5"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.56.json",
-    "manifestSha256": "79d6e71224c13211db8fd0eaab9f6842807ba84886a870580fa9a2d6420dfcee",
-    "manifestSize": 134965,
-    "sourceTreeSha256": "964fb9055702362385d62b04320f149da34f85ffd40a6f7fbcccccafec5649e0",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.57.json",
+    "manifestSha256": "f48c420cceb6188a8a3c9faaf3676029a1c3d70e6d5ba91bb796a41ad6d03081",
+    "manifestSize": 135348,
+    "sourceTreeSha256": "6355291c320055584bd7fb87bc2ad2bb68039d68467737a8bb0f92b953ebed5c",
     "sourceCommit": null,
-    "sourceTag": "portal-rewards-request-id-fallback-v1.0.56-20261230"
+    "sourceTag": "rewards-ui-sileo-portal-spin-visibility-v1.0.57-20261230"
   },
   "releaseNotes": [
-    "Fix Rewards redemption and Spin on HTTP OPI portals without crypto.randomUUID().",
-    "Rebuilt customer Portal bundle; no database, network, license, or Admin bundle changes."
+    "Rewards Admin UI polish and Sileo notifications",
+    "Portal hides wheel and Wheel prizes when spin is disabled",
+    "No full Admin bundle or network/database/license changes"
   ],
-  "createdAt": "2026-12-30T05:58:13.211Z",
+  "createdAt": "2026-12-30T06:54:17.343Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "TZ7IQQmxfw4V4zjXeYud35zdhehehlWISYLv8xwRDyOu8mX8DY3/hawishV+u0PN4YS613MvUauQeLcGPj7zDQ=="
+    "value": "wp0gRVpWtc8/1CsD0+Gnl3iz07O05edCuCKsaNXIGN9U2ynaWHnJ/FDMghRyCcTlgFw/GVSq8DAECWnT71JMCg=="
   }
 }
