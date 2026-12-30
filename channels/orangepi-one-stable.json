@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.66",
+  "version": "1.0.67",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.66/kalebfi-1.0.66-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.67/kalebfi-1.0.67-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "023490e69bdaa5cea7dcdc65a3282d66059d899e605d512abf2c60b02bdd8a56",
-    "size": 1829105
+    "sha256": "21d1a0b0d111a0606861d82c17fc2fa25a25b974c7dbdc2fc730d10d4ab617cf",
+    "size": 1401124
   },
   "replaceTrees": [
     "services/api/dist"
@@ -135,54 +135,14 @@
       "sha256": "6e01e8b63f2c36c852b7529e287760ca7cf413f3a3c9da734ee61aa375d6b158"
     },
     {
-      "path": "services/api/dist/portal/assets/index-B3hDaDGg.js",
-      "size": 286780,
-      "sha256": "1fcc5efb188f1f9b70745045bd7c7cc8ca61f439afd65f6280deb35fb0679fe7"
+      "path": "services/api/dist/portal/assets/index-CfxjkEyY.css",
+      "size": 92090,
+      "sha256": "7326dd5958de13135fe259b7f5c0bcddc2835970eacb6b6a1fde3971325e76e2"
     },
     {
-      "path": "services/api/dist/portal/assets/index-BIvIcloj.css",
-      "size": 78487,
-      "sha256": "68aeed33efe93b35ff5d980ac791f9360694d7ced74dd025a5a3055581188a9e"
-    },
-    {
-      "path": "services/api/dist/portal/assets/index-BwZLn-Sb.js",
-      "size": 286685,
-      "sha256": "48e49f294849ecbdbcaa929190c8dba2d9440835cf6b50243abf646d8b8a5cfb"
-    },
-    {
-      "path": "services/api/dist/portal/assets/index-c0DMV2Oq.css",
-      "size": 81331,
-      "sha256": "62b2a9cfb385b68e4a72bad057fae57096776a1e55c07be17136abf968b72109"
-    },
-    {
-      "path": "services/api/dist/portal/assets/index-C2z2r26i.js",
-      "size": 286663,
-      "sha256": "c6484af52331d6c9db192b12cdad97ffd231dd1bfabbe5a3d054aecef8a54891"
-    },
-    {
-      "path": "services/api/dist/portal/assets/index-CdpnqPAL.js",
-      "size": 289049,
-      "sha256": "6aa3b30238bf643bfa0596d661da7ff40fbb9bc0cf0c9467a24816de8bed05af"
-    },
-    {
-      "path": "services/api/dist/portal/assets/index-Cj-4ufM8.css",
-      "size": 79676,
-      "sha256": "bc6f62011efbdf739c3c633b4f6e45dd2669429d5c4988e1c88de78e8667c529"
-    },
-    {
-      "path": "services/api/dist/portal/assets/index-CZP8S8pJ.js",
-      "size": 291507,
-      "sha256": "b8cb06423ad8c9fd924e735c5bf36093646513fcf3a5c33edca7b6abb471f237"
-    },
-    {
-      "path": "services/api/dist/portal/assets/index-CzvFJk-Y.css",
-      "size": 84245,
-      "sha256": "480d25777b07d4369a5d0247a4f7f0a103f2948d6a7f32030b543b619599154c"
-    },
-    {
-      "path": "services/api/dist/portal/assets/index-WHbixgt2.js",
-      "size": 286730,
-      "sha256": "5aabf49315dae026696f3e7011005ec17c6134f6e8cc8eedbfb199160f150259"
+      "path": "services/api/dist/portal/assets/index-Eqtjmu2-.js",
+      "size": 437634,
+      "sha256": "26d38a486adb8891088e334ffc82a91248022e1727d303c4f29d5d5fac3615fc"
     },
     {
       "path": "services/api/dist/portal/branding/kalebfi_smart_piso_wifi_logo.png",
@@ -192,7 +152,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "0d053fc0f2ec4b02502e7449c8d9bd37b2d7d9aa6a8d215c9df3d5d97de54605"
+      "sha256": "c1bd89de51c2a8fcbd48051fb805c6a0c503d21eba53a25a7b1c78b9c598951a"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -1312,25 +1272,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "ff40a00566958f87eda83dec1c16a9ff91572225c025187c49f963953fbe1a4f"
+      "sha256": "3e12c79e06391646d72c727ba65efc5c64627341db4e11f81d8e6d168a72aee4"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.66-final.json",
-    "manifestSha256": "22b311a5f96f6b5bfd3c5087adbde9254666343ec81d2cba84ccf29d56f0d4ef",
-    "manifestSize": 137186,
-    "sourceTreeSha256": "a0c9751010f2b4431ee6c0ce435b5b3fae8fcf4b107c5fc201cb1de7caef29b0",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.67-final.json",
+    "manifestSha256": "7ead99a09e8dfa1477b7c89433058e814e7f9e828d7e660c7f2952a3f9621d95",
+    "manifestSize": 139533,
+    "sourceTreeSha256": "c6a6ccdc6674c333e9227aaa7ba2470dd334282a50d928b68c12e6ea7ad7737f",
     "sourceCommit": null,
-    "sourceTag": "portal-free-time-visible-music-v1.0.66-20261230"
+    "sourceTag": "portal-sileo-toasts-v1.0.67-20261230"
   },
   "releaseNotes": [
-    "Show claimable free-time gifts on the Portal home screen and restore Insert Coin background music."
+    "Use transient Sileo toasts for Portal reward, voucher, coin, and support-chat actions.",
+    "Deduplicate incoming support reply notifications and remove the persistent reply popup."
   ],
-  "createdAt": "2026-12-30T15:18:11.859Z",
+  "createdAt": "2026-12-30T15:52:14.917Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "12qtLAwCwDDcLd1vL50lmOPFHs0Xa7+HozPeOlxVf9IIFb1WjPMn8FC8Dpe2KCOM+UvTQ0uTIS7aGMwuyGfwBg=="
+    "value": "C65OFyx4aP7NAjVciYGwErVv8WVaDecPKYeM8xHAF3j48LKAdLOl0I8PFZI687YrJu6jdM+WOJKKv7jzGTLgDg=="
   }
 }
