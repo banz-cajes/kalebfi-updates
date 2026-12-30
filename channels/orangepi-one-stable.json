@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.60",
+  "version": "1.0.61",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.60/kalebfi-1.0.60-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.61/kalebfi-1.0.61-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "6d78419ec5605ce78aff98012914c586908f354b0f2316deaf1917c468f54662",
-    "size": 1333753
+    "sha256": "ad530709d7a5776eb0b95f974e3e74320b04ca460409fe40b65ac4e370320dc4",
+    "size": 1334308
   },
   "replaceTrees": [
     "services/api/dist"
@@ -135,14 +135,14 @@
       "sha256": "6e01e8b63f2c36c852b7529e287760ca7cf413f3a3c9da734ee61aa375d6b158"
     },
     {
-      "path": "services/api/dist/portal/assets/index-BBZ-xWuu.js",
-      "size": 285351,
-      "sha256": "fc324d1337b93f5d9295586bfc482f2114e3dbebc0d5b29244be8332b6a7a749"
+      "path": "services/api/dist/portal/assets/index-B3hDaDGg.js",
+      "size": 286780,
+      "sha256": "1fcc5efb188f1f9b70745045bd7c7cc8ca61f439afd65f6280deb35fb0679fe7"
     },
     {
-      "path": "services/api/dist/portal/assets/index-CbXU3Vcy.css",
-      "size": 78432,
-      "sha256": "6f3d74a0d020eb81f975a70b7897d15f16f9e670c87ef84343aaef1509b334d3"
+      "path": "services/api/dist/portal/assets/index-BIvIcloj.css",
+      "size": 78487,
+      "sha256": "68aeed33efe93b35ff5d980ac791f9360694d7ced74dd025a5a3055581188a9e"
     },
     {
       "path": "services/api/dist/portal/branding/kalebfi_smart_piso_wifi_logo.png",
@@ -152,7 +152,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "411ea312de552ee605d5956d97a293428549c5dc48e643832fdd68fb3b355771"
+      "sha256": "e8b5c0770863ddefd9229c92586e125d3eb6cc87ff7505a5ac9782756a182f2c"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -1252,27 +1252,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "0471d3f4e2460a8ff1ee1e4f6f82aa275731d0efa80d7b388741212252b2940e"
+      "sha256": "ad35811a2044c94e88b33404c95f4767d1d652cd6e1104dd904b3e5a7d30fd8a"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.60.json",
-    "manifestSha256": "d4ede2c93a7bfcc36d8d32cd29114e340e77ec0a942f36a42c86160eb2ce728a",
-    "manifestSize": 132704,
-    "sourceTreeSha256": "85bfd85583ec272b63dc56da0cfe937db654301228439f9c7adabda30e39d3ae",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.61-final.json",
+    "manifestSha256": "82f5fd9b7a6553b7cc548db8e6a11e861f7b0ac21e71f87653793db47730dba3",
+    "manifestSize": 132706,
+    "sourceTreeSha256": "907aef6e56bf67601606afbfda160143b45202e72aaa977b0f1a57b2816d73cc",
     "sourceCommit": null,
-    "sourceTag": "circular-roulette-reference-v1.0.60-20261230"
+    "sourceTag": "rewards-wheel-winner-landing-v1.0.61-20261230"
   },
   "releaseNotes": [
-    "Circular roulette with radial prize labels",
-    "Weights and percentages hidden from Portal",
-    "Five-second visual spin; no backend reward rule changes"
+    "Wheel spins and stops on the server-selected prize",
+    "Show the actual winner after the wheel lands",
+    "Circular roulette layout and backend reward selection retained"
   ],
-  "createdAt": "2026-12-30T07:38:16.733Z",
+  "createdAt": "2026-12-30T08:23:24.203Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "Yt/D8pOqAKyaMXw65ZdZi11MwoMVMz0zolfY9NQPzFf586ZAf2QovOR5gZsip09lH4WRkK8iCEVwIlrI5oDcBw=="
+    "value": "NgB7GpHJReTepBY/Hp0ctdOcqAgG6VZF43xWH/Y39Ix+jXMxgqZskpg2RDKqVNnfAJmGyijmQtgPHANZjnVcCg=="
   }
 }
