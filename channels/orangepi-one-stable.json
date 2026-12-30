@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.53",
+  "version": "1.0.54",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.53/kalebfi-1.0.53-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.54/kalebfi-1.0.54-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "cbbf4282a11418e0b72cd764b519913d1776df4e6b518479b657b75e76bf13c6",
-    "size": 1323492
+    "sha256": "925b1c9e44ecc8e67258d992500c8910e78756c9b4cf593985138221314f7b9e",
+    "size": 1324179
   },
   "replaceTrees": [
     "services/api/dist"
@@ -135,14 +135,14 @@
       "sha256": "6e01e8b63f2c36c852b7529e287760ca7cf413f3a3c9da734ee61aa375d6b158"
     },
     {
-      "path": "services/api/dist/portal/assets/index-Ci1MaM0Q.css",
-      "size": 73338,
-      "sha256": "078000fb27194e1481a45dfba001fea585b84faed95a7cb10d7110f9823f465c"
+      "path": "services/api/dist/portal/assets/index-BVlrjuWk.css",
+      "size": 76111,
+      "sha256": "5d5ea2f06582cec3cfe6c38989a72292b6277051633b147dd93f13d28f16fe84"
     },
     {
-      "path": "services/api/dist/portal/assets/index-sBZ5L2qA.js",
-      "size": 283080,
-      "sha256": "75e82eb9a8925978c64604f9719a6d44341314946fbbbbe08faa5e5bc2d91315"
+      "path": "services/api/dist/portal/assets/index-Dehl6Kgs.js",
+      "size": 283670,
+      "sha256": "34fffcda45a5eacdd15b970843e984e74b0d82e7f3a88e47e5456a7e90164315"
     },
     {
       "path": "services/api/dist/portal/branding/kalebfi_smart_piso_wifi_logo.png",
@@ -152,7 +152,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "cefa0c8a3a5e8ffaf9b6d6f871419388d32c31d05880d3209035f71a37f033c7"
+      "sha256": "4d84f6049939b6a598c28f18c4d410070a6c6f618457ffeb8aadfc4bddf7c7b0"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -1242,26 +1242,25 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "fecc27c5ec545309cf15b65d2386aa2a2366f1ef1050338606e2c9dee4888e74"
+      "sha256": "c692739132c4acf6835d94661bcbd537c2c51d041eaa298ef2f1396f2ec8ba7f"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.53.json",
-    "manifestSha256": "2e6cdf1479e64624cd7dbf038639bb8e8a690bc2e3e8bf7fc7db1c42f83402a9",
-    "manifestSize": 134654,
-    "sourceTreeSha256": "18a8e3b24488aeeb45e2aa4a57e2bb0309b8195f5f31b2146f7145adad7edade",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.54.json",
+    "manifestSha256": "31b73675f33492f5b3d26fa8ebdbafeffa1d735e020ac54404ce598fff16ba2b",
+    "manifestSize": 134574,
+    "sourceTreeSha256": "ecd93b65067b893616ed7e5f7dbc4789e971c3006886f48ac0350b4e82e96f09",
     "sourceCommit": null,
-    "sourceTag": "rewards-portal-layout-v1.0.53-20261230"
+    "sourceTag": "portal-rewards-silent-v1.0.54-20261230"
   },
   "releaseNotes": [
-    "Fix Rewards modal sizing and responsive controls",
-    "Refresh hashed Portal assets to prevent mixed CSS/JS"
+    "Silent Portal Rewards UI enhancement"
   ],
-  "createdAt": "2026-12-30T03:50:42.398Z",
+  "createdAt": "2026-12-30T04:18:16.819Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "VSv7zi2zFEf2jHSBW5lxgTDCEPFPB0NHr5ozVAXxN+3GW25fZDqk68yohwXWsICxA9mMJYVU25ghhG3DzOqbDw=="
+    "value": "BWoVqVWYw9VdITqzh+mgiaeXqn4c/5VlvQtz+AwefL6SVocXKOWYN48sfMS0XejEHLlZAWtZdHbVe2iz2+yrCw=="
   }
 }
