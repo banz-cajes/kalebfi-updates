@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.52",
+  "version": "1.0.53",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.52/kalebfi-1.0.52-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.53/kalebfi-1.0.53-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "a3205f1abc2195ea7f0e71e54de501fb7e6d11a819a1606087b3d4cb0245be5b",
-    "size": 1323351
+    "sha256": "cbbf4282a11418e0b72cd764b519913d1776df4e6b518479b657b75e76bf13c6",
+    "size": 1323492
   },
   "replaceTrees": [
     "services/api/dist"
@@ -135,12 +135,12 @@
       "sha256": "6e01e8b63f2c36c852b7529e287760ca7cf413f3a3c9da734ee61aa375d6b158"
     },
     {
-      "path": "services/api/dist/portal/assets/index-C1PQOz_f.css",
-      "size": 72522,
-      "sha256": "13b356b07b4a9f1fda4a1b6f2405f7bca8a71e904d4e71c6a039ce0ddbc10ebc"
+      "path": "services/api/dist/portal/assets/index-Ci1MaM0Q.css",
+      "size": 73338,
+      "sha256": "078000fb27194e1481a45dfba001fea585b84faed95a7cb10d7110f9823f465c"
     },
     {
-      "path": "services/api/dist/portal/assets/index-DlpmFWVI.js",
+      "path": "services/api/dist/portal/assets/index-sBZ5L2qA.js",
       "size": 283080,
       "sha256": "75e82eb9a8925978c64604f9719a6d44341314946fbbbbe08faa5e5bc2d91315"
     },
@@ -152,7 +152,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "0f21714c37f7ad587cb40ee54c03e496990ee0ea58ba7eb5b22cf263d68061dc"
+      "sha256": "cefa0c8a3a5e8ffaf9b6d6f871419388d32c31d05880d3209035f71a37f033c7"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -1242,27 +1242,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "4ef8ee863b28317078bfc68bdf1fbf82b5fbe3b830275d154013ec05b898cf14"
+      "sha256": "fecc27c5ec545309cf15b65d2386aa2a2366f1ef1050338606e2c9dee4888e74"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.52.json",
-    "manifestSha256": "03c76de3eef7bd04978ebc6cd5757de409dcc8c51b2bcc5f3cfda4a806b0a3ce",
-    "manifestSize": 134647,
-    "sourceTreeSha256": "1b7bebb9ce50fb9d7e57f17630f7d0c2d072ad0cac2767e53d36ddf30fdd9446",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.53.json",
+    "manifestSha256": "2e6cdf1479e64624cd7dbf038639bb8e8a690bc2e3e8bf7fc7db1c42f83402a9",
+    "manifestSize": 134654,
+    "sourceTreeSha256": "18a8e3b24488aeeb45e2aa4a57e2bb0309b8195f5f31b2146f7145adad7edade",
     "sourceCommit": null,
-    "sourceTag": "rewards-points-v1.0.52-20261230"
+    "sourceTag": "rewards-portal-layout-v1.0.53-20261230"
   },
   "releaseNotes": [
-    "Customer Portal Rewards points wallet and history",
-    "Configurable point-to-time redemption with idempotent payment earning",
-    "Bundled Portal build updated with the API"
+    "Fix Rewards modal sizing and responsive controls",
+    "Refresh hashed Portal assets to prevent mixed CSS/JS"
   ],
-  "createdAt": "2026-12-30T03:42:12.669Z",
+  "createdAt": "2026-12-30T03:50:42.398Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "83g5mS8qEkqxhA43zzM2ZDJgZu5LcW947tpp/O5z5mSoP2ypRtdWq6FBQogT+19+SOzC+Nps+ZYychUpZ6CWDg=="
+    "value": "VSv7zi2zFEf2jHSBW5lxgTDCEPFPB0NHr5ozVAXxN+3GW25fZDqk68yohwXWsICxA9mMJYVU25ghhG3DzOqbDw=="
   }
 }
