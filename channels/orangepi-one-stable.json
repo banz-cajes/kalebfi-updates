@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.63",
+  "version": "1.0.64",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.63/kalebfi-1.0.63-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.64/kalebfi-1.0.64-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "02a7c2ee8c2c75822e86caa1c561e378999f6554349a118c4025a26fed8fddba",
-    "size": 1532351
+    "sha256": "37e214040c13d2f6bf387f492e854407a1e37f1757f61e421172a5533cc82982",
+    "size": 1619079
   },
   "replaceTrees": [
     "services/api/dist"
@@ -145,6 +145,11 @@
       "sha256": "68aeed33efe93b35ff5d980ac791f9360694d7ced74dd025a5a3055581188a9e"
     },
     {
+      "path": "services/api/dist/portal/assets/index-BwZLn-Sb.js",
+      "size": 286685,
+      "sha256": "48e49f294849ecbdbcaa929190c8dba2d9440835cf6b50243abf646d8b8a5cfb"
+    },
+    {
       "path": "services/api/dist/portal/assets/index-C2z2r26i.js",
       "size": 286663,
       "sha256": "c6484af52331d6c9db192b12cdad97ffd231dd1bfabbe5a3d054aecef8a54891"
@@ -167,7 +172,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "4f3e025fae96b016475e07cd77438c84b54e778bdb2e9590e1495371cd7f4285"
+      "sha256": "cce431201180810fd835fc2f16bcfbe4ad9a91a6de343c7877c317ab4775bf33"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -1277,27 +1282,25 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "c2ba301143ff24fe48cfdbe5d25203c643eb8568bd9d61c664cf5cf52ef3d9eb"
+      "sha256": "de9ef7d4cc4cd8cf95f1552830d037638da2a1a435bb168e4831b1e9bf7cc8b6"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.63-final.json",
-    "manifestSha256": "8abe3421aa6dc0f7bb86a5a505b75ce1b4767ca1f5b4a688ad63e563d464a6a9",
-    "manifestSize": 134669,
-    "sourceTreeSha256": "96995316396e4cdd4a7e60955ef2d73a1d3baa3ec579418b8ae7c8c96c8dcb91",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.64-final.json",
+    "manifestSha256": "d4d4a94a6fd8f6ea7ad359653e5ffa58d9b7fd96f656b225f497fb06f9daae68",
+    "manifestSize": 134998,
+    "sourceTreeSha256": "0ddd6b47005bd3d88f9f482facff1d81930f29269f7de988dccd26570c3001cd",
     "sourceCommit": null,
-    "sourceTag": "rewards-wheel-remove-confirmation-winrate-v1.0.63-20261230"
+    "sourceTag": "rewards-wheel-label-center-v1.0.64-20261230"
   },
   "releaseNotes": [
-    "Equal-sized roulette slices keep the server-selected prize and centered labels.",
-    "Admin prize win rates total 100%; removals are confirmed and reported with Sileo notifications.",
-    "Removed prizes leave the active setup while old spin history remains intact, with no database schema migration."
+    "Center wheel labels at each slice's radial midpoint and keep left-side labels upright."
   ],
-  "createdAt": "2026-12-30T12:43:51.475Z",
+  "createdAt": "2026-12-30T13:00:36.240Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "mvqzUnvk39K4qGySr8F6IqPfUZTBQ0tcJTbZXRZZFHaQTuRaklKLGkEDs/73RwVGrpbgfQ9CKiC8W4E3SCK+Bg=="
+    "value": "RaAc0mwf4F0yNJ/V479HIypW/hNlSWE6osi5hcI8ENBEsazwVGEE41hcxJHgamLwezfoW5LACstMpKM5gOcFBA=="
   }
 }
