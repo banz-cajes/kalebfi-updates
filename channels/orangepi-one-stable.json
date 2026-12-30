@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.62",
+  "version": "1.0.63",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.62/kalebfi-1.0.62-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.63/kalebfi-1.0.63-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "f8347081f365a40252ff3418c4be5e680fdb95e90a92544b10cab5a5c773e7f3",
-    "size": 1434751
+    "sha256": "02a7c2ee8c2c75822e86caa1c561e378999f6554349a118c4025a26fed8fddba",
+    "size": 1532351
   },
   "replaceTrees": [
     "services/api/dist"
@@ -145,6 +145,11 @@
       "sha256": "68aeed33efe93b35ff5d980ac791f9360694d7ced74dd025a5a3055581188a9e"
     },
     {
+      "path": "services/api/dist/portal/assets/index-C2z2r26i.js",
+      "size": 286663,
+      "sha256": "c6484af52331d6c9db192b12cdad97ffd231dd1bfabbe5a3d054aecef8a54891"
+    },
+    {
       "path": "services/api/dist/portal/assets/index-Cj-4ufM8.css",
       "size": 79676,
       "sha256": "bc6f62011efbdf739c3c633b4f6e45dd2669429d5c4988e1c88de78e8667c529"
@@ -162,7 +167,7 @@
     {
       "path": "services/api/dist/portal/index.html",
       "size": 475,
-      "sha256": "afb832a3f7cc2270b78c296fbb42146030f37af7d8195d885efcbc22a1dfea17"
+      "sha256": "4f3e025fae96b016475e07cd77438c84b54e778bdb2e9590e1495371cd7f4285"
     },
     {
       "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
@@ -351,8 +356,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 44273,
-      "sha256": "667038219113d747ec8d9ee54afff95941b421a383fdac6a640df06a9f07d16b"
+      "size": 44372,
+      "sha256": "3eaebd2891e0a0905e3efb695a5465b974e5134ef64e4a038532680a730810c0"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -1006,8 +1011,8 @@
     },
     {
       "path": "services/api/dist/services/rewardsService.js",
-      "size": 24167,
-      "sha256": "b97a909f737e6d6be12267755a06a36433d6df952557ac398102b08ac9768f33"
+      "size": 24757,
+      "sha256": "2d8fa3aa4a5efc86d9dd7496a15f7462310733a51917e24f02d13c9c14c75854"
     },
     {
       "path": "services/api/dist/services/roamingHandoffService.js",
@@ -1245,6 +1250,16 @@
       "sha256": "ed66c81c28e659efc0d8b549c240bdde9a73a1dc6be8c19ed2116ba48527d052"
     },
     {
+      "path": "services/api/dist/update-center/rewards-points-admin-addon-20261230-v4.css",
+      "size": 10854,
+      "sha256": "2d7bfe1ab87af4a10626e0fde738b8eb4c2f2ed24ad46dd365795586a614fde6"
+    },
+    {
+      "path": "services/api/dist/update-center/rewards-points-admin-addon-20261230-v4.js",
+      "size": 31075,
+      "sha256": "3ead4e44743d8433e4f386bcfcdce0eb4290fcae6548654b16af8bc6d1aee02c"
+    },
+    {
       "path": "services/api/dist/update-center/software-update-center-20261203.css",
       "size": 9528,
       "sha256": "5b886ed6504192834963fa7e0e4be73273355a4325fdae5b9ecde3e328a884c4"
@@ -1262,26 +1277,27 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "64723e4e157c56973c989eb080f7355cd267c6ab07d3620df949b10b68086ac2"
+      "sha256": "c2ba301143ff24fe48cfdbe5d25203c643eb8568bd9d61c664cf5cf52ef3d9eb"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.62-final.json",
-    "manifestSha256": "e984a337878f34899e0094af616845f2af5de3da6fb7b1287e5c9cf315dbb6fb",
-    "manifestSize": 133558,
-    "sourceTreeSha256": "7a63c6768122d1957686926d9b6750fffb5f19e2eefbdfb3f91c434543f3522c",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.63-final.json",
+    "manifestSha256": "8abe3421aa6dc0f7bb86a5a505b75ce1b4767ca1f5b4a688ad63e563d464a6a9",
+    "manifestSize": 134669,
+    "sourceTreeSha256": "96995316396e4cdd4a7e60955ef2d73a1d3baa3ec579418b8ae7c8c96c8dcb91",
     "sourceCommit": null,
-    "sourceTag": "portal-rewards-floating-history-pagination-v1.0.62-20261230"
+    "sourceTag": "rewards-wheel-remove-confirmation-winrate-v1.0.63-20261230"
   },
   "releaseNotes": [
-    "Moves Rewards to a floating button above Chat Support in the customer portal.",
-    "Paginates Recent update history to five entries per page with Previous and Next controls."
+    "Equal-sized roulette slices keep the server-selected prize and centered labels.",
+    "Admin prize win rates total 100%; removals are confirmed and reported with Sileo notifications.",
+    "Removed prizes leave the active setup while old spin history remains intact, with no database schema migration."
   ],
-  "createdAt": "2026-12-30T08:49:22.915Z",
+  "createdAt": "2026-12-30T12:43:51.475Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "Sn9/y1ZLnyiuyOA/wnE/TSICRHZqHUwMA6n/aWLRNKd5UrGccgwFJTFeg9coL0gvBmI/3RBbuxcDUo7wm3q8Cg=="
+    "value": "mvqzUnvk39K4qGySr8F6IqPfUZTBQ0tcJTbZXRZZFHaQTuRaklKLGkEDs/73RwVGrpbgfQ9CKiC8W4E3SCK+Bg=="
   }
 }
