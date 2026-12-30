@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.50",
+  "version": "1.0.51",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.50/kalebfi-1.0.50-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.51/kalebfi-1.0.51-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "6e9c9add649bd1a38efffbabab74b05cbbc1b0c57c9d3ad53ba33d178053f91c",
-    "size": 761293
+    "sha256": "f3c4d40fe35461373495cb0f123650bfaa1a9610857b6fe1185dcb3353c440e8",
+    "size": 765101
   },
   "replaceTrees": [
     "services/api/dist"
@@ -136,8 +136,8 @@
     },
     {
       "path": "services/api/dist/routes/admin.js",
-      "size": 257795,
-      "sha256": "7788b3db839608fc6a488036b17ea967a2e729636c5ccddc9002be176a3476dc"
+      "size": 258627,
+      "sha256": "2531f049b73cc0920093bdfefa3d962b343561268977d07cd9d72fc7e6eddc42"
     },
     {
       "path": "services/api/dist/routes/adminAntiTetherV2.js",
@@ -316,8 +316,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 42135,
-      "sha256": "202c8175e0ca6e1f1474cca49c2b8bf3d3754a38783d49e3c7da4fa602c744e4"
+      "size": 42562,
+      "sha256": "1407855a68176b0d661f7b617981ffee5515ae5b2be60acda53d46f3495e76b7"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -906,8 +906,8 @@
     },
     {
       "path": "services/api/dist/services/portableDataBackupService.js",
-      "size": 26667,
-      "sha256": "29202b795d736a636440aa030e1d2d5fe6190615053376b6d5246e042b119189"
+      "size": 30065,
+      "sha256": "3e7676b3f7b4726696f741a5e1e7e13f73881841aadf6b0aa24413368693be89"
     },
     {
       "path": "services/api/dist/services/portalSettingsService.js",
@@ -1196,18 +1196,18 @@
     },
     {
       "path": "services/api/dist/update-center/index.html",
-      "size": 4225,
-      "sha256": "d053235b7a62e22ea3e5e682f785dc448364608eccbcdfc112ea7d783e30fe22"
+      "size": 7105,
+      "sha256": "1c1b72bd25ebdfdd83fef1b6e538b2bd8c8174220fe4f9f5824f4eb68d650821"
     },
     {
       "path": "services/api/dist/update-center/software-update-center-20261203.css",
-      "size": 7579,
-      "sha256": "87b96aa8c5e6aa1e7ae486fc85b59f04ba8e9aeeda1fd1449cf02f4fed53668b"
+      "size": 9024,
+      "sha256": "b9a7927beb75c8d7298922580a5c2af1a066ba3094b6ccb3dabceea0cd4b58eb"
     },
     {
       "path": "services/api/dist/update-center/software-update-center-20261203.js",
-      "size": 17260,
-      "sha256": "0afd245227dec15142737a4d375ce58659641b8be29b875000fef5b2e499eac0"
+      "size": 28405,
+      "sha256": "03138c98e2d04c60081fd8503968926aa263b179acaaf587923326c03779cbd8"
     },
     {
       "path": "services/api/dist/update/applyUpdate.js",
@@ -1217,26 +1217,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "ce36b733db19fb3952caf7558ebda68451c62ef504d85746a362f2254285eb60"
+      "sha256": "e2ed2be93deee83d7550d6991d008a3fc081eec356b0838052229dace920125a"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.50.json",
-    "manifestSha256": "0f060244a0c4cee40bc4ca965f1fa0e9de3ff90a2abddcc7598158e4c9fa9abf",
-    "manifestSize": 126066,
-    "sourceTreeSha256": "963d567cebc8ae5f3994a4a798bfc8549331787d9094e5864f4ce59fbaa69b67",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.51.json",
+    "manifestSha256": "53097974060c2ebf063d6c913f12721d063a8a8073c579b4d7f4e75e199c14ca",
+    "manifestSize": 129329,
+    "sourceTreeSha256": "3c77af922da62818740913351d90c554e0d7bdf476fbfd5c67df438d412f7e66",
     "sourceCommit": null,
-    "sourceTag": "ap-static-health-v1.0.50-20261229"
+    "sourceTag": "portable-database-recovery-v1.0.51-20261229"
   },
   "releaseNotes": [
-    "Uses configured STATIC and DHCP-reserved AP addresses for health probes before neighbor discovery",
-    "No AP web-access policy, network, database, Admin bundle, or OPI production changes"
+    "Portable raw SQLite backup conversion to board-independent business-data package",
+    "No OPI deployment or full Admin bundle rebuild"
   ],
-  "createdAt": "2026-12-28T20:31:57.892Z",
+  "createdAt": "2026-12-30T02:50:01.581Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "ImwmiviIGNNFgli15yzTKoxXSVqHwJMtRmeWW1+86sTXNFglFQhoGN7k2mPUHNHzVtrGZDi57xoRIDP0isI1BQ=="
+    "value": "tAfi1MA+IylSM78sSl0AVR7YBQIehs5nVEGZUChS86u5JpB2DRhIacdT1S1h6G1mZ9wMDs/1c9h7bk3fbJ6WAA=="
   }
 }
