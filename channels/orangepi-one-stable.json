@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.71",
+  "version": "1.0.72",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.71/kalebfi-1.0.71-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.72/kalebfi-1.0.72-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "81fe7d565574477c0fe67ea352273c17bbce3bc8520bfa5b2044cfe0f26517f7",
-    "size": 804959
+    "sha256": "2f27476f08c609d75279df24b4dd574405d4167e9ffed36908e6e1e1a4fcd1fa",
+    "size": 1552887
   },
   "replaceTrees": [
     "services/api/dist"
@@ -31,8 +31,8 @@
     },
     {
       "path": "services/api/dist/database.js",
-      "size": 70651,
-      "sha256": "c36601a32628905d708237117818f2e12b7c73bae20f0465563cb4301b82771c"
+      "size": 70744,
+      "sha256": "a0615d5579026b2c65b6ce7512e176a700b57a74d60776b0d316dec366c5c3ae"
     },
     {
       "path": "services/api/dist/hardware/drivers/espSubvendoDriver.js",
@@ -135,9 +135,44 @@
       "sha256": "6e01e8b63f2c36c852b7529e287760ca7cf413f3a3c9da734ee61aa375d6b158"
     },
     {
+      "path": "services/api/dist/portal/assets/index-CfxjkEyY.css",
+      "size": 92090,
+      "sha256": "7326dd5958de13135fe259b7f5c0bcddc2835970eacb6b6a1fde3971325e76e2"
+    },
+    {
+      "path": "services/api/dist/portal/assets/index-CtTvUBsv.js",
+      "size": 437634,
+      "sha256": "26d38a486adb8891088e334ffc82a91248022e1727d303c4f29d5d5fac3615fc"
+    },
+    {
+      "path": "services/api/dist/portal/assets/index-Doep2DrG.css",
+      "size": 92072,
+      "sha256": "b69ce140d9323c1bb3d6feccf5e1723cb54f88791fc96701b7db80aff553419b"
+    },
+    {
+      "path": "services/api/dist/portal/assets/index-Eqtjmu2-.js",
+      "size": 437634,
+      "sha256": "26d38a486adb8891088e334ffc82a91248022e1727d303c4f29d5d5fac3615fc"
+    },
+    {
+      "path": "services/api/dist/portal/branding/kalebfi_smart_piso_wifi_logo.png",
+      "size": 474154,
+      "sha256": "bcc2bd9cd14ad0a99fb8e6d6ee2c5fb6c11561f794997c614f12118e12d5736a"
+    },
+    {
+      "path": "services/api/dist/portal/index.html",
+      "size": 475,
+      "sha256": "021e5c856237ccc5cf85512acb8182cf95ba7ba90c61ee7c8ccc6906321f3492"
+    },
+    {
+      "path": "services/api/dist/portal/kalebfi-rate-scope-auth-addon-20261129.js",
+      "size": 1061,
+      "sha256": "ff8401c236b1e08d132a6e724caf274284a5d3990f4108dc1792573ca7d0907e"
+    },
+    {
       "path": "services/api/dist/routes/admin.js",
-      "size": 260309,
-      "sha256": "fcefad0bf9eb755c5c71a4216457c06932221fa5a5cc58971616353637bad316"
+      "size": 260745,
+      "sha256": "b73fa8edc4d5368290eda00bb13c12682ac0fcb188b829665cd18eaa37d43250"
     },
     {
       "path": "services/api/dist/routes/adminAntiTetherV2.js",
@@ -316,8 +351,8 @@
     },
     {
       "path": "services/api/dist/server.js",
-      "size": 45184,
-      "sha256": "6c76eade5545e21dca2cd26b8a38a95810459ca504a50af13c8ae7912d7b019a"
+      "size": 45303,
+      "sha256": "2099e3584ce9ef966648a663aae6cb363d6d8bcfdfbcf0d3467369b17d1c53cf"
     },
     {
       "path": "services/api/dist/services/accessPointDhcpReservationService.js",
@@ -331,8 +366,8 @@
     },
     {
       "path": "services/api/dist/services/accessPointHealthService.js",
-      "size": 11318,
-      "sha256": "6dd8b396950b0b190646a7ae8f1e95a79bdd2b1c5f1fc90e311f80780564841d"
+      "size": 11301,
+      "sha256": "f34e41716193a76bdebb92b7e1bd64256dc89cdc96f706dd48d9cdcf6f6cc99a"
     },
     {
       "path": "services/api/dist/services/accessPointService.js",
@@ -626,8 +661,8 @@
     },
     {
       "path": "services/api/dist/services/gpio/linuxGpioAdapter.js",
-      "size": 17768,
-      "sha256": "a553b35fbeea94416db3844d5a895eb231fe93d43a002e1c43c9aaca3c7215f7"
+      "size": 13923,
+      "sha256": "6077bc90be47fbf65320c5f36c9f61e8f22cd2b282057fe7aaf991796d26757d"
     },
     {
       "path": "services/api/dist/services/gpio/linuxGpioAdapter.LIVE.js",
@@ -681,8 +716,8 @@
     },
     {
       "path": "services/api/dist/services/licenseCenterClientService.js",
-      "size": 29048,
-      "sha256": "174198350e5368cc323302810d95f353918e4acba401e3f6edda0432657e0b98"
+      "size": 26059,
+      "sha256": "f3d7e4a695e36b9bdbb49ad5ad6119b01d1d36c37bfe1a4ad2e3d575cdc670b9"
     },
     {
       "path": "services/api/dist/services/licensingService.js",
@@ -770,14 +805,9 @@
       "sha256": "fa49918423546e274eca8f7f4f796b9ae07903339fec8a5e3c68c363b386be1b"
     },
     {
-      "path": "services/api/dist/services/linuxSessionBandwidthService.opi-live.js",
-      "size": 67196,
-      "sha256": "977ab8be9443aa69f9122ecd2aa75a09dfd03fee81768369dc9e1cf4ed8abd9a"
-    },
-    {
       "path": "services/api/dist/services/linuxWanFailoverService.js",
-      "size": 35694,
-      "sha256": "17cf5a8c24164330630bb567f799fa7fa2d37e3a65a6b8a97646f0318ee1d006"
+      "size": 41491,
+      "sha256": "04196d5eec165e08b27ebe299bdf5cf0b7a083df74998d23f7902726e6cf80d6"
     },
     {
       "path": "services/api/dist/services/macAddressService.js",
@@ -826,18 +856,18 @@
     },
     {
       "path": "services/api/dist/services/networkConfigService.js",
-      "size": 42778,
-      "sha256": "5a3cb2c99fff6d133b5656997768916f5d828aa6ec444726d516006e42fbbdff"
+      "size": 43032,
+      "sha256": "8a2ccc77a257228197e02d0555a5c8ea9639030a38c64b00fae76cb8a3a3feb1"
     },
     {
       "path": "services/api/dist/services/networkdDualWanService.js",
-      "size": 7386,
-      "sha256": "bbfcfdb81d451c826f51bb23872f605eeb7a971a3fa851b40414ac625636c624"
+      "size": 7687,
+      "sha256": "dcf068af72c2a70176abb7a484483c65124903c0b52b5156b0c7c7003d052cae"
     },
     {
       "path": "services/api/dist/services/networkdRuntimeService.js",
-      "size": 21876,
-      "sha256": "7fec605a9fa69fe96ddac33ff6aab5aebe35738d71868fb5f0ff3ca8d5793d18"
+      "size": 22025,
+      "sha256": "3c8a8d55951182d2e3017a93f3a7b03e529bba8311c22c7569279cff570f014c"
     },
     {
       "path": "services/api/dist/services/networkHealthTargetService.js",
@@ -886,8 +916,8 @@
     },
     {
       "path": "services/api/dist/services/networkReconciliationService.js",
-      "size": 58055,
-      "sha256": "2c3ec338c3b4b591c80341d51f9418b4fb224713145548aa03e3ff90c7886f3e"
+      "size": 58539,
+      "sha256": "0dab3fb5a0802f9fea81f1d0ceb11edb81ae10bad61ff537e82ffb24c76575ab"
     },
     {
       "path": "services/api/dist/services/networkTelemetryService.js",
@@ -976,8 +1006,8 @@
     },
     {
       "path": "services/api/dist/services/rewardsService.js",
-      "size": 36384,
-      "sha256": "413f4fe878cd683c6e884d210d615005adb172ac98ef1a8771f137ae50c177cf"
+      "size": 37352,
+      "sha256": "c229aca07a34e549f69447ef420412bc97026031cd8c12ee0b4ecbbc1e7e5d35"
     },
     {
       "path": "services/api/dist/services/roamingHandoffService.js",
@@ -1031,8 +1061,8 @@
     },
     {
       "path": "services/api/dist/services/sessionService.js",
-      "size": 74966,
-      "sha256": "991c810896103f0363cfddcd58ac051f8969adfbf06ed369be29041fbabcf59b"
+      "size": 78419,
+      "sha256": "4f1d8c37c8843933e0ce5a6de993d3e81d62489ba84fd9fd24b6fc5ef0473487"
     },
     {
       "path": "services/api/dist/services/setupService.js",
@@ -1156,8 +1186,8 @@
     },
     {
       "path": "services/api/dist/services/wanHealthProbeService.js",
-      "size": 7650,
-      "sha256": "f66dc5650ab391b7250b9213dd9e966b59d7b366e28f30cc78a05bdb76d9e05f"
+      "size": 7827,
+      "sha256": "605e5e16cd5d35759f58a4103d91eee855f6240d12b0a61763db6f4f510ec036"
     },
     {
       "path": "services/api/dist/services/wanNetworkdTransactionService.js",
@@ -1262,26 +1292,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "62e9ce3b6f4c15b718ddb8d27fa5e4d03eec11619ec8c5fdfef3a2dac2461e98"
+      "sha256": "219ec508cb90325417d376f44daf8f5b2fe5c8981f578ba3d2da6b09557827b7"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.71.json",
-    "manifestSha256": "5a88e544b079ff55a2f29b9c916f146a49d1bcee43c04d16704a05f78987b7f1",
-    "manifestSize": 142612,
-    "sourceTreeSha256": "c0c4a00c8c3a2c4f10132567c5fa6a21c24f15ada2458f28b42a31309da395e3",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.72.json",
+    "manifestSha256": "74dc0421965cbb00aa2193ff4e6f0da450705f69a6fec51f5c8a9efd9f9b9865",
+    "manifestSize": 142635,
+    "sourceTreeSha256": "3f30140dd75212600147de26c9ecb5f806ea7f537c90bd16b67c60c57bbc7dba",
     "sourceCommit": "897a9ce11b1b25b96025f1522ae8cae596216dc2",
     "sourceTag": null
   },
   "releaseNotes": [
-    "Free-time offer removal is safe to retry after a previous soft delete; unknown offer IDs still return OFFER_NOT_FOUND.",
-    "Existing offer claim history and credited time remain preserved."
+    "Customer Portal Rewards and free-time offer assets are included with the signed API update.",
+    "Repeated removal of a soft-deleted offer succeeds and preserves claim history and credited time."
   ],
-  "createdAt": "2026-12-31T02:15:34.560Z",
+  "createdAt": "2026-12-31T03:12:10.683Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "jRDhCLX8MT4FZZZhfT/9UpVfORASsBtlke7Pfd3adsLLgwuOmug+zCbCceL3uj3UVZj3wNx7z8SVUQ59AhEVBA=="
+    "value": "9c8bVxc0ZX+2njTNEeDRf06UdQXmFxWDXDGHk8LjojgFnjPooiuu7rAX6H6afxtUaXoLBA69LDS2H9444NlQAg=="
   }
 }
