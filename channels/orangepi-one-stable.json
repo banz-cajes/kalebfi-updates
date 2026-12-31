@@ -1,14 +1,14 @@
 {
   "formatVersion": 1,
   "product": "KALEBFI",
-  "version": "1.0.70",
+  "version": "1.0.71",
   "channel": "stable",
   "board": "orangepi-one",
   "minUpdaterVersion": "1.0.0",
-  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.70/kalebfi-1.0.70-orangepi-one-stable.kfi",
+  "packageUrl": "https://github.com/banz-cajes/kalebfi-updates/releases/download/v1.0.71/kalebfi-1.0.71-orangepi-one-stable.kfi",
   "payload": {
-    "sha256": "521912b84a5b5ab0f703aff589e9b999dd918a7bd7304ad0ab714e26fcf600d1",
-    "size": 804954
+    "sha256": "81fe7d565574477c0fe67ea352273c17bbce3bc8520bfa5b2044cfe0f26517f7",
+    "size": 804959
   },
   "replaceTrees": [
     "services/api/dist"
@@ -1262,26 +1262,26 @@
     {
       "path": "services/api/dist/version.json",
       "size": 50,
-      "sha256": "6bdd172a2b7ec436253efa1f7d79122d60fc32be207090c6fd9726105ff1e8e6"
+      "sha256": "62e9ce3b6f4c15b718ddb8d27fa5e4d03eec11619ec8c5fdfef3a2dac2461e98"
     }
   ],
   "databaseMigration": "none",
   "sourceProvenance": {
-    "manifestFile": "SOURCE-MANIFEST-v1.0.70.json",
-    "manifestSha256": "0f29238ed31369a498c29b86f430eabcfaf396955293de348b849566873865c2",
-    "manifestSize": 142075,
-    "sourceTreeSha256": "6c80f8656c040738d3fe5f351ebae6afc08c3acb602a8b6bfb70591b19d57826",
+    "manifestFile": "SOURCE-MANIFEST-v1.0.71.json",
+    "manifestSha256": "5a88e544b079ff55a2f29b9c916f146a49d1bcee43c04d16704a05f78987b7f1",
+    "manifestSize": 142612,
+    "sourceTreeSha256": "c0c4a00c8c3a2c4f10132567c5fa6a21c24f15ada2458f28b42a31309da395e3",
     "sourceCommit": "897a9ce11b1b25b96025f1522ae8cae596216dc2",
     "sourceTag": null
   },
   "releaseNotes": [
-    "Session expiry logs distinguish consumed time from validity expiry and report credited, consumed, unused, and deadline values when the source data supports them.",
-    "Legacy sessions with incomplete timing or credit records are marked unverified."
+    "Free-time offer removal is safe to retry after a previous soft delete; unknown offer IDs still return OFFER_NOT_FOUND.",
+    "Existing offer claim history and credited time remain preserved."
   ],
-  "createdAt": "2026-12-31T01:49:57.362Z",
+  "createdAt": "2026-12-31T02:15:34.560Z",
   "signature": {
     "algorithm": "Ed25519",
     "keyId": "90bd62c948db0a22",
-    "value": "4Ch+32WuA8MisY8CYaLpLzSwFdWlPRjFV0ANjFQoUMhIUIZGsZFeim+2qFHi6TI4z0T5+QTIhjQY7+j8V064Ag=="
+    "value": "jRDhCLX8MT4FZZZhfT/9UpVfORASsBtlke7Pfd3adsLLgwuOmug+zCbCceL3uj3UVZj3wNx7z8SVUQ59AhEVBA=="
   }
 }
