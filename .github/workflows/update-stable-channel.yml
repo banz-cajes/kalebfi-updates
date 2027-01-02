@@ -30,11 +30,12 @@ jobs:
           INPUT_TAG: ${{ inputs.tag }}
         run: |
           TAG="${INPUT_TAG:-$EVENT_TAG}"
-          case "$TAG" in
-            v*) ;;
-            *) echo "Release tag must start with v: $TAG" >&2; exit 1 ;;
-          esac
-          VERSION="${TAG#v}"
+                    if [[ "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)([-+][0-9A-Za-z.-]+)?$ ]]; then
+            VERSION="${BASH_REMATCH[1]}"
+          else
+            echo "Release tag must contain a semantic version prefix: $TAG" >&2
+            exit 1
+          fi
           echo "tag=$TAG" >> "$GITHUB_OUTPUT"
           echo "version=$VERSION" >> "$GITHUB_OUTPUT"
 
