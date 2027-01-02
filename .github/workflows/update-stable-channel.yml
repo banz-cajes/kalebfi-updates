@@ -30,7 +30,7 @@ jobs:
           INPUT_TAG: ${{ inputs.tag }}
         run: |
           TAG="${INPUT_TAG:-$EVENT_TAG}"
-                    if [[ "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)([-+][0-9A-Za-z.-]+)?$ ]]; then
+          if [[ "$TAG" =~ ^v([0-9]+\.[0-9]+\.[0-9]+)([-+][0-9A-Za-z.-]+)?$ ]]; then
             VERSION="${BASH_REMATCH[1]}"
           else
             echo "Release tag must contain a semantic version prefix: $TAG" >&2
